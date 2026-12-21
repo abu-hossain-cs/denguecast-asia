@@ -1,0 +1,1194 @@
+{
+  "unique_resources": 61,
+  "status": {
+    "HTTP_ERROR": 9,
+    "OK": 50,
+    "BLOCKED_NO_CDS_KEY": 2
+  },
+  "unavailable": {
+    "archive_home": "HTTP_ERROR",
+    "archive_ms": "HTTP_ERROR",
+    "archive_en": "HTTP_ERROR",
+    "archive_api_ms": "HTTP_ERROR",
+    "archive_api_en": "HTTP_ERROR",
+    "archive_root_api": "HTTP_ERROR",
+    "national_2023_48": "HTTP_ERROR",
+    "national_2024_20": "HTTP_ERROR",
+    "bbs_census": "HTTP_ERROR",
+    "my_era5_sample": "BLOCKED_NO_CDS_KEY",
+    "bd_era5_sample": "BLOCKED_NO_CDS_KEY"
+  },
+  "catalogue_en": {
+    "distinct_ids": 368,
+    "matches": []
+  },
+  "catalogue_ms": {
+    "distinct_ids": 368,
+    "matches": []
+  },
+  "selangor_2025_51": {
+    "pages": 10,
+    "week_headers": [
+      "Bagi Minggu Epidemiologi 51/2025"
+    ],
+    "ranges": [
+      "07.12.2025 - 13.12.2025",
+      "14.12.2025 - 20.12.2025",
+      "14.12.2025 - 20.12.2025"
+    ],
+    "terms": [
+      "DEMAM DENGGI",
+      "KES MINGGUAN",
+      "DAERAH"
+    ]
+  },
+  "selangor_2026_49": {
+    "pages": 10,
+    "week_headers": [
+      "Bagi Minggu Epidemiologi 49/2026"
+    ],
+    "ranges": [
+      "29.11.2026 - 05.12.2026",
+      "06.12.2026 - 12.12.2026",
+      "06.12.2026 - 12.12.2026"
+    ],
+    "terms": [
+      "DEMAM DENGGI",
+      "KES MINGGUAN",
+      "DAERAH"
+    ]
+  },
+  "johor_2015_34": {
+    "pages": 18,
+    "week_headers": [
+      "EPID WEEK 34"
+    ],
+    "ranges": [
+      "23.08.2015 – 29.08.2015"
+    ],
+    "terms": [
+      "DENGUE FEVER",
+      "DENGUE HAEMORRHAGIC FEVER"
+    ]
+  },
+  "johor_2024_24": {
+    "pages": 15,
+    "week_headers": [
+      "EW 24"
+    ],
+    "ranges": [
+      "09/06/2024 – 15/06/2024"
+    ],
+    "terms": [
+      "DENGUE FEVER"
+    ]
+  },
+  "idengue_trends": {
+    "pages": 13,
+    "week_headers": [],
+    "ranges": [],
+    "terms": [
+      "DEMAM DENGGI",
+      "KES MINGGUAN"
+    ]
+  },
+  "my_annual_record": {
+    "doi": "10.17632/r3k8rxg2cw.1",
+    "version": 1,
+    "published": "2020-05-14T17:51:34.257Z",
+    "licence": "CC BY 4.0",
+    "declared_rows": [],
+    "raw_source_links": 0
+  },
+  "heoc": {
+    "year_options": [
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+    ],
+    "label_checks": [
+      "By Year",
+      "By Month",
+      "By Date"
+    ]
+  },
+  "heoc_dynamic": {
+    "year_options": [
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+    ],
+    "label_checks": [
+      "By Year",
+      "By Month",
+      "By Date",
+      "Division & City corporation",
+      "last 24 hours",
+      "Admitted",
+      "Discharged"
+    ]
+  },
+  "bd_20220814": {
+    "pages": 6,
+    "date_labels": [
+      "01/01/2022",
+      "13/08/2022",
+      "14/08/2022"
+    ],
+    "english_admitted": false,
+    "english_last_24h": false,
+    "eight_am": true,
+    "pages_with_district_text_signal": [
+      4,
+      5
+    ]
+  },
+  "bd_20230506": {
+    "pages": 6,
+    "date_labels": [
+      "01/01/2023",
+      "05/05/2023",
+      "06/05/2023"
+    ],
+    "english_admitted": false,
+    "english_last_24h": false,
+    "eight_am": true,
+    "pages_with_district_text_signal": [
+      4,
+      5
+    ]
+  },
+  "bd_20240724": {
+    "pages": 10,
+    "date_labels": [
+      "24-Jul-2024"
+    ],
+    "english_admitted": true,
+    "english_last_24h": true,
+    "eight_am": false,
+    "pages_with_district_text_signal": [
+      8
+    ]
+  },
+  "bd_20250715": {
+    "pages": 10,
+    "date_labels": [
+      "15-Jul-2025"
+    ],
+    "english_admitted": true,
+    "english_last_24h": true,
+    "eight_am": false,
+    "pages_with_district_text_signal": [
+      8,
+      9,
+      10
+    ]
+  },
+  "bd_20260903": {
+    "pages": 10,
+    "date_labels": [
+      "03-Sep-2026"
+    ],
+    "english_admitted": true,
+    "english_last_24h": true,
+    "eight_am": false,
+    "pages_with_district_text_signal": [
+      8,
+      9,
+      10
+    ]
+  },
+  "bd_20261202": {
+    "pages": 6,
+    "date_labels": [
+      "01-01-2026",
+      "02-12-26"
+    ],
+    "english_admitted": false,
+    "english_last_24h": false,
+    "eight_am": false,
+    "pages_with_district_text_signal": [
+      4,
+      5,
+      6
+    ]
+  },
+  "bd_20261208": {
+    "pages": 6,
+    "date_labels": [
+      "01-01-2026",
+      "08-12-26"
+    ],
+    "english_admitted": false,
+    "english_last_24h": false,
+    "eight_am": false,
+    "pages_with_district_text_signal": [
+      4,
+      5,
+      6
+    ]
+  },
+  "bd_20261219": {
+    "pages": 6,
+    "date_labels": [
+      "01-01-2026",
+      "19-12-26"
+    ],
+    "english_admitted": false,
+    "english_last_24h": false,
+    "eight_am": false,
+    "pages_with_district_text_signal": [
+      4,
+      5,
+      6
+    ]
+  },
+  "bd_monthly_record": {
+    "doi": "10.17632/cgwjshkx5k.2",
+    "version": 2,
+    "published": "2025-12-11T00:19:18.275Z",
+    "licence": "CC BY 4.0",
+    "declared_rows": [
+      "574"
+    ],
+    "raw_source_links": 0
+  },
+  "bd_daily_record": {
+    "doi": "10.17632/z5mvwrfgsz.1",
+    "version": 1,
+    "published": "2026-05-26T12:07:48.648Z",
+    "licence": "CC BY 4.0",
+    "declared_rows": [],
+    "raw_source_links": 0
+  },
+  "bd_daily_barisal": {
+    "columns": [
+      "Date",
+      "effected-Barishal",
+      "Rainfall",
+      "Humidity",
+      "Temparature",
+      "Sunshine",
+      "Windspeed"
+    ],
+    "first": "2022-01-01",
+    "last": "2024-12-31",
+    "distinct": 1096,
+    "duplicates": 0,
+    "unlisted_count": 0,
+    "unlisted_first_30": [],
+    "dates_per_year": {
+      "2022": 365,
+      "2023": 365,
+      "2024": 366
+    },
+    "complete_calendar_years": [
+      2022,
+      2023,
+      2024
+    ]
+  },
+  "bd_daily_chittagong": {
+    "columns": [
+      "Date",
+      "effected-chittagong",
+      "Rainfall",
+      "Humidity",
+      "Temparature",
+      "Windspeed",
+      "Sunshine"
+    ],
+    "first": "2022-01-01",
+    "last": "2024-12-31",
+    "distinct": 1096,
+    "duplicates": 0,
+    "unlisted_count": 0,
+    "unlisted_first_30": [],
+    "dates_per_year": {
+      "2022": 365,
+      "2023": 365,
+      "2024": 366
+    },
+    "complete_calendar_years": [
+      2022,
+      2023,
+      2024
+    ]
+  },
+  "bd_daily_dhaka": {
+    "columns": [
+      "Date",
+      "Division",
+      "effected",
+      "Rainfall",
+      "Humidity",
+      "Temparature",
+      "Windspeed",
+      "Sunshine"
+    ],
+    "first": "2022-01-01",
+    "last": "2024-12-31",
+    "distinct": 1096,
+    "duplicates": 0,
+    "unlisted_count": 0,
+    "unlisted_first_30": [],
+    "dates_per_year": {
+      "2022": 365,
+      "2023": 365,
+      "2024": 366
+    },
+    "complete_calendar_years": [
+      2022,
+      2023,
+      2024
+    ]
+  },
+  "bd_daily_mymensingh": {
+    "columns": [
+      "Date",
+      "effected-Mymensingh",
+      "Rainfall",
+      "Humidity",
+      "Temparature",
+      "Sunshine",
+      "Windspeed"
+    ],
+    "first": "2022-01-01",
+    "last": "2024-12-31",
+    "distinct": 1096,
+    "duplicates": 0,
+    "unlisted_count": 0,
+    "unlisted_first_30": [],
+    "dates_per_year": {
+      "2022": 365,
+      "2023": 365,
+      "2024": 366
+    },
+    "complete_calendar_years": [
+      2022,
+      2023,
+      2024
+    ]
+  },
+  "bd_daily_rajshahi": {
+    "columns": [
+      "Date",
+      "effected-Rajhshahi",
+      "Rainfall",
+      "Humidity",
+      "Temparature",
+      "Sunshine"
+    ],
+    "first": "2022-01-01",
+    "last": "2024-12-31",
+    "distinct": 1096,
+    "duplicates": 0,
+    "unlisted_count": 0,
+    "unlisted_first_30": [],
+    "dates_per_year": {
+      "2022": 365,
+      "2023": 365,
+      "2024": 366
+    },
+    "complete_calendar_years": [
+      2022,
+      2023,
+      2024
+    ]
+  },
+  "bd_daily_rangpur": {
+    "columns": [
+      "Date",
+      "effected-Rangpur",
+      "Rainfall",
+      "Humidity",
+      "Temparature",
+      "Sunshine"
+    ],
+    "first": "2022-01-01",
+    "last": "2024-12-31",
+    "distinct": 1096,
+    "duplicates": 0,
+    "unlisted_count": 0,
+    "unlisted_first_30": [],
+    "dates_per_year": {
+      "2022": 365,
+      "2023": 365,
+      "2024": 366
+    },
+    "complete_calendar_years": [
+      2022,
+      2023,
+      2024
+    ]
+  },
+  "bd_daily_sylhet": {
+    "columns": [
+      "Date",
+      "effected-Syllhet",
+      "Rainfall",
+      "Humidity",
+      "Temparature",
+      "Sunshine",
+      "Windspeed"
+    ],
+    "first": "2022-01-01",
+    "last": "2024-12-31",
+    "distinct": 1096,
+    "duplicates": 0,
+    "unlisted_count": 0,
+    "unlisted_first_30": [],
+    "dates_per_year": {
+      "2022": 365,
+      "2023": 365,
+      "2024": 366
+    },
+    "complete_calendar_years": [
+      2022,
+      2023,
+      2024
+    ]
+  },
+  "bbs_pocketbook": {
+    "pages": 71,
+    "table_2_3_page_16_has_text": false
+  },
+  "bd_daily_khulna": {
+    "columns": [
+      "Date",
+      "effected-khulna",
+      "Rainfall",
+      "Humidity",
+      "Temparature",
+      "Sunshine",
+      "Temp-min"
+    ],
+    "first": "2022-01-01",
+    "last": "2024-12-31",
+    "distinct": 1096,
+    "duplicates": 0,
+    "unlisted_count": 0,
+    "unlisted_first_30": [],
+    "dates_per_year": {
+      "2022": 365,
+      "2023": 365,
+      "2024": 366
+    },
+    "complete_calendar_years": [
+      2022,
+      2023,
+      2024
+    ]
+  },
+  "selangor_index": {
+    "2026": {
+      "linked_weeks": 48,
+      "first": 1,
+      "last": 49,
+      "missing_inside": [
+        13
+      ]
+    }
+  },
+  "idengue_daily": {
+    "first_column": [
+      "JOHOR",
+      "KEDAH",
+      "KELANTAN",
+      "MELAKA",
+      "NEGERI SEMBILAN",
+      "PAHANG",
+      "PULAU PINANG",
+      "PERAK",
+      "PERLIS",
+      "SELANGOR",
+      "TERENGGANU",
+      "SABAH",
+      "SARAWAK",
+      "WILAYAH PERSEKUTUAN",
+      "WILAYAH PERSEKUTUAN LABUAN"
+    ],
+    "header_dates": [
+      "20 Dec 2026",
+      "31 DEC 2023",
+      "20 Dec 2026"
+    ],
+    "daily_and_cumulative": true
+  },
+  "idengue_about": {
+    "mentions_daily_updates": true
+  },
+  "edengue_access": {
+    "mentions_permission": true,
+    "mentions_epidemiological_weeks": true
+  },
+  "dghs": {
+    "older_vpr_links": {
+      "first": "2021-12-13",
+      "last": "2026-09-03",
+      "distinct": 1720,
+      "duplicates": 0,
+      "unlisted_count": 6,
+      "unlisted_first_30": [
+        "2024-07-18",
+        "2024-07-19",
+        "2024-07-20",
+        "2024-07-21",
+        "2024-07-22",
+        "2024-07-23"
+      ],
+      "dates_per_year": {
+        "2021": 19,
+        "2022": 365,
+        "2023": 365,
+        "2024": 360,
+        "2025": 365,
+        "2026": 246
+      },
+      "complete_calendar_years": [
+        2022,
+        2023,
+        2025
+      ]
+    },
+    "older_legacy_links_outside_vpr": 159,
+    "recent_index_only": {
+      "first": "2026-09-04",
+      "last": "2026-12-19",
+      "distinct": 104,
+      "duplicates": 0,
+      "unlisted_count": 3,
+      "unlisted_first_30": [
+        "2026-09-18",
+        "2026-12-02",
+        "2026-12-08"
+      ],
+      "dates_per_year": {
+        "2026": 104
+      },
+      "complete_calendar_years": []
+    },
+    "publication_dates_including_detail_pages": 106,
+    "publication_minus_report_days": {
+      "0": 103,
+      "1": 2,
+      "2": 1
+    },
+    "nonzero_delays": {
+      "2026-11-02": "2026-11-03",
+      "2026-11-27": "2026-11-29",
+      "2026-11-28": "2026-11-29"
+    },
+    "all_modern_links_after_deduplication": {
+      "first": "2021-12-13",
+      "last": "2026-12-19",
+      "distinct": 1826,
+      "duplicates": 0,
+      "unlisted_count": 7,
+      "unlisted_first_30": [
+        "2024-07-18",
+        "2024-07-19",
+        "2024-07-20",
+        "2024-07-21",
+        "2024-07-22",
+        "2024-07-23",
+        "2026-09-18"
+      ],
+      "dates_per_year": {
+        "2021": 19,
+        "2022": 365,
+        "2023": 365,
+        "2024": 360,
+        "2025": 365,
+        "2026": 352
+      },
+      "complete_calendar_years": [
+        2022,
+        2023,
+        2025
+      ]
+    }
+  },
+  "my_annual": {
+    "years": [
+      1999,
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019
+    ],
+    "area_labels": [
+      "PERLIS",
+      "KEDAH",
+      "PULAU PINANG",
+      "PERAK",
+      "SELANGOR",
+      "WPKL/PUTRAJAYA",
+      "N.SEMBILAN",
+      "MELAKA",
+      "JOHOR",
+      "PAHANG",
+      "TERENGGANU",
+      "KELANTAN",
+      "SARAWAK",
+      "SABAH",
+      "LABUAN"
+    ],
+    "internal_title": "KES  DEMAM DENGGI MALAYSIA TAHUN 1999-2015 ."
+  },
+  "bd_monthly": {
+    "headers": [
+      "Division",
+      "Year",
+      "Month",
+      "Pollution",
+      "Density",
+      "Infected",
+      "Death",
+      "temperature",
+      "Humidity",
+      "Pressure ",
+      "Class"
+    ],
+    "merges": 56,
+    "area_labels": [
+      "Barishal",
+      "Chattogram",
+      "Dhaka",
+      "Khulna",
+      "Mymensingh",
+      "Rajshahi",
+      "Rangpur",
+      "Sylhet"
+    ],
+    "years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "keyed_rows": 576,
+    "distinct": 576,
+    "duplicates": 0,
+    "missing": 0,
+    "last_period": "2025-12"
+  },
+  "dosm_state": {
+    "columns": [
+      "state",
+      "date",
+      "sex",
+      "age",
+      "ethnicity",
+      "population"
+    ],
+    "years_by_state": {
+      "Johor": {
+        "first": 1970,
+        "last": 2026,
+        "distinct": 57,
+        "duplicates": 0
+      },
+      "Kedah": {
+        "first": 1970,
+        "last": 2026,
+        "distinct": 57,
+        "duplicates": 0
+      },
+      "Kelantan": {
+        "first": 1970,
+        "last": 2026,
+        "distinct": 57,
+        "duplicates": 0
+      },
+      "Melaka": {
+        "first": 1970,
+        "last": 2026,
+        "distinct": 57,
+        "duplicates": 0
+      },
+      "Negeri Sembilan": {
+        "first": 1970,
+        "last": 2026,
+        "distinct": 57,
+        "duplicates": 0
+      },
+      "Pahang": {
+        "first": 1970,
+        "last": 2026,
+        "distinct": 57,
+        "duplicates": 0
+      },
+      "Perak": {
+        "first": 1970,
+        "last": 2026,
+        "distinct": 57,
+        "duplicates": 0
+      },
+      "Perlis": {
+        "first": 1970,
+        "last": 2026,
+        "distinct": 57,
+        "duplicates": 0
+      },
+      "Pulau Pinang": {
+        "first": 1970,
+        "last": 2026,
+        "distinct": 57,
+        "duplicates": 0
+      },
+      "Sabah": {
+        "first": 1970,
+        "last": 2026,
+        "distinct": 57,
+        "duplicates": 0
+      },
+      "Sarawak": {
+        "first": 1970,
+        "last": 2026,
+        "distinct": 57,
+        "duplicates": 0
+      },
+      "Selangor": {
+        "first": 1970,
+        "last": 2026,
+        "distinct": 57,
+        "duplicates": 0
+      },
+      "Terengganu": {
+        "first": 1970,
+        "last": 2026,
+        "distinct": 57,
+        "duplicates": 0
+      },
+      "W.P. Kuala Lumpur": {
+        "first": 1980,
+        "last": 2026,
+        "distinct": 47,
+        "duplicates": 0
+      },
+      "W.P. Labuan": {
+        "first": 1991,
+        "last": 2026,
+        "distinct": 36,
+        "duplicates": 0
+      },
+      "W.P. Putrajaya": {
+        "first": 2010,
+        "last": 2026,
+        "distinct": 17,
+        "duplicates": 0
+      }
+    }
+  },
+  "open_spatial": {
+    "BGD / Admin0 / Month / Confirmed": {
+      "rows": 165,
+      "adm1_labels": 0,
+      "first_start": "2008-01-01",
+      "last_end": "2021-09-30",
+      "by_start_year": {
+        "2008": 12,
+        "2009": 12,
+        "2010": 12,
+        "2011": 12,
+        "2012": 12,
+        "2013": 12,
+        "2014": 12,
+        "2015": 12,
+        "2016": 12,
+        "2017": 12,
+        "2018": 12,
+        "2019": 12,
+        "2020": 12,
+        "2021": 9
+      },
+      "source_ids": [
+        "LITERATURE-BGD-20082022-Y01-00",
+        "MOH-BGD-20002021-Y01-01"
+      ],
+      "source_categories": [
+        "LITERATURE",
+        "MOH"
+      ],
+      "conflicting_register_countries": {},
+      "rows_linking_to_dhf_label": 0,
+      "unmatched_source_ids": []
+    },
+    "BGD / Admin0 / Month / Total": {
+      "rows": 61,
+      "adm1_labels": 0,
+      "first_start": "2021-10-01",
+      "last_end": "2026-10-31",
+      "by_start_year": {
+        "2021": 3,
+        "2022": 12,
+        "2023": 12,
+        "2024": 12,
+        "2025": 12,
+        "2026": 10
+      },
+      "source_ids": [
+        "WHO-ALL-2026-Y01-03",
+        "WHOSEARO-ALL-2026-Y03-01"
+      ],
+      "source_categories": [
+        "WHO",
+        "WHOSEARO"
+      ],
+      "conflicting_register_countries": {},
+      "rows_linking_to_dhf_label": 0,
+      "unmatched_source_ids": []
+    },
+    "BGD / Admin0 / Year / Total": {
+      "rows": 31,
+      "adm1_labels": 0,
+      "first_start": "1980-01-01",
+      "last_end": "2021-12-31",
+      "by_start_year": {
+        "1980": 1,
+        "1985": 1,
+        "1986": 1,
+        "1987": 1,
+        "1988": 1,
+        "1989": 1,
+        "1990": 1,
+        "1991": 1,
+        "1992": 1,
+        "1993": 1,
+        "1994": 1,
+        "1995": 1,
+        "1996": 1,
+        "1997": 1,
+        "1998": 1,
+        "1999": 1,
+        "2000": 1,
+        "2001": 1,
+        "2002": 1,
+        "2003": 1,
+        "2004": 1,
+        "2005": 1,
+        "2006": 1,
+        "2007": 1,
+        "2008": 1,
+        "2009": 1,
+        "2010": 1,
+        "2015": 1,
+        "2016": 1,
+        "2017": 1,
+        "2021": 1
+      },
+      "source_ids": [
+        "LITERATURE-BGD-20152021-Y01-00",
+        "MOH-BGD-20002021-Y01-00",
+        "TYCHO-ALL-19242017-SV_DF01-00",
+        "WHOSEARO-ALL-19852009-Y01-00"
+      ],
+      "source_categories": [
+        "LITERATURE",
+        "MOH",
+        "TYCHO",
+        "WHOSEARO"
+      ],
+      "conflicting_register_countries": {},
+      "rows_linking_to_dhf_label": 0,
+      "unmatched_source_ids": []
+    },
+    "MYS / Admin0 / Month / Total": {
+      "rows": 32,
+      "adm1_labels": 0,
+      "first_start": "2024-01-01",
+      "last_end": "2026-08-31",
+      "by_start_year": {
+        "2024": 12,
+        "2025": 12,
+        "2026": 8
+      },
+      "source_ids": [
+        "WHO-ALL-2026-Y01-03"
+      ],
+      "source_categories": [
+        "WHO"
+      ],
+      "conflicting_register_countries": {},
+      "rows_linking_to_dhf_label": 0,
+      "unmatched_source_ids": []
+    },
+    "MYS / Admin0 / Week / Confirmed": {
+      "rows": 156,
+      "adm1_labels": 0,
+      "first_start": "2015-01-04",
+      "last_end": "2022-01-01",
+      "by_start_year": {
+        "2015": 52,
+        "2016": 52,
+        "2021": 52
+      },
+      "source_ids": [
+        "WHOWPRO-ALL-2017-W01-01",
+        "WHOWPRO-ALL-2022-W01-05"
+      ],
+      "source_categories": [
+        "WHOWPRO"
+      ],
+      "conflicting_register_countries": {},
+      "rows_linking_to_dhf_label": 0,
+      "unmatched_source_ids": []
+    },
+    "MYS / Admin0 / Week / Total": {
+      "rows": 466,
+      "adm1_labels": 0,
+      "first_start": "2011-01-02",
+      "last_end": "2022-12-31",
+      "by_start_year": {
+        "2011": 52,
+        "2012": 53,
+        "2013": 52,
+        "2014": 51,
+        "2017": 53,
+        "2018": 52,
+        "2019": 52,
+        "2020": 49,
+        "2022": 52
+      },
+      "source_ids": [
+        "LITERATURE-ALL-2011-Y01-00",
+        "WHOWPRO-ALL-2014-W01-15",
+        "WHOWPRO-ALL-2015-W01-03",
+        "WHOWPRO-ALL-2016-W01-03",
+        "WHOWPRO-ALL-2019-W01-01",
+        "WHOWPRO-ALL-2020-W01-51",
+        "WHOWPRO-ALL-2023-W01-01"
+      ],
+      "source_categories": [
+        "LITERATURE",
+        "WHOWPRO"
+      ],
+      "conflicting_register_countries": {},
+      "rows_linking_to_dhf_label": 0,
+      "unmatched_source_ids": []
+    },
+    "MYS / Admin0 / Year / Total": {
+      "rows": 39,
+      "adm1_labels": 0,
+      "first_start": "1963-01-01",
+      "last_end": "2020-12-31",
+      "by_start_year": {
+        "1963": 1,
+        "1973": 1,
+        "1974": 1,
+        "1975": 1,
+        "1976": 1,
+        "1977": 1,
+        "1978": 1,
+        "1979": 1,
+        "1980": 1,
+        "1981": 1,
+        "1982": 1,
+        "1983": 1,
+        "1984": 1,
+        "1985": 1,
+        "1986": 1,
+        "1987": 1,
+        "1988": 1,
+        "1989": 1,
+        "1990": 1,
+        "1991": 1,
+        "1992": 1,
+        "1993": 1,
+        "1994": 1,
+        "1995": 1,
+        "1996": 1,
+        "1997": 1,
+        "1998": 1,
+        "1999": 1,
+        "2000": 1,
+        "2001": 1,
+        "2002": 1,
+        "2003": 1,
+        "2004": 1,
+        "2005": 1,
+        "2006": 1,
+        "2007": 1,
+        "2008": 1,
+        "2019": 1,
+        "2020": 1
+      },
+      "source_ids": [
+        "TYCHO-ALL-19242017-SV_DF01-00",
+        "WHOWPRO-ALL-2020-W01-51",
+        "WHOWPRO-ALL-2020-W01-585"
+      ],
+      "source_categories": [
+        "TYCHO",
+        "WHOWPRO"
+      ],
+      "conflicting_register_countries": {},
+      "rows_linking_to_dhf_label": 0,
+      "unmatched_source_ids": []
+    },
+    "MYS / Admin1 / Month / Total": {
+      "rows": 1944,
+      "adm1_labels": 10,
+      "first_start": "1993-01-01",
+      "last_end": "2010-12-31",
+      "by_start_year": {
+        "1993": 60,
+        "1994": 72,
+        "1995": 96,
+        "1996": 96,
+        "1997": 96,
+        "1998": 120,
+        "1999": 120,
+        "2000": 120,
+        "2001": 120,
+        "2002": 120,
+        "2003": 120,
+        "2004": 120,
+        "2005": 120,
+        "2006": 120,
+        "2007": 120,
+        "2008": 120,
+        "2009": 84,
+        "2010": 120
+      },
+      "source_ids": [
+        "TYCHO-ALL-19242017-SV_DF01-00"
+      ],
+      "source_categories": [
+        "TYCHO"
+      ],
+      "conflicting_register_countries": {},
+      "rows_linking_to_dhf_label": 0,
+      "unmatched_source_ids": []
+    },
+    "MYS / Admin1 / Year / Confirmed": {
+      "rows": 149,
+      "adm1_labels": 17,
+      "first_start": "2009-01-01",
+      "last_end": "2023-12-31",
+      "by_start_year": {
+        "2009": 14,
+        "2010": 15,
+        "2011": 15,
+        "2012": 15,
+        "2013": 15,
+        "2014": 15,
+        "2015": 15,
+        "2016": 15,
+        "2017": 15,
+        "2023": 15
+      },
+      "source_ids": [
+        "MOH-MYS-2009-Y01-00",
+        "MOH-MYS-2010-Y01-01",
+        "MOH-MYS-2011-Y01-02",
+        "MOH-MYS-2012-Y01-03",
+        "MOH-MYS-2013-Y01-04",
+        "MOH-MYS-2014-Y01-05",
+        "MOH-MYS-2015-Y01-06",
+        "MOH-MYS-2016-Y01-07",
+        "MOH-MYS-2017-Y01-08",
+        "MOH-MYS-2023-Y01-09"
+      ],
+      "source_categories": [
+        "MOH"
+      ],
+      "conflicting_register_countries": {},
+      "rows_linking_to_dhf_label": 0,
+      "unmatched_source_ids": []
+    },
+    "MYS / Admin1 / Year / Total": {
+      "rows": 15,
+      "adm1_labels": 15,
+      "first_start": "2018-01-01",
+      "last_end": "2018-12-31",
+      "by_start_year": {
+        "2018": 15
+      },
+      "source_ids": [
+        "MOH-IDN-2018-Y01-13"
+      ],
+      "source_categories": [
+        "MOH"
+      ],
+      "conflicting_register_countries": {
+        "MOH-IDN-2018-Y01-13": "Indonesia"
+      },
+      "rows_linking_to_dhf_label": 15,
+      "unmatched_source_ids": []
+    }
+  },
+  "open_licence": [
+    "cc-by-4.0"
+  ],
+  "mys_grid": {
+    "name": "Malaysia",
+    "year": 2024,
+    "Release": "R2025A",
+    "Version": "v1",
+    "resolution": "100m",
+    "Digital Object Identifier (DOI)": "10.5258/SOTON/WP00839",
+    "projection:epsg": 4326,
+    "data:nodata_value": -99999.0,
+    "cc_by_4": true
+  },
+  "bgd_grid": {
+    "name": "Bangladesh",
+    "year": 2024,
+    "Release": "R2025A",
+    "Version": "v1",
+    "resolution": "100m",
+    "Digital Object Identifier (DOI)": "10.5258/SOTON/WP00839",
+    "projection:epsg": 4326,
+    "data:nodata_value": -99999.0,
+    "cc_by_4": true
+  },
+  "era5_record": {
+    "doi": "10.24381/cds.adbb2d47",
+    "licence": "CC-BY-4.0",
+    "catalogue_interval": [
+      [
+        "1940-01-01T00:00:00+00:00",
+        "2026-12-15T00:00:00+00:00"
+      ]
+    ],
+    "latency_text": [
+      "latency of about 5 days"
+    ]
+  },
+  "era5_fields": [
+    "2m_dewpoint_temperature",
+    "2m_temperature",
+    "maximum_2m_temperature_since_previous_post_processing",
+    "minimum_2m_temperature_since_previous_post_processing",
+    "total_precipitation"
+  ],
+  "parsing_errors": {}
+}

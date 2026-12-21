@@ -1,7 +1,7 @@
 # Research decision rules
 
-Source: P06 guide dated 20 December 2026, pages 3–4. These are conditions
-to evaluate. No source or model has passed a condition yet.
+Source: P06 guide dated 20 December 2026, pages 3–4. The table preserves the original conditions.
+See the [Stage 1 review](DATA_FEASIBILITY.md) for the current evidence.
 
 | If you find | Then do |
 | --- | --- |

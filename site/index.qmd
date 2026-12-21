@@ -10,8 +10,8 @@ title: "DengueCast Asia"
 
 [Forecasts are unavailable]{.status-title}
 
-This project will study weekly dengue forecasts in Malaysia and Bangladesh.
-Data coverage and reporting delays still need verification.
+We are checking weekly state reports for Malaysia and monthly division reports
+for Bangladesh. Coverage, case definitions and publication dates are still under review.
 
 ::: {.study-note}
 Research tool. Not an official health warning. For official advice follow the Ministry of Health Malaysia or DGHS Bangladesh.

@@ -1,10 +1,20 @@
 # denguecast-asia
 Probabilistic climate-informed dengue early warning for Malaysia and Bangladesh
 
-**Stage 0 · Research software setup**
+**Stage 1 · Data feasibility**
 
-This repository will support a weekly dengue forecasting study in Malaysia and Bangladesh.
-It contains no case data, forecasts or evaluation results. See the [checkpoint record](docs/PROGRESS.md).
+The current review supports further verification of **state-week data for
+Malaysia** and **division-month data for Bangladesh**. Both decisions are
+conditional. The source files and publication history still require verification
+before either series can support forecasts.
+
+- Read the [country decisions](docs/DATA_FEASIBILITY.md) and [data dictionary](docs/DATA_DICTIONARY.md).
+- Inspect the [access log](data/raw/manifest.csv), [evidence](docs/evidence/structure.json)
+  and [checkpoint record](docs/PROGRESS.md).
+- Follow the [probe instructions](docs/evidence/README.md) to repeat the source review,
+  or see the [unsent aggregate data requests](docs/DATA_REQUESTS.md).
+
+This checkout contains no raw observations, published forecasts or validation results.
 
 > Research tool. Not an official health warning. For official advice follow the Ministry of Health Malaysia or DGHS Bangladesh.
 
@@ -23,14 +33,15 @@ uv run --locked pre-commit run --all-files
 ```
 
 To run the same hooks before each local commit, use `uv run --locked pre-commit install`.
-Stage 0 uses no data credentials. With Quarto installed, `quarto preview site` opens the
+The tests run offline without source credentials. With Quarto installed, `quarto preview site` opens the
 project status page. It contains no risk map or warnings.
 
 ## Study plan
 
 **Probabilistic Climate-Informed Dengue Early Warning in Tropical Asia: A Leakage-Safe, Cross-Country Evaluation in Malaysia and Bangladesh**
 
-The proposed forecasts cover 1, 2, 4 and 8 weeks ahead. The study will compare
+The primary Malaysia design covers 1, 2, 4 and 8 weeks ahead. Bangladesh monthly
+horizons remain undecided. The study will compare
 23 predicted quantiles against a seasonal-naive baseline using relative Weighted
 Interval Score. Each input must have been available on the forecast issue date.
 Weekly data coverage, delays, licensing and cross-country comparability require verification.
@@ -41,10 +52,10 @@ Weekly data coverage, delays, licensing and cross-country comparability require 
 | --- | --- |
 | `.python-version`, `pyproject.toml`, `uv.lock` | Set Python 3.12, define the package and tools, and fix dependency versions. |
 | `config/project.yaml` | Records the horizons, quantiles, outbreak rule, evaluation settings and inactive test period. |
-| `config/malaysia.yaml`, `config/bangladesh.yaml` | List candidate sources and unresolved country decisions. |
-| `src/denguecast/` | Reserves separate modules for ingest, processing, features, models, evaluation, explanations and forecasts. |
+| `config/malaysia.yaml`, `config/bangladesh.yaml` | Record conditional units and link source IDs to public probes. |
+| `src/denguecast/` | Contains the source probes in `ingest/` and reserves modules for the later research stages. |
 | `data/raw/manifest.csv`, `data/processed/` | Keep a public provenance index and local derived files. Raw downloads are ignored by Git. |
-| `docs/DATA_DICTIONARY.md`, `docs/EXPERIMENT_LOG.csv` | Provide templates for source evidence, variable definitions and run provenance. |
+| `docs/DATA_DICTIONARY.md`, `docs/EXPERIMENT_LOG.csv` | Describe source fields and reserve an experiment log for model runs. |
 | `docs/DECISION_RULES.md`, `docs/DECISIONS.md`, `docs/PROGRESS.md` | Distinguish planned rules, decisions taken and verified progress. |
 | `notebooks/`, `results/`, `paper/` | Reserve space for exploration, logged outputs and script-generated figures and tables. |
 | `site/` | Contains the Quarto project and a status page with the research disclaimer. |

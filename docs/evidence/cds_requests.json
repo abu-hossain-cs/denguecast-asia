@@ -1,0 +1,62 @@
+{
+  "MY": {
+    "product_type": [
+      "reanalysis"
+    ],
+    "variable": [
+      "2m_temperature",
+      "2m_dewpoint_temperature",
+      "total_precipitation"
+    ],
+    "year": [
+      "2010"
+    ],
+    "month": [
+      "01"
+    ],
+    "day": [
+      "01"
+    ],
+    "time": [
+      "00:00"
+    ],
+    "area": [
+      3.25,
+      101.5,
+      3.0,
+      101.75
+    ],
+    "data_format": "grib",
+    "download_format": "unarchived"
+  },
+  "BD": {
+    "product_type": [
+      "reanalysis"
+    ],
+    "variable": [
+      "2m_temperature",
+      "2m_dewpoint_temperature",
+      "total_precipitation"
+    ],
+    "year": [
+      "2010"
+    ],
+    "month": [
+      "01"
+    ],
+    "day": [
+      "01"
+    ],
+    "time": [
+      "00:00"
+    ],
+    "area": [
+      24.0,
+      90.25,
+      23.75,
+      90.5
+    ],
+    "data_format": "grib",
+    "download_format": "unarchived"
+  }
+}

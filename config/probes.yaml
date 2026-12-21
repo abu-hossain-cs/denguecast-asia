@@ -1,0 +1,223 @@
+# Public requests only. Signed download parameters must never be recorded.
+# The URLs for the archived ERA5 form and terms are version-specific.
+archive_home:
+  format: html
+  url: https://archive.data.gov.my/
+archive_ms:
+  format: html
+  url: https://archive.data.gov.my/data/en_US/dataset?q=denggi
+archive_en:
+  format: html
+  url: https://archive.data.gov.my/data/en_US/dataset?q=dengue
+archive_api_ms:
+  format: json
+  url: https://archive.data.gov.my/data/api/3/action/package_search?q=denggi
+archive_api_en:
+  format: json
+  url: https://archive.data.gov.my/data/api/3/action/package_search?q=dengue
+archive_root_api:
+  format: json
+  url: https://archive.data.gov.my/api/3/action/package_search?q=dengue
+catalogue_en:
+  format: html
+  url: https://data.gov.my/data-catalogue
+catalogue_ms:
+  format: html
+  url: https://data.gov.my/ms-MY/data-catalogue
+selangor_index:
+  format: html
+  url: https://jknselangor.moh.gov.my/
+selangor_2025_51:
+  format: pdf
+  url: https://jknselangor.moh.gov.my/images/2025/Denggi%20ME/ME51_25.pdf
+selangor_2026_49:
+  format: pdf
+  url: https://jknselangor.moh.gov.my/images/2026/denggi/ME49_26.pdf
+johor_2015_34:
+  format: pdf
+  url: https://jknjohor.moh.gov.my/jknj/wp-content/uploads/2022/10/EB2015_34.pdf
+johor_2024_24:
+  format: pdf
+  url: https://jknjohor.moh.gov.my/jknj/wp-content/uploads/2024/06/Epid-Buletin-W24.2024.pdf
+national_2023_48:
+  format: pdf
+  url: https://www.moh.gov.my/images/kenyataan-media/2023/KENYATAAN_AKHBAR_KKM_12_DIS_2023_-_DENGGI_ME_48.pdf
+national_2024_20:
+  format: pdf
+  url: https://www.moh.gov.my/images/kenyataan-media/2024/KENYATAAN_AKHBAR_ME_20-2024.pdf
+idengue_about:
+  format: html
+  url: https://idengue.mysa.gov.my/pengenalan.html
+idengue_daily:
+  format: html
+  url: https://idengue.mysa.gov.my/
+idengue_trends:
+  format: pdf
+  url: https://idengue.mysa.gov.my/ide_v3/pdf/statistik.pdf
+edengue_access:
+  format: html
+  url: https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2023.1213514/full
+my_annual_record:
+  format: json
+  url: https://data.mendeley.com/public-api/datasets/r3k8rxg2cw
+  licence: CC BY 4.0
+my_annual:
+  format: xlsx
+  url: https://data.mendeley.com/public-files/datasets/r3k8rxg2cw/files/8c27e41d-8c5d-4f9a-9021-99185867320b/file_downloaded
+  licence: CC BY 4.0
+  file: Dataset Denggi Malaysia.xlsx
+  expected_sha256: 2efcf15581fbe79b1c3113e015d3615a2edd093d35a422746736dcaf28925a99
+heoc:
+  format: html
+  url: https://dashboard.dghs.gov.bd/pages/heoc_dengue
+heoc_dynamic:
+  format: html
+  url: https://dashboard.dghs.gov.bd/pages/heoc_dengue_v1.php
+dghs_archive:
+  format: html
+  url: https://dghs.gov.bd/pages/static-pages/dengue-press-release-gxrgtg-6a9eb4cc7a024513d1b8c896
+dghs_recent:
+  format: html
+  url: https://dghs.gov.bd/pages/miscellaneous-infos?filters=%7B%22miscellaneous_info_type%22%3A%226a9cf0471fa8cd87d1f50227%22%7D&page=1&page_size=200
+dghs_dec02:
+  format: html
+  url: https://dghs.gov.bd/pages/miscellaneous-infos/ডেঙ্গু-প্রেস-রিলিজ-০২১২২০২৬-v9qlvz-6b10f4320b26df948cf457dd
+dghs_dec08:
+  format: html
+  url: https://dghs.gov.bd/pages/miscellaneous-infos/ডেঙ্গু-প্রেস-রিলিজ-০৮১২২০২৬-e8aqop-6b192927df5e0e397a549807
+bd_20220814:
+  format: pdf
+  url: https://dashboard.dghs.gov.bd/osource/images/docs/vpr/20220814_dengue_all.pdf
+bd_20230506:
+  format: pdf
+  url: https://dashboard.dghs.gov.bd/osource/images/docs/vpr/20230506_dengue_all.pdf
+bd_20240724:
+  format: pdf
+  url: https://dashboard.dghs.gov.bd/osource/images/docs/vpr/20240724_dengue_all.pdf
+bd_20250715:
+  format: pdf
+  url: https://dashboard.dghs.gov.bd/osource/images/docs/vpr/20250715_dengue_all.pdf
+bd_20260903:
+  format: pdf
+  url: https://dashboard.dghs.gov.bd/osource/images/docs/vpr/20260903_dengue_all.pdf
+bd_20261202:
+  format: pdf
+  url: https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2026/11/611403a8-9e28-4a86-87d3-91e3225dd8c5.pdf
+bd_20261208:
+  format: pdf
+  url: https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2026/11/e5ab73d8-7ab7-4d2d-8b62-c7c8332db7ea.pdf
+bd_20261219:
+  format: pdf
+  url: https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2026/11/91c6e841-000b-44ac-987b-9ba3d9c1aa18.pdf
+bd_monthly_record:
+  format: json
+  url: https://data.mendeley.com/public-api/datasets/cgwjshkx5k
+  licence: CC BY 4.0
+bd_monthly:
+  format: xlsx
+  url: https://data.mendeley.com/public-files/datasets/cgwjshkx5k/files/603c72d9-a6b2-441d-9f3b-552ebbda30b8/file_downloaded
+  licence: CC BY 4.0
+  file: dataset.xlsx
+  expected_sha256: 6c59b315619c828f3eb8ca96f396c4af6e93c01ab5007f3e1976bd360f2594a6
+bd_daily_record:
+  format: json
+  url: https://data.mendeley.com/public-api/datasets/z5mvwrfgsz
+  licence: CC BY 4.0
+bd_daily_barisal:
+  format: csv
+  url: https://data.mendeley.com/public-files/datasets/z5mvwrfgsz/files/57be23c8-0027-400f-853c-914e5c90c4d4/file_downloaded
+  licence: CC BY 4.0
+  file: Barisal.csv
+  expected_sha256: d68191e734865ee91980c53dc4cb033287efb117726c69ce9b5544e22c03e2ef
+bd_daily_chittagong:
+  format: csv
+  url: https://data.mendeley.com/public-files/datasets/z5mvwrfgsz/files/c830912f-105c-4bb1-819c-d4e4a538bfe1/file_downloaded
+  licence: CC BY 4.0
+  file: Chittagong.csv
+  expected_sha256: 5f199d714b1ce1dd3c51f610589ac0c3f2a852956fbcd19c91b54e93871c9f76
+bd_daily_dhaka:
+  format: csv
+  url: https://data.mendeley.com/public-files/datasets/z5mvwrfgsz/files/bb46dbd1-f173-4453-880f-d24121ee588d/file_downloaded
+  licence: CC BY 4.0
+  file: Dhaka.csv
+  expected_sha256: 94807b29259a5dbe3860bc0f660716207fb7e5f0bd52de950f7646f586b24890
+bd_daily_khulna:
+  format: csv
+  url: https://data.mendeley.com/public-files/datasets/z5mvwrfgsz/files/c0653d26-0c40-411c-9556-51972d9565b7/file_downloaded
+  licence: CC BY 4.0
+  file: khulna.csv
+  expected_sha256: 78add3e329e9a6506c7cc4b0b0c54fe9b84c2d039bdf77046950cc96ce886a37
+bd_daily_mymensingh:
+  format: csv
+  url: https://data.mendeley.com/public-files/datasets/z5mvwrfgsz/files/f154195b-2970-4237-a3da-f9deb7b4b96d/file_downloaded
+  licence: CC BY 4.0
+  file: Mymensingh.csv
+  expected_sha256: b84259d4bfb9b072c133bf7a664fa1cae11898c93e6a4d856882dfca2804a3bc
+bd_daily_rajshahi:
+  format: csv
+  url: https://data.mendeley.com/public-files/datasets/z5mvwrfgsz/files/94382be9-c56f-4206-b7ba-d2541baf77fb/file_downloaded
+  licence: CC BY 4.0
+  file: Rajshahi.csv
+  expected_sha256: 309200a849c6e6ded4a1263bc61c1ae4d3d67cf175a0c3c792a117f4bafa0d6e
+bd_daily_rangpur:
+  format: csv
+  url: https://data.mendeley.com/public-files/datasets/z5mvwrfgsz/files/cd2622a6-7d20-4c2f-9e9f-c2ef44eb4bcc/file_downloaded
+  licence: CC BY 4.0
+  file: Rangpur.csv
+  expected_sha256: 6a7efdef3d86a82c6375c312d003a07987b7fe37ecbaff21bc55eaa80d9d841d
+bd_daily_sylhet:
+  format: csv
+  url: https://data.mendeley.com/public-files/datasets/z5mvwrfgsz/files/e9eecaa6-e20d-4ed7-aaa6-5f19c75ac588/file_downloaded
+  licence: CC BY 4.0
+  file: Sylhet.csv
+  expected_sha256: b9791cd2315c63738f3cbbf963ea16528d1f204290dacc5a02c6835ed4f0eb1c
+dosm_page:
+  format: html
+  url: https://data.gov.my/data-catalogue/population_state
+  licence: CC BY 4.0
+dosm_state:
+  format: csv
+  url: https://storage.dosm.gov.my/population/population_state.csv
+  licence: CC BY 4.0
+bbs_census:
+  format: html
+  url: https://bbs.portal.gov.bd/pages/static-pages/6922e073933eb65569e27220
+bbs_pocketbook:
+  format: pdf
+  url: https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bbs/2024/12/e1e7c26845ec46deac17c68cdab4ba9f.pdf
+mys_grid:
+  format: json
+  url: https://api.stac.worldpop.org/collections/MYS/items/mys_pop_2024_CN_100m_R2025A_v1
+  licence: CC BY 4.0
+bgd_grid:
+  format: json
+  url: https://api.stac.worldpop.org/collections/BGD/items/bgd_pop_2024_CN_100m_R2025A_v1
+  licence: CC BY 4.0
+era5_record:
+  format: json
+  url: https://cds.climate.copernicus.eu/api/catalogue/v1/collections/reanalysis-era5-single-levels
+  licence: CC BY 4.0
+era5_fields:
+  format: json
+  url: https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-catalogue/resources/reanalysis-era5-single-levels/form_6573223aa1b9ac4dbb2b35ec4b7c4f108d771942181ff1bfe5ab87b494fe79c9.json
+  licence: CC BY 4.0
+era5_terms:
+  format: text
+  url: https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-catalogue/licences/cc-by/cc-byv1_2b61eb0b42e053566cb9447c1d2847a69a275c095e00fca00bad1bf5326a9432.md
+  licence: CC BY 4.0
+open_overview:
+  format: html
+  url: https://opendengue.org/data
+  licence: CC BY 4.0
+open_licence:
+  format: json
+  url: https://api.datacite.org/dois/10.6084/m9.figshare.24259573
+  licence: CC BY 4.0
+open_provenance:
+  format: csv
+  url: https://raw.githubusercontent.com/OpenDengue/master-repo/main/data/raw_data/sourcedata_V1.4.csv
+  licence: CC BY 4.0
+open_spatial:
+  format: zip
+  url: https://raw.githubusercontent.com/OpenDengue/master-repo/main/data/releases/V1.4/Spatial_extract_V1_4.zip
+  licence: CC BY 4.0

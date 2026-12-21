@@ -1,39 +1,99 @@
+# Stage 1 findings apply to the documented snapshot only. Approval concerns verification only.
 country: Bangladesh
 country_code: BD
-# District-week is a proposal pending evidence and the researcher's decision.
-verification: UNVERIFIED
-proposed_spatial_unit: district
-proposed_time_step: week
-fallback_for_review: division_month
-approved_unit: null
+verification: IN_REVIEW
+original_proposal: district_week
+proposed_spatial_unit: division
+proposed_time_step: month
+horizons_months: null
+approved_unit: division_month
+unit_decision:
+  date: "2026-12-21"
+  status: CONDITIONAL
+  scope: further_verification
+  condition: verification against DGHS reports and confirmation of the outcome definition
+  time_step: month
+  modelling_authorised: false
 areas: []
 areas_status: UNVERIFIED
 reporting_delay_days: null
 reporting_delay_status: UNVERIFIED
 population_source: UNVERIFIED
 sources:
-  - id: bd_dghs
-    kind: cases
-    candidate: "DGHS HEOC dengue dashboard and archived reports"
-    verify: "Check hospital admissions versus reported cases, dates, geography and reuse terms."
-    status: UNVERIFIED
-  - id: bd_mendeley
-    kind: cases
-    candidate: "Mendeley Data compilation of Bangladesh divisional dengue counts"
-    verify: "Trace the original provider and confirm the time step and case definition."
-    status: UNVERIFIED
-  - id: bd_cds
-    kind: climate
-    candidate: "Copernicus CDS ERA5 or ERA5-Land"
-    verify: "Check access, fields, availability dates, spatial aggregation and licence."
-    status: UNVERIFIED
-  - id: bd_census
-    kind: population
-    candidate: "Bangladesh national census and official population estimates"
-    verify: "Check area codes, years and geographic boundaries."
-    status: UNVERIFIED
-  - id: bd_worldpop
-    kind: population
-    candidate: "WorldPop population estimates for Bangladesh"
-    verify: "Check release, years, boundaries, aggregation and licence."
-    status: UNVERIFIED
+- id: bd_dghs
+  kind: cases
+  candidate: DGHS HEOC dengue dashboard and archived reports
+  verify: Check hospital admissions versus reported cases, dates, geography and reuse terms.
+  status: PARTIAL
+  probes:
+  - heoc
+  - heoc_dynamic
+  - dghs_archive
+  - dghs_recent
+  - dghs_dec02
+  - dghs_dec08
+  - bd_20220814
+  - bd_20230506
+  - bd_20240724
+  - bd_20250715
+  - bd_20260903
+  - bd_20261202
+  - bd_20261208
+  - bd_20261219
+- id: bd_mendeley
+  kind: cases
+  candidate: Mendeley Data compilation of Bangladesh divisional dengue counts
+  verify: Trace the original provider and confirm the time step and case definition.
+  status: PROVENANCE_PENDING
+  probes:
+  - bd_monthly_record
+  - bd_monthly
+- id: bd_cds
+  kind: climate
+  candidate: Copernicus CDS ERA5 or ERA5-Land
+  verify: Check access, fields, availability dates, spatial aggregation and licence.
+  status: CATALOGUE_ONLY
+  probes:
+  - era5_record
+  - era5_fields
+  - era5_terms
+- id: bd_census
+  kind: population
+  candidate: Bangladesh national census and official population estimates
+  verify: Check area codes, years and geographic boundaries.
+  status: PARTIAL
+  probes:
+  - bbs_census
+  - bbs_pocketbook
+- id: bd_worldpop
+  kind: population
+  candidate: WorldPop population estimates for Bangladesh
+  verify: Check release, years, boundaries, aggregation and licence.
+  status: METADATA_ONLY
+  probes:
+  - bgd_grid
+- id: bd_daily
+  kind: cases
+  candidate: Mendeley division-level daily series, 10.17632/z5mvwrfgsz.1
+  verify: Check calendar completeness, geography and source lineage.
+  probes:
+  - bd_daily_record
+  - bd_daily_barisal
+  - bd_daily_chittagong
+  - bd_daily_dhaka
+  - bd_daily_khulna
+  - bd_daily_mymensingh
+  - bd_daily_rajshahi
+  - bd_daily_rangpur
+  - bd_daily_sylhet
+  status: PROVENANCE_PENDING
+- id: bd_opendengue
+  kind: cases
+  candidate: OpenDengue v1.4 spatial extract, with source register
+  verify: Check administrative level and time resolution jointly.
+  probes:
+  - open_overview
+  - open_licence
+  - open_provenance
+  - open_spatial
+  status: RESOLUTION_MISMATCH

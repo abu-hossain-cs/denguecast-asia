@@ -1,48 +1,111 @@
+# Stage 1 findings apply to the documented snapshot only. Approval concerns verification only.
 country: Malaysia
 country_code: MY
-# Stage 0 records candidates from the project guide. No source has been probed.
-verification: UNVERIFIED
+verification: IN_REVIEW
 proposed_spatial_unit: state
 proposed_time_step: week
-approved_unit: null
+approved_unit: state_week
+unit_decision:
+  date: "2026-12-21"
+  status: CONDITIONAL
+  scope: further_verification
+  condition: aggregate data covering at least five seasons and suitable reuse terms
+  time_step: week
+  modelling_authorised: false
 areas: []
 areas_status: UNVERIFIED
 reporting_delay_days: null
 reporting_delay_status: UNVERIFIED
 population_source: UNVERIFIED
 sources:
-  - id: my_archive
-    kind: cases
-    candidate: "archive.data.gov.my weekly state dengue and DHF files"
-    verify: "Check all-dengue versus DHF-only coverage and reporting weeks."
-    status: UNVERIFIED
-  - id: my_catalogue
-    kind: cases
-    candidate: "data.gov.my current data catalogue"
-    verify: "Check dataset definition, years, state codes and update cadence."
-    status: UNVERIFIED
-  - id: my_state_bulletins
-    kind: cases
-    candidate: "State health department weekly bulletins, including JKN Selangor"
-    verify: "Check available states, extraction quality and redistribution terms."
-    status: UNVERIFIED
-  - id: my_mendeley
-    kind: cases
-    candidate: "Mendeley Data compilation of Malaysian state dengue counts"
-    verify: "Trace the original provider and confirm weekly versus yearly resolution."
-    status: UNVERIFIED
-  - id: my_cds
-    kind: climate
-    candidate: "Copernicus CDS ERA5 or ERA5-Land"
-    verify: "Check access, fields, availability dates, spatial aggregation and licence."
-    status: UNVERIFIED
-  - id: my_census
-    kind: population
-    candidate: "Malaysian national census and official population estimates"
-    verify: "Check area codes, years and geographic boundaries."
-    status: UNVERIFIED
-  - id: my_worldpop
-    kind: population
-    candidate: "WorldPop population estimates for Malaysia"
-    verify: "Check release, years, boundaries, aggregation and licence."
-    status: UNVERIFIED
+- id: my_archive
+  kind: cases
+  candidate: archive.data.gov.my weekly state dengue and DHF files
+  verify: Check all-dengue versus DHF-only coverage and reporting weeks.
+  status: ACCESS_FAILED
+  probes:
+  - archive_home
+  - archive_ms
+  - archive_en
+  - archive_api_ms
+  - archive_api_en
+  - archive_root_api
+- id: my_catalogue
+  kind: cases
+  candidate: data.gov.my current data catalogue
+  verify: Check dataset definition, years, state codes and update cadence.
+  status: NO_MATCH_IN_SNAPSHOT
+  probes:
+  - catalogue_en
+  - catalogue_ms
+- id: my_state_bulletins
+  kind: cases
+  candidate: State health department weekly bulletins, including JKN Selangor
+  verify: Check available states, extraction quality and redistribution terms.
+  status: PARTIAL
+  probes:
+  - selangor_index
+  - selangor_2025_51
+  - selangor_2026_49
+  - johor_2015_34
+  - johor_2024_24
+  - national_2023_48
+  - national_2024_20
+- id: my_mendeley
+  kind: cases
+  candidate: Mendeley Data compilation of Malaysian state dengue counts
+  verify: Trace the original provider and confirm weekly versus yearly resolution.
+  status: ANNUAL_ONLY
+  probes:
+  - my_annual_record
+  - my_annual
+- id: my_cds
+  kind: climate
+  candidate: Copernicus CDS ERA5 or ERA5-Land
+  verify: Check access, fields, availability dates, spatial aggregation and licence.
+  status: CATALOGUE_ONLY
+  probes:
+  - era5_record
+  - era5_fields
+  - era5_terms
+- id: my_census
+  kind: population
+  candidate: Malaysian national census and official population estimates
+  verify: Check area codes, years and geographic boundaries.
+  status: KEYS_CHECKED
+  probes:
+  - dosm_page
+  - dosm_state
+- id: my_worldpop
+  kind: population
+  candidate: WorldPop population estimates for Malaysia
+  verify: Check release, years, boundaries, aggregation and licence.
+  status: METADATA_ONLY
+  probes:
+  - mys_grid
+- id: my_idengue
+  kind: cases
+  candidate: iDengue daily state bulletin and national trends
+  verify: Check freshness, region mapping and availability of past snapshots.
+  probes:
+  - idengue_about
+  - idengue_daily
+  - idengue_trends
+  status: PARTIAL
+- id: my_edengue
+  kind: cases
+  candidate: Published description of restricted eDengue records
+  verify: Confirm access and current terms with the Ministry of Health.
+  probes:
+  - edengue_access
+  status: RESTRICTED
+- id: my_opendengue
+  kind: cases
+  candidate: OpenDengue v1.4 spatial extract, with source register
+  verify: Check administrative level and time resolution jointly.
+  probes:
+  - open_overview
+  - open_licence
+  - open_provenance
+  - open_spatial
+  status: RESOLUTION_MISMATCH

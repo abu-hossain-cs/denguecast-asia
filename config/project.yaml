@@ -5,6 +5,8 @@ paper_title: >-
   A Leakage-Safe, Cross-Country Evaluation in Malaysia and Bangladesh
 random_seed: 42
 
+# The weekly settings describe the primary Malaysia plan. The conditional Bangladesh
+# design has no approved monthly horizon or target mapping. See bangladesh.yaml.
 target: weekly_reported_dengue_cases
 unit: area_week
 horizons_weeks: [1, 2, 4, 8]
