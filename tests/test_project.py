@@ -1,5 +1,6 @@
 """Check the proposed design and repository without accessing observations."""
 
+from datetime import date
 from importlib import import_module
 from pathlib import Path
 
@@ -50,14 +51,12 @@ def test_forecast_and_scoring_policy():
 
 
 def test_held_out_period_defaults_to_locked():
-    # This is a configuration check. No data reader exists in Stage 0.
     lock = PROJECT["locked_test"]
     assert lock["status"] == "locked"
     assert lock["allowed_evaluations"] == 1
-    if not lock["protocol_approved"]:
-        assert lock["start_date"] is None and lock["end_date"] is None
-    else:
-        assert lock["start_date"] <= lock["end_date"]
+    assert lock["start_date"] == date(2027, 1, 1)
+    assert lock["end_date"] == date(2027, 12, 31)
+    assert lock["protocol_approved"] == (PROJECT["protocol"]["approval"] == "approved")
 
 
 @pytest.mark.parametrize(("key", "code"), [("malaysia", "MY"), ("bangladesh", "BD")])

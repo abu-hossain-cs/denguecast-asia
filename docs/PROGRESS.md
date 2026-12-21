@@ -1,3 +1,11 @@
+# Stage 3 · Protocol snapshot ready for author review
+
+[Review package](reviews/STAGE_3.md) · [Analysis plan](PROTOCOL.md) · [PDF](PROTOCOL.pdf) · [Calendar](forecast_origins.csv)
+
+The protocol specifies the conditional study, including every planned issue and target date. The 2027 test window is locked. Local Ruff checks, formatting and 62 tests passed. The calendar can be regenerated without any outcome input. No model was trained, no test outcomes were read and no OSF registration was made. Author approval is pending.
+
+The [Stage 2 commit](https://github.com/abu-hossain-cs/denguecast-asia/commit/5ee51f1af109636d2a6ba11b8808991369bc061d) passed [hosted checks](https://github.com/abu-hossain-cs/denguecast-asia/actions/runs/50842023264).
+
 # Stage 2 · PASS (AI) — awaiting author review
 
 **Evidence cut 21 December 2026** · [Review package](reviews/STAGE_2.md)

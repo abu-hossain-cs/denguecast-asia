@@ -32,3 +32,31 @@ jobs:
         run: uv run --locked ruff format --check .
       - name: Run tests
         run: uv run --locked pytest -q
+
+  # Only the initial protocol push on top of the reviewed literature commit is eligible.
+  # The tag identifies the analysis plan. It never changes approval or data access.
+  protocol-snapshot:
+    needs: checks
+    if: >-
+      github.event_name == 'push' &&
+      github.repository == 'abu-hossain-cs/denguecast-asia' &&
+      github.ref == 'refs/heads/main' &&
+      github.event.before == '5ee51f1af109636d2a6ba11b8808991369bc061d' &&
+      github.event.head_commit.message == 'Freeze Stage 3 protocol v1, calendar and guarded test access'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Create protocol-v1 once without moving any existing tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          api="repos/$GITHUB_REPOSITORY/git"
+          if existing=$(gh api "$api/ref/tags/protocol-v1" --jq '.object.sha' 2>/dev/null); then
+            test "$existing" = "$GITHUB_SHA"
+          else
+            gh api --method POST "$api/refs" -f ref=refs/tags/protocol-v1 -f sha="$GITHUB_SHA" --silent
+          fi
+          test "$(gh api "$api/ref/tags/protocol-v1" --jq '.object.sha')" = "$GITHUB_SHA"

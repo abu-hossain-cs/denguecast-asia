@@ -8,6 +8,8 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
+from ..holdout import guard_period
+
 MONTHS = [
     "January",
     "February",
@@ -56,6 +58,8 @@ def daily_csv(path: Path) -> dict:
             for line in file
             if line.partition(",")[0].strip()
         ]
+    if dates:
+        guard_period(min(dates), max(dates))
     return {"columns": header, **calendar(dates)}
 
 
@@ -111,6 +115,7 @@ def workbook_keys(path: Path, country: str) -> dict:
         years = [
             int(v) for (_, n), v in values.items() if n == 3 and re.fullmatch(r"(19|20)\d\d", v)
         ]
+        guard_period(date(min(years), 1, 1), date(max(years), 12, 31))
         return {
             "years": years,
             "area_labels": [values["A", i] for i in range(5, 20)],
@@ -131,6 +136,7 @@ def workbook_keys(path: Path, country: str) -> dict:
     ]
     areas = sorted({k[0] for k in keys})
     years = sorted({k[1] for k in keys})
+    guard_period(date(min(years), 1, 1), date(max(years), 12, 31))
     missing = {
         (a, y, m)
         for a in areas
@@ -189,6 +195,9 @@ def spatial(path: Path, register: Path) -> dict:
                     groups[labels[4], level, period, case].append(
                         (labels[1], labels[8], labels[9], source)
                     )
+    if groups:
+        ends = [date.fromisoformat(r[2]) for group in groups.values() for r in group]
+        guard_period(min(ends), max(ends))
     return {
         " / ".join(k): {
             "rows": len(v),

@@ -3,13 +3,15 @@
 import hashlib
 import json
 import os
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.error import HTTPError
 from urllib.parse import parse_qsl, quote, urlencode, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 
 import yaml
+
+from ..holdout import guard_period
 
 CDS = "https://cds.climate.copernicus.eu/api"
 COLLECTION = "reanalysis-era5-single-levels"
@@ -66,6 +68,12 @@ def blank(name: str, spec: dict) -> dict:
 
 
 def fetch(name: str, spec: dict, directory: Path, *, location: str | None = None) -> dict:
+    # Live structural probes may expose current counts. Stop before the network request.
+    if name in {"idengue_daily", "idengue_trends", "heoc", "heoc_dynamic"} or (
+        spec["format"] in {"csv", "xlsx", "zip", "pdf"} and not spec.get("expected_sha256")
+    ):
+        today = datetime.now(timezone(timedelta(hours=8))).date()
+        guard_period(today, today)
     row = blank(name, spec)
     req = Request(
         location or row["source_url"],

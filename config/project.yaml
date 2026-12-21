@@ -5,8 +5,8 @@ paper_title: >-
   A Leakage-Safe, Cross-Country Evaluation in Malaysia and Bangladesh
 random_seed: 42
 
-# The weekly settings describe the primary Malaysia plan. The conditional Bangladesh
-# design has no approved monthly horizon or target mapping. See bangladesh.yaml.
+# The monthly comparison is conditional on verified, comparable native calendar counts.
+# Protocol settings are design choices. They do not grant data or modelling clearance.
 target: weekly_reported_dengue_cases
 unit: area_week
 horizons_weeks: [1, 2, 4, 8]
@@ -59,10 +59,26 @@ validation:
     - false_alarm_rate
     - lead_time
     - brier_score
+protocol:
+  version: protocol-v1
+  approval: pending
+  validation_years: [2023, 2024, 2025]
+  tuning_end: 2025-09-30
+  tuning_as_of: 2025-10-31
+  calibration_start: 2026-01-01
+  calibration_end: 2026-09-30
+  calibration_as_of: 2026-10-31
+  weekly_end: Saturday
+  issue_clock: "23:59:59"
+  monthly_horizons: [1, 2]
+  monthly_transfer: conditional
+  alert_probability: 0.50
+  xai_horizons: {week: 4, month: 1}
+  bootstrap_draws: 2000
 locked_test:
-  # No period has been chosen. A missing date does not grant access.
-  start_date: null
-  end_date: null
+  # Inclusive target end dates. Even earlier issue dates can predict locked outcomes.
+  start_date: 2027-01-01
+  end_date: 2027-12-31
   status: locked
   allowed_evaluations: 1
   protocol_approved: false
@@ -70,6 +86,8 @@ locked_test:
 xai:
   examples_per_country: {true_alerts: 3, false_alarms: 3, misses: 3}
   selection: top_per_category
+  rank_by: {true_alerts: probability_desc, false_alarms: probability_desc, misses: probability_asc}
+  ties: [target_end, area_id, issue_date]
   interpretation: predictive_association_only
 disclaimer: >-
   Research tool. Not an official health warning. For official advice follow

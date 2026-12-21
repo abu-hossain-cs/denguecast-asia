@@ -1,6 +1,12 @@
 # denguecast-asia
 Probabilistic climate-informed dengue early warning for Malaysia and Bangladesh
 
+**Stage 3 · Protocol v1 awaiting author review**
+
+[Stage 3 review](docs/reviews/STAGE_3.md) · [Protocol](docs/PROTOCOL.md) · [PDF](docs/PROTOCOL.pdf) · [All forecast dates](docs/forecast_origins.csv)
+
+The design reserves 2027 outcomes for one final evaluation. No test data were accessed. The analysis plan does not certify data availability or author approval.
+
 **Stage 2 · PASS (AI) — awaiting author review**
 
 The [Stage 2 review](docs/reviews/STAGE_2.md) links the [19 papers and one correction](paper/literature/READING_LIST.md), [Excel workbook](https://raw.githubusercontent.com/abu-hossain-cs/denguecast-asia/main/paper/literature/literature_matrix.xlsx), [five comparisons](paper/literature/COMPARISONS.md) and [manuscript drafts](paper/sections/). AI extraction and author verification are tracked separately.
@@ -44,8 +50,8 @@ project status page. It contains no risk map or warnings.
 
 **Probabilistic Climate-Informed Dengue Early Warning in Tropical Asia: A Leakage-Safe, Cross-Country Evaluation in Malaysia and Bangladesh**
 
-The primary Malaysia design covers 1, 2, 4 and 8 weeks ahead. Bangladesh monthly
-horizons remain undecided. The study will compare
+The primary Malaysia design covers 1, 2, 4 and 8 weeks ahead. The proposed common monthly
+horizons are 1 and 2 calendar months, conditional on comparable reported counts. The study will compare
 23 predicted quantiles against a seasonal-naive baseline using relative Weighted
 Interval Score. Each input must have been available on the forecast issue date.
 Weekly data coverage, delays, licensing and cross-country comparability require verification.
@@ -88,6 +94,4 @@ cannot establish that a hosted run passed.
 
 Keep credentials in local account configuration or GitHub secrets. Never include
 keys, private URLs or source files in the public log. Record only measurements
-supported by source evidence. The final test window has no dates yet. The Stage 3
-data reader must enforce access control, and Stage 5 must test leakage in actual
-features before any experimental result counts.
+supported by source evidence. Use the [guarded reader](src/denguecast/holdout.py) on dated partitions before opening observations. The 2027 test window is closed. A separate leakage check on actual features must pass before any experiment counts.

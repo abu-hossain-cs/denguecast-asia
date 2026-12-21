@@ -5,8 +5,10 @@ import hashlib
 import json
 import re
 from collections import Counter
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from ..holdout import TestPeriodLocked, guard_period
 from .indexes import catalogue, idengue, pdf_structure, release_audit, selangor
 from .structure import daily_csv, dosm, spatial, workbook_keys
 
@@ -20,6 +22,14 @@ def checked(directory: Path) -> tuple[dict, dict]:
             states[key] = row["status"]
             if row["status"] != "OK" or key in paths:
                 continue
+            captured = row.get("accessed_at_utc")
+            if not captured:
+                raise TestPeriodLocked("Missing archive date")
+            ts = datetime.fromisoformat(captured)
+            if ts.tzinfo is None:
+                raise TestPeriodLocked("Unknown archive time zone")
+            last = ts.astimezone(timezone(timedelta(hours=8))).date()
+            guard_period(last, last)
             path = directory / f"{key}.{row['format']}"
             with path.open("rb") as stream:
                 digest = hashlib.file_digest(stream, "sha256").hexdigest()
@@ -57,6 +67,8 @@ def inventory(directory: Path) -> dict:
     def capture(name, func, *args):
         try:
             out[name] = func(*args)
+        except TestPeriodLocked:
+            raise
         except Exception as exc:
             # Unfamiliar formats must not silently become zero counts or raw data in logs.
             errors[name] = type(exc).__name__

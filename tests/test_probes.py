@@ -94,7 +94,8 @@ def test_pinned_checksum_mismatch_is_blocked_and_never_overwritten(tmp_path, mon
 def test_edited_local_download_fails_recheck(tmp_path):
     (tmp_path / "x.csv").write_bytes(b"modified")
     (tmp_path / "manifest.csv").write_text(
-        "resource_id,status,format,sha256,size_bytes\nx,OK,csv,0,8\n"
+        "resource_id,status,format,sha256,size_bytes,accessed_at_utc\n"
+        "x,OK,csv,0,8,2026-12-21T00:00:00+00:00\n"
     )
     with pytest.raises(ValueError, match="no longer matches"):
         checked(tmp_path)
