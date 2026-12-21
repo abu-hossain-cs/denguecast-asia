@@ -1,0 +1,8 @@
+project:
+  type: default
+  output-dir: _site
+  render: [index.qmd]
+format:
+  dashboard:
+    theme: cosmo
+    css: status.css

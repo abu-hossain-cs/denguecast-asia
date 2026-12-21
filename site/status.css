@@ -1,0 +1,74 @@
+/* Temporary status page. No live indicators are shown before validation. */
+body.quarto-dashboard {
+  background-color: #f2f7f6;
+  color: #142f41;
+}
+
+#quarto-dashboard-header .navbar,
+.navbar {
+  background: #123144 !important;
+  padding-block: 0.85rem;
+}
+
+.navbar .navbar-title,
+.navbar .navbar-brand, .navbar .navbar-brand-container {
+  color: #fff !important;
+  font-weight: 650;
+}
+
+.quarto-dashboard .card:has(.project-status) {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+.project-status {
+  max-width: 45rem;
+  margin: clamp(1.5rem, 8vh, 5.5rem) auto;
+  padding: clamp(1.25rem, 4vw, 3rem);
+  border-top: 0.3rem solid #13766f;
+  border-radius: 0.55rem;
+  background: white;
+  box-shadow: 0 0.4rem 1.7rem rgba(18, 49, 68, 0.07);
+  font-size: 1.06rem;
+  line-height: 1.55;
+}
+
+.project-status .eyebrow {
+  color: #0b6b66;
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: 0.76rem;
+  letter-spacing: 0.1em;
+}
+
+.project-status .status-title {
+  display: block;
+  margin: 0.55rem 0 0.85rem;
+  color: #123144;
+  font-size: clamp(1.7rem, 4vw, 2.4rem);
+  font-weight: 680;
+  letter-spacing: -0.035em;
+  line-height: 1.12;
+}
+
+.study-note {
+  border-top: 1px solid #d9e5e6;
+  margin-top: 1.7rem;
+  padding-top: 1.1rem;
+  font-size: 0.92rem;
+  color: #3b5665;
+}
+
+.study-note p {
+  margin-bottom: 0;
+}
+
+@media (max-width: 38rem) {
+  .project-status {
+    margin: 0.8rem auto;
+  }
+  .quarto-dashboard .card-body:has(.project-status) {
+    padding: 0.2rem;
+  }
+}

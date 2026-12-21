@@ -1,0 +1,10 @@
+# Development stub. Confirm software contributors before any public release.
+# Manuscript authorship, repository URL and DOI remain undecided.
+cff-version: 1.2.0
+message: "Development snapshot. Please confirm contributor details before citing a release."
+title: "DengueCast Asia"
+type: software
+authors:
+  - name: "DengueCast Asia contributors"
+version: "0.0.1.dev0"
+license: MIT

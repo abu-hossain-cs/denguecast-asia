@@ -1,0 +1,74 @@
+name: "DengueCast Asia"
+slug: denguecast-asia
+paper_title: >-
+  Probabilistic Climate-Informed Dengue Early Warning in Tropical Asia:
+  A Leakage-Safe, Cross-Country Evaluation in Malaysia and Bangladesh
+random_seed: 42
+
+target: weekly_reported_dengue_cases
+unit: area_week
+horizons_weeks: [1, 2, 4, 8]
+quantiles:
+  - 0.01
+  - 0.025
+  - 0.05
+  - 0.10
+  - 0.15
+  - 0.20
+  - 0.25
+  - 0.30
+  - 0.35
+  - 0.40
+  - 0.45
+  - 0.50
+  - 0.55
+  - 0.60
+  - 0.65
+  - 0.70
+  - 0.75
+  - 0.80
+  - 0.85
+  - 0.90
+  - 0.95
+  - 0.975
+  - 0.99
+
+forecast_date:
+  cases_cutoff: as_of_minus_reporting_delay
+  climate_cutoff: as_of
+  require_available_at_issue: true
+  future_observations: forbidden
+outbreak:
+  comparison: ">"
+  reference: historical_mean_plus_sd_multiple
+  group_by: [country, area_id, epi_week]
+  sd_multiple: 2
+  past_seasons_only: true
+validation:
+  method: rolling_origin_by_season
+  model_selection: validation_only
+  primary_metric: relative_wis
+  reference_model: seasonal_naive
+  secondary_metrics:
+    - coverage_50
+    - coverage_90
+    - median_mae
+    - sensitivity
+    - false_alarm_rate
+    - lead_time
+    - brier_score
+locked_test:
+  # No period has been chosen. A missing date does not grant access.
+  start_date: null
+  end_date: null
+  status: locked
+  allowed_evaluations: 1
+  protocol_approved: false
+
+xai:
+  examples_per_country: {true_alerts: 3, false_alarms: 3, misses: 3}
+  selection: top_per_category
+  interpretation: predictive_association_only
+disclaimer: >-
+  Research tool. Not an official health warning. For official advice follow
+  the Ministry of Health Malaysia or DGHS Bangladesh.

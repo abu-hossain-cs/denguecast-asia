@@ -1,0 +1,17 @@
+# Decisions
+
+All dates use Malaysia time. Entries describe software setup and the existing
+research plan. The researcher has not approved a study protocol or a data source.
+
+| Date | Decision | Reason | Evidence |
+| --- | --- | --- | --- |
+| 2026-12-21 | Start with Stage 0 only. | The build prompt requires a separate session for each stage and a passing checkpoint before advancing. | P06 Master Build Prompt v1.0, “Read this before you start” and Stage 0. |
+| 2026-12-21 | Use Python 3.12, uv and a small initial environment. | The setup and configuration tests only need PyYAML, Ruff, pytest and pre-commit. Add scientific packages when their stage requires them. | [Project settings](../pyproject.toml) and [dependency lock](../uv.lock). |
+| 2026-12-21 | Use 42 as the initial seed. | The prompt requests a reproducible seed without specifying a value. No experiments have used it. | [Project configuration](../config/project.yaml). |
+| 2026-12-21 | Carry forward the four horizons, 23 quantiles and prior-season outbreak rule. | These are fixed design inputs from the master prompt. | [Project configuration](../config/project.yaml) and [tests](../tests/test_project.py). |
+| 2026-12-21 | Leave the test period locked with both dates unset. | The researcher will review dates at the protocol stage. A setting alone cannot enforce data access. | P06 Master Build Prompt, Stages 3 and 11. |
+| 2026-12-21 | Treat both sets of sources and reporting delays as unverified. | The guide lists candidates. Stage 1 must establish evidence before approval of coverage or resolution. | Guide pp. 7–8 and 21–24, [Malaysia](../config/malaysia.yaml), [Bangladesh](../config/bangladesh.yaml). |
+| 2026-12-21 | Keep raw downloads out of Git and use header-only provenance and experiment logs. | There is no evidence of reuse rights and there are no experiments. | [Git exclusions](../.gitignore), [manifest](../data/raw/manifest.csv), [log](EXPERIMENT_LOG.csv). |
+| 2026-12-21 | Keep the original MIT copyright and use collective contributor attribution in the software citation stub. | No person, institutional affiliation or paper authorship has been confirmed. | [Citation stub](../CITATION.cff) and guide p. 23. |
+| 2026-12-21 | Run CI on pushes, pull requests and manual dispatch. | Pushes are required by Stage 0. The other triggers support review and rechecks without data credentials. | [Workflow](../.github/workflows/tests.yml) and [uv integration guide](https://docs.astral.sh/uv/guides/integration/github/). |
+| 2026-12-21 | Preserve the existing repository and enable tracking of Quarto sources. | The initial Python ignore file excluded the entire site folder. Only the generated site should be ignored. | [Initial commit](https://github.com/abu-hossain-cs/denguecast-asia/commit/89a9d213c8951fe38c74fe10d9aa447942c9ac41) and [updated ignore rules](../.gitignore). |

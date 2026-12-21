@@ -169,8 +169,8 @@ conda-meta/
 # Rope project settings
 .ropeproject
 
-# mkdocs/Zensical documentation
-/site
+# Quarto sources live under /site. Only generated pages are ignored.
+/site/_site/
 
 # mypy
 .mypy_cache/
@@ -221,3 +221,29 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# DengueCast Asia project environment
+.uv-cache/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.quarto/
+_freeze/
+
+# Local credentials and data
+.env.*
+!.env.example
+.cdsapirc
+*.key
+*.pem
+*.p12
+credentials.json
+secrets.yaml
+config/local.*
+
+# Only a metadata manifest is shareable until the licence is verified.
+/data/raw/*
+!/data/raw/manifest.csv
+/data/processed/*
+!/data/processed/.gitkeep

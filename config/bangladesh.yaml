@@ -1,0 +1,39 @@
+country: Bangladesh
+country_code: BD
+# District-week is a proposal pending evidence and the researcher's decision.
+verification: UNVERIFIED
+proposed_spatial_unit: district
+proposed_time_step: week
+fallback_for_review: division_month
+approved_unit: null
+areas: []
+areas_status: UNVERIFIED
+reporting_delay_days: null
+reporting_delay_status: UNVERIFIED
+population_source: UNVERIFIED
+sources:
+  - id: bd_dghs
+    kind: cases
+    candidate: "DGHS HEOC dengue dashboard and archived reports"
+    verify: "Check hospital admissions versus reported cases, dates, geography and reuse terms."
+    status: UNVERIFIED
+  - id: bd_mendeley
+    kind: cases
+    candidate: "Mendeley Data compilation of Bangladesh divisional dengue counts"
+    verify: "Trace the original provider and confirm the time step and case definition."
+    status: UNVERIFIED
+  - id: bd_cds
+    kind: climate
+    candidate: "Copernicus CDS ERA5 or ERA5-Land"
+    verify: "Check access, fields, availability dates, spatial aggregation and licence."
+    status: UNVERIFIED
+  - id: bd_census
+    kind: population
+    candidate: "Bangladesh national census and official population estimates"
+    verify: "Check area codes, years and geographic boundaries."
+    status: UNVERIFIED
+  - id: bd_worldpop
+    kind: population
+    candidate: "WorldPop population estimates for Bangladesh"
+    verify: "Check release, years, boundaries, aggregation and licence."
+    status: UNVERIFIED

@@ -1,0 +1,48 @@
+country: Malaysia
+country_code: MY
+# Stage 0 records candidates from the project guide. No source has been probed.
+verification: UNVERIFIED
+proposed_spatial_unit: state
+proposed_time_step: week
+approved_unit: null
+areas: []
+areas_status: UNVERIFIED
+reporting_delay_days: null
+reporting_delay_status: UNVERIFIED
+population_source: UNVERIFIED
+sources:
+  - id: my_archive
+    kind: cases
+    candidate: "archive.data.gov.my weekly state dengue and DHF files"
+    verify: "Check all-dengue versus DHF-only coverage and reporting weeks."
+    status: UNVERIFIED
+  - id: my_catalogue
+    kind: cases
+    candidate: "data.gov.my current data catalogue"
+    verify: "Check dataset definition, years, state codes and update cadence."
+    status: UNVERIFIED
+  - id: my_state_bulletins
+    kind: cases
+    candidate: "State health department weekly bulletins, including JKN Selangor"
+    verify: "Check available states, extraction quality and redistribution terms."
+    status: UNVERIFIED
+  - id: my_mendeley
+    kind: cases
+    candidate: "Mendeley Data compilation of Malaysian state dengue counts"
+    verify: "Trace the original provider and confirm weekly versus yearly resolution."
+    status: UNVERIFIED
+  - id: my_cds
+    kind: climate
+    candidate: "Copernicus CDS ERA5 or ERA5-Land"
+    verify: "Check access, fields, availability dates, spatial aggregation and licence."
+    status: UNVERIFIED
+  - id: my_census
+    kind: population
+    candidate: "Malaysian national census and official population estimates"
+    verify: "Check area codes, years and geographic boundaries."
+    status: UNVERIFIED
+  - id: my_worldpop
+    kind: population
+    candidate: "WorldPop population estimates for Malaysia"
+    verify: "Check release, years, boundaries, aggregation and licence."
+    status: UNVERIFIED
