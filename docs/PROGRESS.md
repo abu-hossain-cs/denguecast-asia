@@ -1,4 +1,10 @@
-# Stage 2 · Literature support
+# Stage 2 · PASS (AI) — awaiting author review
+
+**Evidence cut 21 December 2026** · [Review package](reviews/STAGE_2.md)
+
+The researcher authorised full-text AI extraction in place of the personal-reading gate. All 19 papers have extraction notes. The scoring correction is linked separately. Five comparisons, the gap and novelty draft, Introduction and Related Work are ready for review. Author checks remain at zero. Local lint, formatting and 38 tests passed. The amendment permits Stage 3 protocol work. No data source, outcome or test access was approved by this amendment.
+
+## Earlier Stage 2 setup, superseded by the amendment
 
 **21 December 2026 · Review tools ready. Researcher checkpoint pending.**
 

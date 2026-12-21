@@ -1,0 +1,222 @@
+[
+  {
+    "record": 1,
+    "key": "lu2025-560caa",
+    "problem": "Forecast weekly reports in Penang when mosquito biting varies with the weather.",
+    "method": "Weekly counts aggregated across five regions, 2014–20. Rainfall and temperature inform a biting rate in an SI–SIR model with ARIMAX. Repeated four-week forecasts.",
+    "result": "The ten-round analysis reports 20.24% mean relative error. The extended 37-round analysis reports 15.42% over a different period.",
+    "gap": "Sharp changes were harder to predict. Check the smoothing window and weather availability at each origin before treating this as an operational benchmark.",
+    "relevance": "Local mechanistic comparator. Use the direct PDF because the journal landing page previously served a different title.",
+    "locations": "3, 7–14 · Tables 4–5",
+    "source": null
+  },
+  {
+    "record": 2,
+    "key": "lu2025-3280bc",
+    "problem": "Assess weather-dependent transmission and forecast error across mobility restrictions in Selangor.",
+    "method": "Weekly cases, precipitation, humidity and temperature, 2014–20. Regression plus LSTM residual correction estimates biting rates for a compartment model. Fit weeks 1–261 and evaluate 262–365.",
+    "result": "Reported MAPE rose from 13.97% before restrictions to 87.03% during them.",
+    "gap": "A retrospective weather path may differ from information available to a forecaster. The change in errors alone cannot identify a policy effect.",
+    "relevance": "Malaysian regime sensitivity. Preserve the 2025 issue year and flag the 2024 online date.",
+    "locations": "3–5, 9–15 · Tables 5–6",
+    "source": null
+  },
+  {
+    "record": 3,
+    "key": "almobin2026-0628c8",
+    "problem": "Predict next-day national dengue reports in Bangladesh with delayed weather associations.",
+    "method": "DGHS and meteorology, 2010–24. Earlier monthly labels (2010–19) were stochastically disaggregated. Fourteen-day inputs, sequential feature selection and neural models. Test begins September 2023.",
+    "result": "ANN gave RMSE 145.02 and MAE 85.23. The reported 59.35% contribution of lagged weather is model dependent.",
+    "gap": "Generated daily observations cannot establish daily surveillance accuracy. Three- to seven-day lags are predictor history, not forecast leads.",
+    "relevance": "Bangladesh comparator. Preserve observed reporting intervals and audit all preprocessing by origin.",
+    "locations": "4–5, 10, 18, 20–22, 28–29",
+    "source": "EP4.05"
+  },
+  {
+    "record": 4,
+    "key": "majeed2023-d68abf",
+    "problem": "Can spatial attention improve monthly dengue prediction across five Malaysian states?",
+    "method": "Weekly surveillance combined with satellite rain, land surface temperature, land and demographic features. Stacked spatial attention LSTM versus LSTM with one to six months of history.",
+    "result": "Table 2 reports average RMSE 3.17 for the attention model versus 4.15 for LSTM.",
+    "gap": "The article gives different starting years, 2010 and 2011, ending in 2016. Input length does not establish prediction lead or as-issued validation.",
+    "relevance": "Spatial modelling precedent. Attention weights alone cannot show stability across countries.",
+    "locations": "5–7, 14–15, 19–20 · Table 2",
+    "source": "EP2.24"
+  },
+  {
+    "record": 5,
+    "key": "yavarinejad2021-8567f2",
+    "problem": "Can local weather indices separate outbreak weeks in Kuala Lumpur and Putrajaya?",
+    "method": "209 weeks in 2010–13. TempeRain combines minimum temperatures over the current and prior five weeks with rain lagged two weeks. Five WEKA classifiers and tenfold validation.",
+    "result": "The Bayesian network attained 92.35% classification accuracy in Table 5.",
+    "gap": "The availability of current-week inputs and temporal independence of folds matter for forward warnings. Accuracy leaves probabilistic reliability unresolved.",
+    "relevance": "Malaysian outbreak classification. Define the issue timestamp and score event probabilities separately.",
+    "locations": "5–10 · Table 5",
+    "source": null
+  },
+  {
+    "record": 6,
+    "key": "hasan2024-c29056",
+    "problem": "Estimate short-term weather associations and examine a separate dengue projection for Bangladesh.",
+    "method": "Monthly reports, 2000–22, and Dhaka station weather. Time-series Poisson regression with weather lags plus a separate ARIMA projection.",
+    "result": "Reported incidence rate ratios were 1.26 per degree of mean temperature and 1.08 and 1.17 per cm of rain at lags one and two months. The ARIMA projection was relatively flat.",
+    "gap": "One station limits geographic interpretation. Regression associations do not establish gains in future forecast scores.",
+    "relevance": "Bangladesh lag rationale. Compare models with and without weather on identical targets.",
+    "locations": "2–4, 7 · Fig. 4",
+    "source": "EP4.24"
+  },
+  {
+    "record": 7,
+    "key": "hamedin2026-69f18f",
+    "problem": "How much weekly dengue variation in Malaysia reflects local seasonality and trend?",
+    "method": "National and state records, 2022–24. STL decomposition and ARIMA or SARIMA models selected using AICc and residual diagnostics.",
+    "result": "The authors found stronger trend than seasonality in most states, with substantial state variation in seasonal strength.",
+    "gap": "Three years and in-sample diagnostics do not establish multi-season out-of-sample performance.",
+    "relevance": "Local baseline choice. Evaluate seasonal and recent-count baselines by state.",
+    "locations": "2–9 · Tables 1–4",
+    "source": null
+  },
+  {
+    "record": 8,
+    "key": "mdiderus2023-8e603e",
+    "problem": "How did reported Malaysian dengue change during the pandemic period?",
+    "method": "Clinical and laboratory surveillance in eDengue, 2014–21, by epidemiological week and geography. Compare 2014–19 with 2020–21 using annual incidence rate ratios.",
+    "result": "The study reports a 44% fall in mean national case counts during the pandemic period relative to the earlier period.",
+    "gap": "Care seeking, reporting and exposure changed together. A temporal contrast cannot isolate a single cause.",
+    "relevance": "Local surveillance context. Separate counts from incidence and prespecify sensitivity to 2020–21.",
+    "locations": "1–3, 5–7, 11 · Table 3",
+    "source": null
+  },
+  {
+    "record": 9,
+    "key": "clarke2024-6b159d",
+    "problem": "How can disparate dengue series be curated for comparative work?",
+    "method": "OpenDengue v1.2 combines surveillance sources, standardises metadata and checks records. Processing includes conversion of cumulative totals, source prioritisation and some gap interpolation.",
+    "result": "The publication describes over 56 million cases across 102 countries in 1924–2023, including subnational records for 40 countries.",
+    "gap": "A harmonised series can contain interpolation or later revisions. The article cannot certify vintage coverage for a particular local panel.",
+    "relevance": "Data provenance. Verify each extract, geographic definition and time stamp independently of database-wide coverage.",
+    "locations": "1, 4–11 · methods and technical validation",
+    "source": null
+  },
+  {
+    "record": 10,
+    "key": "bracher2021-b8b585",
+    "problem": "How can forecasters compare predictive distributions submitted as quantiles?",
+    "method": "Derives a proper weighted interval score (WIS) from the median and central intervals. Illustrates 11 intervals plus the median in simulations and influenza forecasting.",
+    "result": "The score separates dispersion and penalties for observations outside the intervals. Examples approximate the continuous ranked probability score with a sufficiently rich grid.",
+    "gap": "WIS alone does not establish interval calibration. Scale and choice of quantiles affect comparisons.",
+    "relevance": "Scoring foundation. Keep counts on a common scale, report coverage and read the published correction alongside this paper.",
+    "locations": "2–5, 8–12 · Eq. 2 and §3.2",
+    "source": null
+  },
+  {
+    "record": 11,
+    "key": "pollett2021-feb98e",
+    "problem": "What should an epidemic forecasting study report so that readers can assess its design?",
+    "method": "Three Delphi rounds involving 46 participants and a consensus process produced the EPIFORGE 2020 reporting guidance.",
+    "result": "The final 19-item checklist addresses targets, data, validation, uncertainty, reproducibility and reporting of prospective or retrospective use.",
+    "gap": "A reporting checklist cannot certify the quality, calibration or readiness of a particular model.",
+    "relevance": "Reporting standard. Explicitly describe forecast origins, input vintages, comparators and limitations.",
+    "locations": "3–9 · Table 1",
+    "source": null
+  },
+  {
+    "record": 12,
+    "key": "bhowmik2023-4afdfb",
+    "problem": "Describe recent Bangladesh dengue burden against historical reports.",
+    "method": "Descriptive DGHS summaries by year (2000–22) and month (2008–22), including a partial final year. Compare seasonal patterns, cases and deaths.",
+    "result": "Through 15 December 2022 the authors report 61,089 cases and 269 deaths, with October contributing the largest monthly share of cases that year.",
+    "gap": "The last period is incomplete. National summaries cannot verify complete division-level series or an operational forecasting design.",
+    "relevance": "Bangladesh surveillance context. Check truncation, geography and case definitions before modelling.",
+    "locations": "2–6 · Tables 1–3 and Fig. 2",
+    "source": null
+  },
+  {
+    "record": 13,
+    "key": "bracher2022-f409c8",
+    "problem": "Correct the numerical scoring example and figures in the interval forecast paper.",
+    "method": "The authors revise the worked calculation in §3.2, update Figures 2–3 and identify the corrected code.",
+    "result": "At observation 190 the corrected WIS values are 105.3 for F and 88.9 for G. The ordering is unchanged.",
+    "gap": "This notice corrects the example. It supplies no independent disease evaluation.",
+    "relevance": "Companion to record 10. Use corrected examples for checks and exclude this notice from the paper count.",
+    "locations": "1–3 · correction and Figs. 2–3",
+    "source": null
+  },
+  {
+    "record": 14,
+    "key": "campbell2026-b99cf1",
+    "problem": "How did an operational Vietnamese forecasting system perform against seasonal expectations?",
+    "method": "D-MOSS issued monthly provincial forecasts, July 2019–September 2022. Four Bayesian space-time models combine hydroclimate inputs with surveillance in an adaptive ensemble, one to six months ahead.",
+    "result": "Overall RMSE was 17.8% lower than for the seasonal benchmark. An early peak in 2022 challenged the system.",
+    "gap": "Four decision scenarios were assessed for 2020. Timing errors, reporting delays and performance in another country remain distinct questions.",
+    "relevance": "Operational benchmark. Compare forecast performance and alert usefulness separately, preserving release history.",
+    "locations": "4–8, 11–12, 17–22 · performance and decision scenarios",
+    "source": "EP3.01"
+  },
+  {
+    "record": 15,
+    "key": "shiddik2026-e46e78",
+    "problem": "Can district-level features identify elevated risk and support early warning in Bangladesh?",
+    "method": "64 districts, annual 2017–24 and monthly 2022–24. Machine learning, MLP and ConvLSTM classification, SHAP and Bayesian spatial models. Hold out 2024.",
+    "result": "At a probability cutoff of 0.30 the monthly test recall was 0.881 and ROC AUC 0.810. The authors illustrate future risk maps.",
+    "gap": "Clarify the risk definition given mean and percentile wording. A temporal classification test does not establish calibrated count distributions, a fixed operational lead or external transfer.",
+    "relevance": "Closest Bangladesh alert comparator. Separate alert discrimination, reliability and verified deployment.",
+    "locations": "2–5, 8–9, 12–14 · §3.3 and Figs. 3, 5",
+    "source": "EP3.05"
+  },
+  {
+    "record": 16,
+    "key": "ismail2022-29d253",
+    "problem": "How far ahead can local Malaysian reports be predicted with field and surveillance data?",
+    "method": "Selayang and Bandar Baru Bangi, 81 weeks. Weather, entomology, interventions and case data. Fit weeks 1–70 and test 71–81 at leads one to four with regression, hierarchical and machine learning models.",
+    "result": "Random forest had median MAPE 5.4602% versus 8.3186% after dropping two variables. The authors express 100 minus MAPE as accuracy.",
+    "gap": "Only two sites and 11 test weeks. Field measurements may be unavailable at state scale. Point errors leave interval coverage unresolved.",
+    "relevance": "Local weekly comparator. Evaluate available predictors under identical timelines and retain MAPE as a study-specific measure.",
+    "locations": "3, 5, 7–12 · Tables 3–4",
+    "source": "EP3.15"
+  },
+  {
+    "record": 17,
+    "key": "mills2025-66d182",
+    "problem": "How do probabilistic approaches compare for short-term provincial dengue forecasts in northern Peru?",
+    "method": "Fourteen provinces with monthly reports from May 2010 to December 2021. Expanding one-month forecasts in 2018–21. Bayesian spatial climate models, SARIMA, neural models and a median ensemble.",
+    "result": "On log(cases + 1), the median ensemble had WIS 0.34 versus baseline 0.38. Its nominal 95% interval covered 95.2% and alert AUC was 0.88.",
+    "gap": "Scores on transformed outcomes cannot be compared numerically with raw-count scores. The evaluation does not establish performance after international transfer.",
+    "relevance": "Probabilistic benchmark. Compare paired forecasts on the same scale and examine interval width and alert skill.",
+    "locations": "3–7, 10–13, 15–17 · Table 2 and Figs. 4–5",
+    "source": "EP1.01"
+  },
+  {
+    "record": 18,
+    "key": "shiddik2026-3690f9",
+    "problem": "Can annual dengue burden be predicted and explained across a large international panel?",
+    "method": "Annual total and sex-specific series, socioeconomic and climate inputs, 2000–21. Train through 2018, test 2019–21. ConvLSTM and other models with SHAP, perturbation, permutation and relevance propagation.",
+    "result": "For total cases the article reports a ConvLSTM R² of 0.7731. The methods mention 118 countries while Fig. 2 refers to 190.",
+    "gap": "Temporal splitting does not demonstrate generalisation to countries omitted from fitting. Resolve the geographic denominator before reuse.",
+    "relevance": "Multicountry XAI precedent. Distinguish pooled time validation from training in one country and testing in another.",
+    "locations": "2–8, 10–13 · Fig. 2 and Table 2",
+    "source": "EP2.07"
+  },
+  {
+    "record": 19,
+    "key": "rahman2025-e06ec2",
+    "problem": "Which climate, social and landscape features predict Bangladesh dengue patterns?",
+    "method": "Bangladesh 2000–21, monthly climate and annual contextual series. LightGBM, random forest and XGBoost with SHAP. Train 2000–18, test 2019–21 with cross-validation also reported.",
+    "result": "LightGBM had the lowest climate-model test errors in Table 3. Minimum temperature ranked highly in the SHAP analysis.",
+    "gap": "Future projections do not establish live performance. Feature rankings cannot establish intervention effects or stability across seasons.",
+    "relevance": "Bangladesh XAI comparator. Group correlated lags and test held-out predictive contributions.",
+    "locations": "2–5, 7–11 · Table 3 and SHAP analysis",
+    "source": "EP3.06"
+  },
+  {
+    "record": 20,
+    "key": "sesay2026-24e74d",
+    "problem": "Which count model yields reliable multi-month distributions for dengue reports in Freetown?",
+    "method": "120 city-months in 2015–24, lagged weather, expanding evaluation with 32 matched pairs per horizon. INGARCH, bidirectional LSTM, renewal and GLM models use negative binomial distributions.",
+    "result": "Table 2 favours INGARCH-NB on mean log score at all three leads. At three months BiLSTM-NB covered 100% with a nominal 90% interval of mean width 69.5.",
+    "gap": "The author summary and detailed results differ on ranking. Limited evaluation windows and unmodelled publication delays restrict prospective interpretation.",
+    "relevance": "Interval diagnostic comparator. Read coverage with sharpness and assess on the same forecast pairs.",
+    "locations": "4–7, 10–17, 24–26 · Tables 1–2",
+    "source": "EP5.04"
+  }
+]

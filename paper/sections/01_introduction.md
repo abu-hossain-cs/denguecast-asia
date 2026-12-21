@@ -1,29 +1,13 @@
 # Introduction
 
-<!-- Working outline. Use only papers the researcher has marked Read in full.
-Cite their exact BibTeX keys and retain page references in the workbook. -->
+*Draft for author review. The analyses described below are proposed.*
 
-## The decision an early warning should support
+An early warning has two dates that matter. One is the period in which cases are counted. The other is the date on which the forecaster could have known that count. Combining surveillance sources can obscure that distinction. A total reconstructed from later reports may improve a historical record while changing the information that a forecaster would have had at the time [@clarke2024-6b159d]. An evaluation of a warning system therefore needs to identify the available observations at each forecast date and distinguish retrospective predictions from forecasts actually issued [@pollett2021-feb98e; @campbell2026-b99cf1].
 
-[NEEDS SOURCE] Which public health decision would change with additional lead
-time in Malaysia or Bangladesh? Identify the decision maker, reporting unit
-and time needed to act. Distinguish an alert for an outbreak from a prediction
-of the number of cases.
+Malaysia and Bangladesh offer a useful test of that distinction. In Malaysia, the seasonal pattern varies across states, and recorded case counts changed markedly during the pandemic [@hamedin2026-69f18f; @mdiderus2023-8e603e]. A Selangor forecasting study also reported higher prediction errors during movement restrictions [@lu2025-3280bc]. In Bangladesh, national summaries describe pronounced monthly peaks, while district analyses show that risk can vary geographically [@bhowmik2023-4afdfb; @shiddik2026-e46e78]. These studies motivate separate local evaluations. They do not establish that the two surveillance systems measure the same outcome or release it on the same schedule.
 
-## What can be known on the forecast date
+Weather is a promising but demanding addition to a case-history model. Rainfall and temperature have been associated with reported dengue in Bangladesh [@hasan2024-c29056]. A field study in Malaysia combined surveillance, local weather and mosquito measurements to forecast weekly reports [@ismail2022-29d253]. Those associations and prediction errors leave an operational question open. At a fixed issue date, how much do weather observations that have already been released improve the distribution of future reported counts over a model that already knows the recent case history and the season?
 
-[NEEDS SOURCE] Establish when the relevant case counts and climate observations
-were available. Explain whether each source measures notifications, admissions
-or confirmed cases. Describe how any reporting delays affect the forecast task.
+We propose a paired comparison of predictive distributions, with weighted interval score relative to a seasonal baseline as the primary measure. Interval coverage and width will show how uncertainty changes, while threshold probabilities will allow a separate assessment of warnings [@bracher2021-b8b585; @bracher2022-f409c8; @mills2025-66d182; @sesay2026-24e74d]. We will also examine whether groups of weather lags retain their predictive importance across seasons.
 
-## Evidence for the research question
-
-[NEEDS SOURCE] Summarise evidence from the closest studies on uncertainty,
-calibration and geographic transfer. State the geographic and temporal limits
-of the comparison. Name any study that already addresses the proposed question.
-
-## Research gap and contribution
-
-[NEEDS SOURCE] Insert the researcher's edited and approved paragraph from
-`Research_Gap_Matrix`. Support each comparison with the corresponding paper
-and reserve claims about performance for the logged study results.
+The intended units are Malaysian state-weeks and Bangladeshi division-months. Both depend on verification of the underlying series. A transfer analysis will proceed only if the countries can supply comparable calendar-month outcomes with defensible release dates. It will compare a frozen source model, a locally recalibrated version and a locally retrained model on identical destination targets. Where those conditions fail, we will restrict the corresponding claims and identify the missing evidence.

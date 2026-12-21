@@ -1,34 +1,34 @@
-# P06 literature review
+# Literature evidence and review method
 
-[Open the reading list](READING_LIST.md) for direct, free PDFs or
-[download the Excel workbook](https://raw.githubusercontent.com/abu-hossain-cs/denguecast-asia/main/paper/literature/literature_matrix.xlsx).
-The researcher selected the 12 verified papers for the first round of reading.
-All 12 begin unread. The correction accompanies paper 10 and is excluded from
-the count. The workbook already has the DOIs. Use the importer only when
-adding or rechecking papers.
+[Reading list](READING_LIST.md) · [Excel workbook](https://raw.githubusercontent.com/abu-hossain-cs/denguecast-asia/main/paper/literature/literature_matrix.xlsx) · [Five comparisons](COMPARISONS.md) · [Stage 2 review](../../docs/reviews/STAGE_2.md)
 
-## Working in the workbook
+## Scope and selection
 
-Start with a local copy. The first sheet has 12 fields. The amber cells are
-editable review fields. The top row of counts updates from the other tabs.
-Use the same serial number and BibTeX key for a given work throughout.
+This targeted literature review addresses dengue forecasting in Malaysia and Bangladesh, operational warning systems, external validation, probabilistic scoring and model explanations. The original 12 papers were retained for local evidence, data provenance or methods. The correction to record 10 is linked as record 13, outside the paper count. Seven new articles were selected to cover complementary designs, including two relevant probabilistic evaluations outside Asia.
 
-| Tab | What to record |
+The five [Europe PMC searches](searches.json) on 21 December 2026 returned 128 rows. The [search register](search_hits.csv) preserves every position and identifier. Deduplication used a lower-case DOI, then PMCID or source and identifier when necessary. There were 117 distinct records, including three already in the collection. Seven were added. The other 107 were left unassessed for this targeted sample. Repeats are identified by the position of their earliest hit. An unassessed record is not an exclusion. General web discovery informed the topics. Only the reproducible database searches contribute to the totals. Eleven earlier suggested queries remain explicitly planned.
+
+For each selected addition we required a relevant forecasting, evaluation or interpretation question, a research article with accessible methods and results, matching DOI records at Crossref and OpenAlex, no OpenAlex retraction flag and a freely accessible complete article. The retained papers include contextual and methodological contributions. Only five are used as close performance or deployment comparators. This search cannot establish publication priority.
+
+## Extraction and verification
+
+Every main article PDF, including the correction, matched its SHA-256 and contained its DOI. Text was extracted in plain and layout-preserving passes. Automated processing covered the 324 text-bearing pages. Sentence screening for design, numerical results and limitations guided targeted checks of the source text, figures and tables. A full-text AI extraction is distinct from independent author verification or a line-by-line audit of every supplement. There were no abstract-only entries in this set. No publisher files or extracted article text are redistributed.
+
+- [Metadata](metadata.json) keeps the registry responses in normalised form and records the direct PDF URL, byte count and checksum. The [audit](full_text_audit.csv) records the processed page count, text checksum and words. The PDF hash identifies the version. Word counts and text hashes depend on PDF extraction software.
+- [Evidence](evidence.json) mirrors the narrative columns of the workbook. Its page references are PDF page positions. Numerical claims belong to the cited studies. They are not DengueCast results.
+- The original Penang DOI landing page served mismatched metadata when checked. Use the matched direct PDF. The Selangor paper has different online and issue years. Record 18 has inconsistent geographic denominators. Record 20 has conflicting performance summaries. These caveats remain visible in the matrix.
+
+## Workbook guide
+
+| Tab | How to interpret it |
 | --- | --- |
-| Search_Log | Adapt the proposed searches to each database. Save the exact query, date, filters, hit count, exported count and search ID after running it. A blank count means unknown. Use **No access** when appropriate. |
-| Literature_Matrix | Open the DOI in column L or the free PDF in M. Summarise the question, methods, results and limitations in G–J. Add page or table locators. The initial remarks in K are reading prompts. |
-| Screening_Log | Enter the screening decision in E and reading status in F. Select **Read in full** only when you have read the entire paper. Record the date in G, rationale in H and search ID in I. Column J counts unique paper keys. A repeated key must be resolved before it counts. |
-| Closest_Competitors | The five starting keys are suggestions based on titles. Replace them with the five most comparable studies after full reading. Fill E–K with evidence and source locations. Distinguish “not reported” from “not done”. Clear the old evidence if you change a key. The completion count checks that all fields are filled, leaving the scientific judgement to you. |
-| Research_Gap_Matrix | Test each question against contrary evidence. In D15 write one paragraph covering what is known, the unresolved question and the proposed contribution. Record supporting keys and pages in E15. Only the researcher may set C15 to **Approved** after editing the paragraph. |
-| XAI_Literature | Record the forecast being explained, lag groups, effect shapes, transfer, seasonal stability and individual alerts as applicable. Describe associations without causal language. |
-| PDF_Tracker | Track access separately from reading. Match the title and DOI on the document. Record the date, SHA-256 and access conditions. The OpenAlex licence label is a lead. Check the original notice before any reuse. |
-
-The guide's initial target is 15–20 full reads, followed by a broader review.
-The checkpoint requires at least 15, a substantiated five-study comparison
-and the researcher's edited, approved gap. A verified DOI or a working link
-does not satisfy a reading requirement. Do not claim priority without a
-documented search. Follow the [decision rules](../../docs/DECISION_RULES.md)
-if an equivalent transfer evaluation with WIS already exists.
+| Literature_Matrix | Twelve fields per paper. L opens the DOI and M opens the checked PDF. Journal quartiles require independent SJR or JCR verification for the year and category. |
+| Search_Log | EP1–EP5 ran. Q01–Q11 are proposals. Export counts include overlaps. |
+| Screening_Log | E gives the inclusion decision. F records extraction status. G dates the extraction, H records the reason and I identifies the original source or search position. J counts unique included AI-extracted papers. L tracks author verification independently. |
+| Closest_Competitors | Each row names its study and sources. Complete means the comparison fields are populated. Unreported deployment or validation is explicitly qualified. |
+| Research_Gap_Matrix | Record numbers link to the PDF evidence. C15 remains Pending until the author approves the draft in D15. |
+| XAI_Literature | XQ1–XQ5 identify available evidence, interpretation limits and remaining questions. |
+| PDF_Tracker | Document identity, access and licensing labels are separate from reading status. Check the original licence before reuse. |
 
 ## Import a list of DOIs
 
@@ -91,19 +91,4 @@ was made for that review.
 
 Check a downloaded PDF locally with `Get-FileHash -Algorithm SHA256` in
 PowerShell or `sha256sum` in Bash, followed by the filename. A changed hash
-requires checking the version and document again. Keep PDFs and database
-exports private. Only public metadata, links and checksums belong in this
-repository.
-
-## Writing and scope
-
-The two [manuscript outlines](../sections/) mark missing evidence with
-`[NEEDS SOURCE]`. After a full read, use the exact key in column C of
-`Screening_Log` for citations. Attach page references to notes. Verify
-the citation against the paper before replacing a placeholder.
-
-Malaysia state–week and Bangladesh division–month remain conditional units
-for source verification. Do not convert monthly totals to artificial weeks,
-equate admissions with all cases or assume that forecast horizons align.
-See [country evidence](../../docs/DATA_FEASIBILITY.md). No protocol or
-modelling decisions follow from this workbook.
+requires checking the version and document again. Keep PDFs and raw database responses private. The search register contains public bibliographic metadata and review decisions.

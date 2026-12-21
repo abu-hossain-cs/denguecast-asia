@@ -1,14 +1,9 @@
 # denguecast-asia
 Probabilistic climate-informed dengue early warning for Malaysia and Bangladesh
 
-**Stage 2 · Literature review in progress**
+**Stage 2 · PASS (AI) — awaiting author review**
 
-The [reading list](paper/literature/READING_LIST.md) links 12 papers and
-one correction to free PDFs. The [Excel review workbook](https://raw.githubusercontent.com/abu-hossain-cs/denguecast-asia/main/paper/literature/literature_matrix.xlsx)
-tracks searches, reading decisions, study comparisons and evidence for the
-research gap. See the [DOI importer and workbook guide](paper/literature/README.md)
-and [checkpoint record](docs/PROGRESS.md). The researcher has yet to confirm
-full reads, complete the five comparisons and approve a gap paragraph.
+The [Stage 2 review](docs/reviews/STAGE_2.md) links the [19 papers and one correction](paper/literature/READING_LIST.md), [Excel workbook](https://raw.githubusercontent.com/abu-hossain-cs/denguecast-asia/main/paper/literature/literature_matrix.xlsx), [five comparisons](paper/literature/COMPARISONS.md) and [manuscript drafts](paper/sections/). AI extraction and author verification are tracked separately.
 
 ### Data feasibility
 

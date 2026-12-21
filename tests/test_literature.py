@@ -1,5 +1,6 @@
 """Offline checks against the public P06 bibliography. No articles or keys required."""
 
+import csv
 import json
 import re
 from pathlib import Path
@@ -190,42 +191,49 @@ def test_matrix_and_verified_pdf_links():
     assert s.value("D20") == "Correction"
 
 
-def test_drafts_only_cite_papers_read_in_full():
+AI_STATUS = "Full text, AI-extracted, author verification pending"
+
+
+def test_drafts_only_cite_full_text_records():
     log = open_sheets(load(MATRIX))["Screening_Log"]
     allowed = {
-        log.value(f"C{r}") for r in range(8, 108) if log.value(f"F{r}") == "Read in full"
+        log.value(f"C{r}")
+        for r in range(8, 108)
+        if log.value(f"F{r}") in {AI_STATUS, "Read in full"}
+        and log.value(f"E{r}") in {"Include", "Companion"}
     }
-    for name in ("01_introduction.md", "02_related_work.md"):
+    for name in ("01_introduction.md", "02_related_work.md", "03_research_gap.md"):
         draft = (BASE.parent / "sections" / name).read_text(encoding="utf-8")
-        assert set(re.findall(r"@([A-Za-z0-9_-]+)", draft)) <= allowed
-        if not allowed:
-            assert "[NEEDS SOURCE]" in draft
+        cited = set(re.findall(r"@([A-Za-z0-9_-]+)", draft))
+        assert cited and cited <= allowed
 
 
 def test_append_to_edited_copy_without_inventing_access(tmp_path):
-    # Simulate a smaller catalogue by removing the correction from a disposable copy.
+    # Simulate a smaller catalogue by removing the last paper from a disposable copy.
     src = tmp_path / "source"
     src.mkdir()
     parts = load(MATRIX)
     tabs = open_sheets(parts)
     for name, cols in [
         ("Literature_Matrix", "BCDEFGHIJKLM"),
-        ("Screening_Log", "BCDEFGHI"),
+        ("Screening_Log", "BCDEFGHIL"),
         ("PDF_Tracker", "BCDEFGHI"),
     ]:
         tab = tabs[name]
         for col in cols:
-            cell = tab.cells[f"{col}20"]
+            cell = tab.cells[f"{col}27"]
             for child in list(cell.childNodes):
                 cell.removeChild(child)
         for link in list(nodes(tab.xml, "hyperlink")):
-            if link.getAttribute("ref").endswith("20"):
+            if link.getAttribute("ref").endswith("27"):
                 uid = link.getAttributeNS(REL, "id")
                 for rel in list(tab.rels.getElementsByTagNameNS(PKG, "Relationship")):
                     if rel.getAttribute("Id") == uid:
                         rel.parentNode.removeChild(rel)
                 link.parentNode.removeChild(link)
         if name == "Screening_Log":
+            for child in list(tab.cells["H8"].childNodes):
+                tab.cells["H8"].removeChild(child)
             tab.put("H8", "Preserve this note")
         tab.save(parts)
     with ZipFile(src / FILENAME, "w") as z:
@@ -237,14 +245,71 @@ def test_append_to_edited_copy_without_inventing_access(tmp_path):
     assert export(src, out, [row, FIRST, row]) == 1
     after = open_sheets(load(out / FILENAME))
     assert after["Screening_Log"].value("H8") == "Preserve this note"
-    assert after["Screening_Log"].value("F20") == "Unread"
-    assert after["Screening_Log"].value("D20") == "Correction"
-    assert after["PDF_Tracker"].value("D20") == "Candidate only"
-    assert after["Literature_Matrix"].value("M20") == "UNVERIFIED"
-    assert links(after["Literature_Matrix"])["L20"] == "https://doi.org/" + row["doi"]
-    assert "M20" not in links(after["Literature_Matrix"])
+    assert after["Screening_Log"].value("F27") == "Unread"
+    assert after["Screening_Log"].value("D27") == "Paper"
+    assert after["PDF_Tracker"].value("D27") == "Candidate only"
+    assert after["Literature_Matrix"].value("M27") == "UNVERIFIED"
+    assert links(after["Literature_Matrix"])["L27"] == "https://doi.org/" + row["doi"]
+    assert "M27" not in links(after["Literature_Matrix"])
     assert (out / "references.bib").read_bytes() == (
         BASE.parent / "references.bib"
     ).read_bytes()
     with pytest.raises(ValueError, match="already exists"):
         export(src, out, [FIRST])
+
+
+def test_extraction_audit_and_comparisons():
+    tabs = open_sheets(load(MATRIX))
+    m, log, comp = (
+        tabs[n] for n in ("Literature_Matrix", "Screening_Log", "Closest_Competitors")
+    )
+    with (BASE / "full_text_audit.csv").open(encoding="utf-8") as f:
+        audit = list(csv.DictReader(f))
+    evidence = json.loads((BASE / "evidence.json").read_text(encoding="utf-8"))
+    included = set()
+    for i, (row, note, record) in enumerate(zip(audit, evidence, RECORDS, strict=True), 8):
+        assert log.value(f"C{i}") == row["key"] == note["key"] == record["crossref"]["key"]
+        assert log.value(f"F{i}") == AI_STATUS
+        assert log.value(f"H{i}") and log.value(f"I{i}") and log.value(f"L{i}") == "Pending"
+        assert row["pdf_sha256"] == record["pdf"]["sha256"]
+        assert int(row["pages"]) == int(row["pages_with_text"]) > 0
+        assert record["openalex"]["status"] == "DOI matched"
+        assert record["openalex"]["retracted"] is False
+        assert all(m.value(f"{col}{i}").strip() for col in "BCDEFGHIJKLM")
+        for col, field in zip("GHIJ", ["problem", "method", "result", "gap"], strict=True):
+            assert m.value(f"{col}{i}") == note[field]
+        assert note["locations"] in m.value(f"K{i}")
+        if log.value(f"D{i}") == "Paper" and log.value(f"E{i}") == "Include":
+            included.add(row["key"])
+    assert len(included) >= 15 and int(m.value("D5")) == len(included)
+    assert log.value("E20") == "Companion" and log.value("J20") == "0"
+    assert m.value("F5") == "5" and m.value("J5") == "0"
+    assert tabs["Research_Gap_Matrix"].value("C15") == "Pending"
+    keys = {comp.value(f"B{r}") for r in range(8, 13)}
+    assert len(keys) == 5 and keys <= included
+    for r in range(8, 13):
+        assert comp.value(f"D{r}") == "Complete"
+        assert all(comp.value(f"{col}{r}") for col in "EFGHIJK")
+        assert "PDF pp." in comp.value(f"K{r}")
+
+
+def test_search_exports_match_decisions():
+    tabs = open_sheets(load(MATRIX))
+    q = tabs["Search_Log"]
+    s = tabs["Screening_Log"]
+    with (BASE / "search_hits.csv").open(encoding="utf-8") as f:
+        hits = list(csv.DictReader(f))
+    queries = json.loads((BASE / "searches.json").read_text())
+    assert len(queries) == 5 and len(hits) == 128
+    for i, query in enumerate(queries, 8):
+        rows = [r for r in hits if r["query"] == query["id"]]
+        assert len(rows) == query["hits"] == query["exported"] == int(q.value(f"F{i}"))
+        assert q.value(f"C{i}") == query["terms"] and q.value(f"D{i}") == "Run"
+        assert parse_qs(urlsplit(query["url"]).query)["query"] == [query["terms"]]
+    additions = [r for r in hits if r["decision"] == "Added after full-text screen"]
+    assert len({r["doi"] for r in additions}) >= 3
+    for row in additions:
+        idx = int(row["record"])
+        assert RECORDS[idx - 1]["doi"] == row["doi"]
+        assert s.value(f"E{idx + 7}") == "Include"
+        assert f"{row['query']}.{int(row['position']):02}" in s.value(f"I{idx + 7}")

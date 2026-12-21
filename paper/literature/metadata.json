@@ -607,5 +607,313 @@
       "checked": "2026-12-21",
       "check": "PDF signature, end marker and expected DOI on opening pages"
     }
+  },
+  {
+    "doi": "10.1371/journal.pgph.0005867",
+    "checked_utc": "2026-12-21T15:53:55+00:00",
+    "crossref": {
+      "status": "DOI matched",
+      "doi": "10.1371/journal.pgph.0005867",
+      "key": "campbell2026-b99cf1",
+      "title": "Performance evaluation of an operational dengue forecasting system (D-MOSS) in Vietnam",
+      "type": "journal-article",
+      "year": 2026,
+      "journal": "PLOS Global Public Health",
+      "publisher": "Public Library of Science (PLoS)",
+      "authors": [
+        "Campbell, Amy Marie",
+        "Colón-González, Felipe",
+        "Quoc, Do Kien",
+        "Tuan, Nguyen Hai",
+        "Dong, Nguyen Thanh",
+        "Trang, Tran Thi",
+        "Sulaiman, Lokman Hakim Bin",
+        "Wong, Shew Fung",
+        "Hofmann, Barbara",
+        "Tsarouchi, Gina",
+        "Harpham, Quillon",
+        "Nam, Vu Sinh",
+        "Brady, Oliver"
+      ],
+      "volume": "6",
+      "issue": "3",
+      "pages": "e0005867"
+    },
+    "openalex": {
+      "status": "DOI matched",
+      "id": "https://openalex.org/W7134133206",
+      "title": "Performance evaluation of an operational dengue forecasting system (D-MOSS) in Vietnam",
+      "year": 2026,
+      "venue": "PLOS Global Public Health",
+      "license": "cc-by",
+      "candidate": "https://journals.plos.org/globalpublichealth/article/file?id=10.1371/journal.pgph.0005867&type=printable",
+      "retracted": false
+    },
+    "unpaywall": {
+      "status": "NOT RUN (no LITERATURE_EMAIL)"
+    },
+    "pdf": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12965583.1/PMC12965583.1.pdf",
+      "sha256": "f41428cb67fc55a06db8cd7f6c50f8fadd09d2ace7191c5edc8213370f3eadab",
+      "bytes": 2059969,
+      "checked": "2026-12-21",
+      "check": "PMC OA PMC12965583 · PDF signature, end marker and DOI in article text"
+    }
+  },
+  {
+    "doi": "10.3390/tropicalmed11030073",
+    "checked_utc": "2026-12-21T15:53:55+00:00",
+    "crossref": {
+      "status": "DOI matched",
+      "doi": "10.3390/tropicalmed11030073",
+      "key": "shiddik2026-e46e78",
+      "title": "District-Level Dengue Early Warning Prediction System in Bangladesh Using Hybrid Explainable AI and Bayesian Deep Learning",
+      "type": "journal-article",
+      "year": 2026,
+      "journal": "Tropical Medicine and Infectious Disease",
+      "publisher": "MDPI AG",
+      "authors": [
+        "Shiddik, Md. Abu Bokkor",
+        "Toshi, Farzana Zannat",
+        "Yesmin, Sadia",
+        "Rahman, Md. Siddikur"
+      ],
+      "volume": "11",
+      "issue": "3",
+      "pages": "73"
+    },
+    "openalex": {
+      "status": "DOI matched",
+      "id": "https://openalex.org/W7133662157",
+      "title": "District-Level Dengue Early Warning Prediction System in Bangladesh Using Hybrid Explainable AI and Bayesian Deep Learning",
+      "year": 2026,
+      "venue": "Tropical Medicine and Infectious Disease",
+      "license": "cc-by",
+      "candidate": "https://www.mdpi.com/2414-6366/11/3/73/pdf?version=1772720477",
+      "retracted": false
+    },
+    "unpaywall": {
+      "status": "NOT RUN (no LITERATURE_EMAIL)"
+    },
+    "pdf": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13030265.1/PMC13030265.1.pdf",
+      "sha256": "a9a5f4d7bdfa62bda1e717c6198295db26a55ef6867b38966be71b0132aa0460",
+      "bytes": 7549980,
+      "checked": "2026-12-21",
+      "check": "PMC OA PMC13030265 · PDF signature, end marker and DOI in article text"
+    }
+  },
+  {
+    "doi": "10.1016/j.idm.2022.07.008",
+    "checked_utc": "2026-12-21T15:53:55+00:00",
+    "crossref": {
+      "status": "DOI matched",
+      "doi": "10.1016/j.idm.2022.07.008",
+      "key": "ismail2022-29d253",
+      "title": "The practicality of Malaysia dengue outbreak forecasting model as an early warning system",
+      "type": "journal-article",
+      "year": 2022,
+      "journal": "Infectious Disease Modelling",
+      "publisher": "Elsevier BV",
+      "authors": [
+        "Ismail, Suzilah",
+        "Fildes, Robert",
+        "Ahmad, Rohani",
+        "Wan Mohamad Ali, Wan Najdah",
+        "Omar, Topek"
+      ],
+      "volume": "7",
+      "issue": "3",
+      "pages": "510-525"
+    },
+    "openalex": {
+      "status": "DOI matched",
+      "id": "https://openalex.org/W4292551344",
+      "title": "The practicality of Malaysia dengue outbreak forecasting model as an early warning system",
+      "year": 2022,
+      "venue": "Infectious Disease Modelling",
+      "license": "cc-by-nc-nd",
+      "candidate": "https://www.sciencedirect.com/science/article/pii/S2468042722000604/pdf",
+      "retracted": false
+    },
+    "unpaywall": {
+      "status": "NOT RUN (no LITERATURE_EMAIL)"
+    },
+    "pdf": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9418377.1/PMC9418377.1.pdf",
+      "sha256": "c8ebde2b1857903bbab26aa712d14196018b41c1471bdc139ae422ee14d086dd",
+      "bytes": 2960407,
+      "checked": "2026-12-21",
+      "check": "PMC OA PMC9418377 · PDF signature, end marker and DOI in article text"
+    }
+  },
+  {
+    "doi": "10.1098/rsos.241870",
+    "checked_utc": "2026-12-21T15:54:13+00:00",
+    "crossref": {
+      "status": "DOI matched",
+      "doi": "10.1098/rsos.241870",
+      "key": "mills2025-66d182",
+      "title": "Multi-model approach to understand and predict past and future dengue epidemic dynamics",
+      "type": "journal-article",
+      "year": 2025,
+      "journal": "Royal Society Open Science",
+      "publisher": "The Royal Society",
+      "authors": [
+        "Mills, Cathal",
+        "Falconi-Agapito, Francesca",
+        "Carrera, Jean-Paul",
+        "Munayco, Cesar",
+        "Kraemer, Moritz U.G.",
+        "Donnelly, Christl A."
+      ],
+      "volume": "12",
+      "issue": "11",
+      "pages": "241870"
+    },
+    "openalex": {
+      "status": "DOI matched",
+      "id": "https://openalex.org/W4415926315",
+      "title": "Multi-model approach to understand and predict past and future dengue epidemic dynamics",
+      "year": 2025,
+      "venue": "Royal Society Open Science",
+      "license": "cc-by",
+      "candidate": null,
+      "retracted": false
+    },
+    "unpaywall": {
+      "status": "NOT RUN (no LITERATURE_EMAIL)"
+    },
+    "pdf": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12588092.1/PMC12588092.1.pdf",
+      "sha256": "def7d2bbb2af9d9897a3d21aebaaf2551007fac1cf90311d600bde45a6b74e48",
+      "bytes": 6287706,
+      "checked": "2026-12-21",
+      "check": "PMC OA PMC12588092 · PDF signature, end marker and DOI in article text"
+    }
+  },
+  {
+    "doi": "10.1002/hsr2.72280",
+    "checked_utc": "2026-12-21T15:54:27+00:00",
+    "crossref": {
+      "status": "DOI matched",
+      "doi": "10.1002/hsr2.72280",
+      "key": "shiddik2026-3690f9",
+      "title": "Global Prediction of Dengue Incidence Using an Explainable Artificial Intelligence‐Driven ConvLSTM Integrating Environmental, Health, and Socio‐Economic Determinants",
+      "type": "journal-article",
+      "year": 2026,
+      "journal": "Health Science Reports",
+      "publisher": "Wiley",
+      "authors": [
+        "Shiddik, Md. Abu Bokkor"
+      ],
+      "volume": "9",
+      "issue": "4",
+      "pages": "e72280"
+    },
+    "openalex": {
+      "status": "DOI matched",
+      "id": "https://openalex.org/W7151409944",
+      "title": "Global Prediction of Dengue Incidence Using an Explainable Artificial Intelligence‐Driven ConvLSTM Integrating Environmental, Health, and Socio‐Economic Determinants",
+      "year": 2026,
+      "venue": "Health Science Reports",
+      "license": "cc-by",
+      "candidate": null,
+      "retracted": false
+    },
+    "unpaywall": {
+      "status": "NOT RUN (no LITERATURE_EMAIL)"
+    },
+    "pdf": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13053675.1/PMC13053675.1.pdf",
+      "sha256": "b82374fb11026e47699017fd793b851f82c028da269ad30ec35b548e8b0a514a",
+      "bytes": 4799208,
+      "checked": "2026-12-21",
+      "check": "PMC OA PMC13053675 · PDF signature, end marker and DOI in article text"
+    }
+  },
+  {
+    "doi": "10.1002/hsr2.70726",
+    "checked_utc": "2026-12-21T15:54:45+00:00",
+    "crossref": {
+      "status": "DOI matched",
+      "doi": "10.1002/hsr2.70726",
+      "key": "rahman2025-e06ec2",
+      "title": "Dengue Early Warning System and Outbreak Prediction Tool in Bangladesh Using Interpretable Tree‐Based Machine Learning Model",
+      "type": "journal-article",
+      "year": 2025,
+      "journal": "Health Science Reports",
+      "publisher": "Wiley",
+      "authors": [
+        "Rahman, Md. Siddikur",
+        "Amrin, Miftahuzzannat",
+        "Bokkor Shiddik, Md. Abu"
+      ],
+      "volume": "8",
+      "issue": "5",
+      "pages": "e70726"
+    },
+    "openalex": {
+      "status": "DOI matched",
+      "id": "https://openalex.org/W4410237660",
+      "title": "Dengue Early Warning System and Outbreak Prediction Tool in Bangladesh Using Interpretable Tree‐Based Machine Learning Model",
+      "year": 2025,
+      "venue": "Health Science Reports",
+      "license": "cc-by",
+      "candidate": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/hsr2.70726",
+      "retracted": false
+    },
+    "unpaywall": {
+      "status": "NOT RUN (no LITERATURE_EMAIL)"
+    },
+    "pdf": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12063067.1/PMC12063067.1.pdf",
+      "sha256": "c1648574939ec5c5c725aa878ad9a4ad76bbf7de42e819abedbf557f9830ab3b",
+      "bytes": 2806872,
+      "checked": "2026-12-21",
+      "check": "PMC OA PMC12063067 · PDF signature, end marker and DOI in article text"
+    }
+  },
+  {
+    "doi": "10.1371/journal.pgph.0005404",
+    "checked_utc": "2026-12-21T15:54:59+00:00",
+    "crossref": {
+      "status": "DOI matched",
+      "doi": "10.1371/journal.pgph.0005404",
+      "key": "sesay2026-24e74d",
+      "title": "Probabilistic forecasting of monthly dengue cases using epidemiological and climate signals: A BiLSTM-Negative Binomial Model versus Mechanistic and Count-Model Baselines",
+      "type": "journal-article",
+      "year": 2026,
+      "journal": "PLOS Global Public Health",
+      "publisher": "Public Library of Science (PLoS)",
+      "authors": [
+        "Sesay, Michael Marko",
+        "Ngunyi, Antony",
+        "Imboga, Herbert"
+      ],
+      "volume": "6",
+      "issue": "3",
+      "pages": "e0005404"
+    },
+    "openalex": {
+      "status": "DOI matched",
+      "id": "https://openalex.org/W7141522949",
+      "title": "Probabilistic forecasting of monthly dengue cases using epidemiological and climate signals: A BiLSTM-Negative Binomial Model versus Mechanistic and Count-Model Baselines",
+      "year": 2026,
+      "venue": "PLOS Global Public Health",
+      "license": "cc-by",
+      "candidate": "https://journals.plos.org/globalpublichealth/article/file?id=10.1371/journal.pgph.0005404&type=printable",
+      "retracted": false
+    },
+    "unpaywall": {
+      "status": "NOT RUN (no LITERATURE_EMAIL)"
+    },
+    "pdf": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13029795.1/PMC13029795.1.pdf",
+      "sha256": "42d713b3594e151442cc62597ae887996ca6caaeb744a0b30bd0f44d96e9cec8",
+      "bytes": 3334910,
+      "checked": "2026-12-21",
+      "check": "PMC OA PMC13029795 · PDF signature, end marker and DOI in article text"
+    }
   }
 ]
