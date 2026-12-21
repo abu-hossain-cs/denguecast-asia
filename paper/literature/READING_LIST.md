@@ -1,16 +1,34 @@
 # DengueCast Asia reading list
 
-These project references are ready for screening. Each PDF was accessible
-without payment on 21 December 2026 and carried its expected DOI on the opening
-pages. The [access record](metadata.json) includes the checksum of each file.
-Access checks and reading decisions are separate. Record full reads in
-[the workbook](https://raw.githubusercontent.com/abu-hossain-cs/denguecast-asia/main/paper/literature/literature_matrix.xlsx).
+The researcher selected these **12 papers** for the first round of Stage 2.
+All 12 were unread at the start on 21 December 2026. Each entry links to a
+free PDF checked against its DOI on that date. The [access record](metadata.json)
+contains the file checksums.
 
-Start with the first group to compare possible forecasting studies. Replace
-any suggestion that falls outside the scope when you screen it. Use the reading
-prompts to locate evidence in each paper.
+[Start with the Penang study](https://journals.itb.ac.id/index.php/jmfs/article/download/25266/7158).
+As you read, note what was predicted, how far ahead and which weather data
+were available on the forecast date. Save the page numbers with your notes.
 
-## Potential comparisons
+## Suggested reading order
+
+The numbers below match the serial numbers in the
+[Excel workbook](https://raw.githubusercontent.com/abu-hossain-cs/denguecast-asia/main/paper/literature/literature_matrix.xlsx).
+You can start without importing any DOIs.
+
+| Group | Paper numbers | Question to answer |
+| --- | --- | --- |
+| [Regional forecasts](#regional-forecasts) | 1, 2, 3 | What would make the Malaysian and Bangladeshi forecasts comparable? |
+| [Models and validation](#models-and-validation) | 4, 5, 7 | Did the models predict future observations and beat a seasonal baseline? |
+| [Surveillance and outbreaks](#surveillance-and-outbreaks) | 6, 8, 12 | Which case definitions, reporting delays and changes in surveillance matter? |
+| [Data, scoring and reporting](#data-scoring-and-reporting) | 9, 10, 11 | How can another researcher check the source data, scores and reporting? |
+
+Record your notes in columns G–J of `Literature_Matrix`. After you finish a
+paper, choose **Read in full** in column F of `Screening_Log` and enter the
+date in column G. The five potential comparisons remain provisional.
+The Stage 2 minimum is 15 full reads, so at least three additional eligible
+papers will be needed after this list.
+
+## Regional forecasts
 
 ### 1. Forecasting Climate-driven Dengue Incidence in Penang, Malaysia
 
@@ -30,6 +48,8 @@ PLOS Global Public Health, 2026. [Free PDF](https://journals.plos.org/globalpubl
 
 Check the Bangladesh reporting unit, target definition and whether the validation preserves time order.
 
+## Models and validation
+
 ### 4. A Deep Learning Approach for Dengue Fever Prediction in Malaysia Using LSTM with Spatial Attention
 
 International Journal of Environmental Research and Public Health, 2023. [Free PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC10002017.1/PMC10002017.1.pdf) / [DOI](https://doi.org/10.3390/ijerph20054130) / [OpenAlex](https://openalex.org/W4322502585)
@@ -42,7 +62,13 @@ BMC Medical Informatics and Decision Making, 2021. [Free PDF](https://link.sprin
 
 Check the outbreak definition, the horizon and whether the validation simulates an alert date.
 
-## Surveillance, timing and data sources
+### 7. Time-series decomposition and modeling of dengue cases in Malaysia, 2022–2024: a nationwide observational study
+
+Osong Public Health and Research Perspectives, 2026. [Free PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC12980637.1/PMC12980637.1.pdf) / [DOI](https://doi.org/10.24171/j.phrp.2025.0397) / [OpenAlex](https://openalex.org/W7125813534)
+
+Check the geographic level and whether the authors compare against seasonal forecasts.
+
+## Surveillance and outbreaks
 
 ### 6. Two decades of endemic dengue in Bangladesh (2000–2022): trends, seasonality, and impact of temperature and rainfall patterns on transmission dynamics
 
@@ -50,39 +76,11 @@ Journal of Medical Entomology, 2024. [Free PDF](https://pmc-oa-opendata.s3.amazo
 
 Distinguish an analysis of seasonal associations from a prospective forecasting evaluation.
 
-### 7. Time-series decomposition and modeling of dengue cases in Malaysia, 2022–2024: a nationwide observational study
-
-Osong Public Health and Research Perspectives, 2026. [Free PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC12980637.1/PMC12980637.1.pdf) / [DOI](https://doi.org/10.24171/j.phrp.2025.0397) / [OpenAlex](https://openalex.org/W7125813534)
-
-Check the geographic level and whether the authors compare against seasonal forecasts.
-
 ### 8. The effects of the COVID-19 pandemic on dengue cases in Malaysia
 
 Frontiers in Public Health, 2023. [Free PDF](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2023.1213514/pdf) / [DOI](https://doi.org/10.3389/fpubh.2023.1213514) / [OpenAlex](https://openalex.org/W4386165513)
 
 Check the definition and release timing of Malaysian cases. Confirm data access separately.
-
-### 9. A global dataset of publicly available dengue case count data
-
-Scientific Data, 2024. [Free PDF](https://www.nature.com/articles/s41597-024-03120-7.pdf) / [DOI](https://doi.org/10.1038/s41597-024-03120-7) / [OpenAlex](https://openalex.org/W4392799600)
-
-Check source coverage, administrative boundaries and revisions before comparing the countries.
-
-## Scoring and reporting
-
-### 10. Evaluating epidemic forecasts in an interval format
-
-PLOS Computational Biology, 2021. [Free PDF](https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1008618&type=printable) / [DOI](https://doi.org/10.1371/journal.pcbi.1008618) / [OpenAlex](https://openalex.org/W3031381838)
-
-Read alongside the linked correction in record 13. Check the interval score definition and scaling. [Open the publisher’s correction](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1010592).
-
-### 11. Recommended reporting items for epidemic forecasting and prediction research: The EPIFORGE 2020 guidelines
-
-PLOS Medicine, 2021. [Free PDF](https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.1003793&type=printable) / [DOI](https://doi.org/10.1371/journal.pmed.1003793) / [OpenAlex](https://openalex.org/W3207646715)
-
-Map reporting items to the study design, validation plan and data availability statement.
-
-## Bangladesh outbreak context
 
 ### 12. Recent outbreak of dengue in Bangladesh: A threat to public health
 
@@ -90,10 +88,30 @@ Health Science Reports, 2023. [Free PDF](https://pmc-oa-opendata.s3.amazonaws.co
 
 Check how the authors distinguish reported cases, admissions and transmission in Bangladesh.
 
-## Correction to read with the scoring paper
+## Data, scoring and reporting
 
-### 13. Correction: Evaluating epidemic forecasts in an interval format
+### 9. A global dataset of publicly available dengue case count data
+
+Scientific Data, 2024. [Free PDF](https://www.nature.com/articles/s41597-024-03120-7.pdf) / [DOI](https://doi.org/10.1038/s41597-024-03120-7) / [OpenAlex](https://openalex.org/W4392799600)
+
+Check source coverage, administrative boundaries and revisions before comparing the countries.
+
+### 10. Evaluating epidemic forecasts in an interval format
+
+PLOS Computational Biology, 2021. [Free PDF](https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1008618&type=printable) / [DOI](https://doi.org/10.1371/journal.pcbi.1008618) / [OpenAlex](https://openalex.org/W3031381838)
+
+Check how the authors define and scale the interval score. Use the
+[publisher’s correction](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1010592)
+when checking the examples.
+
+**Companion correction for paper 10**
+
+Workbook record 13 stays outside the paper count.
 
 PLOS Computational Biology, 2022. [Free PDF](https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1010592&type=printable) / [DOI](https://doi.org/10.1371/journal.pcbi.1010592) / [OpenAlex](https://openalex.org/W4302012254)
 
-Companion to record 10. Use this correction when checking examples of interval scores.
+### 11. Recommended reporting items for epidemic forecasting and prediction research: The EPIFORGE 2020 guidelines
+
+PLOS Medicine, 2021. [Free PDF](https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.1003793&type=printable) / [DOI](https://doi.org/10.1371/journal.pmed.1003793) / [OpenAlex](https://openalex.org/W3207646715)
+
+Map reporting items to the study design, validation plan and data availability statement.

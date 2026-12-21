@@ -8,7 +8,7 @@
 
 | Researcher checkpoint | Status | Evidence at this revision |
 | --- | --- | --- |
-| At least 15 papers marked read in full | FAIL · pending | 0 confirmed. There are 12 paper records plus one separate correction. Even if all 12 qualify, the review needs at least 3 more papers. |
+| At least 15 papers marked read in full | FAIL · pending | The researcher confirmed 0 full reads and selected the 12 verified papers as the first reading list. The correction accompanies paper 10. At least 3 more eligible papers will be needed. |
 | Five closest studies compared | FAIL · pending | 0 completed. Five title-based starting suggestions await screening, full reads and evidence. |
 | Researcher edited and approved the gap paragraph | FAIL · pending | The evidence questions are open. The paragraph is blank and the decision is Pending. |
 

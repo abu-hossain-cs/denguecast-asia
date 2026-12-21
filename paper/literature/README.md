@@ -2,10 +2,10 @@
 
 [Open the reading list](READING_LIST.md) for direct, free PDFs or
 [download the Excel workbook](https://raw.githubusercontent.com/abu-hossain-cs/denguecast-asia/main/paper/literature/literature_matrix.xlsx).
-The initial queue contains 12 papers and one correction from the P06 guide,
-the data-source review and a publisher's correction notice. All begin unread.
-It is a starting set for screening. The researcher runs the database searches,
-reads the papers, selects the closest studies and approves the gap.
+The researcher selected the 12 verified papers for the first round of reading.
+All 12 begin unread. The correction accompanies paper 10 and is excluded from
+the count. The workbook already has the DOIs. Use the importer only when
+adding or rechecking papers.
 
 ## Working in the workbook
 
