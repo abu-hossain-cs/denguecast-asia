@@ -247,3 +247,9 @@ config/local.*
 !/data/raw/manifest.csv
 /data/processed/*
 !/data/processed/.gitkeep
+
+# Reader copies, search exports, PDFs and temporary Excel files stay local.
+/.local-review/
+/paper/literature/*.pdf
+/paper/literature/pdfs/
+/paper/literature/~$*

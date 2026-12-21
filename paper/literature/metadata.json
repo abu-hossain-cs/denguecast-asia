@@ -1,0 +1,611 @@
+[
+  {
+    "doi": "10.5614/j.math.fund.sci.2025.57.1.2",
+    "checked_utc": "2026-12-21T15:20:10+00:00",
+    "crossref": {
+      "status": "DOI matched",
+      "doi": "10.5614/j.math.fund.sci.2025.57.1.2",
+      "key": "lu2025-560caa",
+      "title": "Forecasting Climate-driven Dengue Incidence in Penang, Malaysia",
+      "type": "journal-article",
+      "year": 2025,
+      "journal": "Journal of Mathematical and Fundamental Sciences",
+      "publisher": "The Institute for Research and Community Services (LPPM) ITB",
+      "authors": [
+        "Lu, Xinyi",
+        "Lai, Kim Hin",
+        "Teh, Su Yean",
+        "Tan, Mou Leong"
+      ],
+      "volume": "57",
+      "issue": "1",
+      "pages": "24-39"
+    },
+    "openalex": {
+      "status": "DOI matched",
+      "id": "https://openalex.org/W4415491426",
+      "title": "Forecasting Climate-driven Dengue Incidence in Penang, Malaysia",
+      "year": 2025,
+      "venue": "Journal of Mathematical and Fundamental Sciences",
+      "license": "cc-by-nc-nd",
+      "candidate": "https://journals.itb.ac.id/index.php/jmfs/article/view/25266/7158",
+      "retracted": false
+    },
+    "unpaywall": {
+      "status": "NOT RUN (no LITERATURE_EMAIL)"
+    },
+    "pdf": {
+      "url": "https://journals.itb.ac.id/index.php/jmfs/article/download/25266/7158",
+      "sha256": "c10ddbb953f9f1760989bbeeee13570d8c1ded736915695a698e68822ad4b8a5",
+      "bytes": 616998,
+      "checked": "2026-12-21",
+      "check": "PDF signature, end marker and expected DOI on opening pages"
+    }
+  },
+  {
+    "doi": "10.1016/j.idm.2024.10.007",
+    "checked_utc": "2026-12-21T15:20:10+00:00",
+    "crossref": {
+      "status": "DOI matched",
+      "doi": "10.1016/j.idm.2024.10.007",
+      "key": "lu2025-3280bc",
+      "title": "Application of multiple linear regression model and long short-term memory with compartmental model to forecast dengue cases in Selangor, Malaysia based on climate variables",
+      "type": "journal-article",
+      "year": 2025,
+      "journal": "Infectious Disease Modelling",
+      "publisher": "Elsevier BV",
+      "authors": [
+        "Lu, Xinyi",
+        "Teh, Su Yean",
+        "Tay, Chai Jian",
+        "Abu Kassim, Nur Faeza",
+        "Fam, Pei Shan",
+        "Soewono, Edy"
+      ],
+      "volume": "10",
+      "issue": "1",
+      "pages": "240-256"
+    },
+    "openalex": {
+      "status": "DOI matched",
+      "id": "https://openalex.org/W4403902047",
+      "title": "Application of multiple linear regression model and long short-term memory with compartmental model to forecast dengue cases in Selangor, Malaysia based on climate variables",
+      "year": 2024,
+      "venue": "Infectious Disease Modelling",
+      "license": "cc-by-nc-nd",
+      "candidate": null,
+      "retracted": false
+    },
+    "unpaywall": {
+      "status": "NOT RUN (no LITERATURE_EMAIL)"
+    },
+    "pdf": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11570709.1/PMC11570709.1.pdf",
+      "sha256": "1134e66b163061aa167874fbc441d1783412384c5a59cfbfe5b0f9cc80a09201",
+      "bytes": 2603667,
+      "checked": "2026-12-21",
+      "check": "PDF signature, end marker and expected DOI on opening pages"
+    }
+  },
+  {
+    "doi": "10.1371/journal.pgph.0006405",
+    "checked_utc": "2026-12-21T15:20:10+00:00",
+    "crossref": {
+      "status": "DOI matched",
+      "doi": "10.1371/journal.pgph.0006405",
+      "key": "almobin2026-0628c8",
+      "title": "Modelling climatic and temporal dynamics of dengue transmission in Bangladesh using deep learning models",
+      "type": "journal-article",
+      "year": 2026,
+      "journal": "PLOS Global Public Health",
+      "publisher": "Public Library of Science (PLoS)",
+      "authors": [
+        "Al Mobin, Mahadee",
+        "Manara Begum, Arju"
+      ],
+      "volume": "6",
+      "issue": "7",
+      "pages": "e0006405"
+    },
+    "openalex": {
+      "status": "DOI matched",
+      "id": "https://openalex.org/W7168123064",
+      "title": "Modelling climatic and temporal dynamics of dengue transmission in Bangladesh using deep learning models",
+      "year": 2026,
+      "venue": "PLOS Global Public Health",
+      "license": "cc-by",
+      "candidate": "https://journals.plos.org/globalpublichealth/article/file?id=10.1371/journal.pgph.0006405&type=printable",
+      "retracted": false
+    },
+    "unpaywall": {
+      "status": "NOT RUN (no LITERATURE_EMAIL)"
+    },
+    "pdf": {
+      "url": "https://journals.plos.org/globalpublichealth/article/file?id=10.1371/journal.pgph.0006405&type=printable",
+      "sha256": "bb9c0a20f0dab72222db0db8f8742559df25e9d6429197ccefc7aaf84a9fa7b3",
+      "bytes": 2661806,
+      "checked": "2026-12-21",
+      "check": "PDF signature, end marker and expected DOI on opening pages"
+    }
+  },
+  {
+    "doi": "10.3390/ijerph20054130",
+    "checked_utc": "2026-12-21T15:20:10+00:00",
+    "crossref": {
+      "status": "DOI matched",
+      "doi": "10.3390/ijerph20054130",
+      "key": "majeed2023-d68abf",
+      "title": "A Deep Learning Approach for Dengue Fever Prediction in Malaysia Using LSTM with Spatial Attention",
+      "type": "journal-article",
+      "year": 2023,
+      "journal": "International Journal of Environmental Research and Public Health",
+      "publisher": "MDPI AG",
+      "authors": [
+        "Majeed, Mokhalad A.",
+        "Shafri, Helmi Zulhaidi Mohd",
+        "Zulkafli, Zed",
+        "Wayayok, Aimrun"
+      ],
+      "volume": "20",
+      "issue": "5",
+      "pages": "4130"
+    },
+    "openalex": {
+      "status": "DOI matched",
+      "id": "https://openalex.org/W4322502585",
+      "title": "A Deep Learning Approach for Dengue Fever Prediction in Malaysia Using LSTM with Spatial Attention",
+      "year": 2023,
+      "venue": "International Journal of Environmental Research and Public Health",
+      "license": "cc-by",
+      "candidate": "https://www.mdpi.com/1660-4601/20/5/4130/pdf?version=1677314627",
+      "retracted": false
+    },
+    "unpaywall": {
+      "status": "NOT RUN (no LITERATURE_EMAIL)"
+    },
+    "pdf": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10002017.1/PMC10002017.1.pdf",
+      "sha256": "3dc6afe235217dec13b83820250a6c56d2a32b536d5dc7feea5c9f9824f925d0",
+      "bytes": 4558427,
+      "checked": "2026-12-21",
+      "check": "PDF signature, end marker and expected DOI on opening pages"
+    }
+  },
+  {
+    "doi": "10.1186/s12911-021-01493-y",
+    "checked_utc": "2026-12-21T15:20:10+00:00",
+    "crossref": {
+      "status": "DOI matched",
+      "doi": "10.1186/s12911-021-01493-y",
+      "key": "yavarinejad2021-8567f2",
+      "title": "Identification of significant climatic risk factors and machine learning models in dengue outbreak prediction",
+      "type": "journal-article",
+      "year": 2021,
+      "journal": "BMC Medical Informatics and Decision Making",
+      "publisher": "Springer Science and Business Media LLC",
+      "authors": [
+        "Yavari Nejad, Felestin",
+        "Varathan, Kasturi Dewi"
+      ],
+      "volume": "21",
+      "issue": "1",
+      "pages": "141"
+    },
+    "openalex": {
+      "status": "DOI matched",
+      "id": "https://openalex.org/W3157670769",
+      "title": "Identification of significant climatic risk factors and machine learning models in dengue outbreak prediction",
+      "year": 2021,
+      "venue": "BMC Medical Informatics and Decision Making",
+      "license": "cc-by",
+      "candidate": "https://bmcmedinformdecismak.biomedcentral.com/track/pdf/10.1186/s12911-021-01493-y",
+      "retracted": false
+    },
+    "unpaywall": {
+      "status": "NOT RUN (no LITERATURE_EMAIL)"
+    },
+    "pdf": {
+      "url": "https://link.springer.com/content/pdf/10.1186/s12911-021-01493-y.pdf",
+      "sha256": "2c47bb98778d7dcb8bbea113aafb7976e8c79ad24fe672821ad0a21b6354548c",
+      "bytes": 2356580,
+      "checked": "2026-12-21",
+      "check": "PDF signature, end marker and expected DOI on opening pages"
+    }
+  },
+  {
+    "doi": "10.1093/jme/tjae001",
+    "checked_utc": "2026-12-21T15:20:10+00:00",
+    "crossref": {
+      "status": "DOI matched",
+      "doi": "10.1093/jme/tjae001",
+      "key": "hasan2024-c29056",
+      "title": "Two decades of endemic dengue in Bangladesh (2000–2022): trends, seasonality, and impact of temperature and rainfall patterns on transmission dynamics",
+      "type": "journal-article",
+      "year": 2024,
+      "journal": "Journal of Medical Entomology",
+      "publisher": "Oxford University Press (OUP)",
+      "authors": [
+        "Hasan, Mohammad Nayeem",
+        "Khalil, Ibrahim",
+        "Chowdhury, Muhammad Abdul Baker",
+        "Rahman, Mahbubur",
+        "Asaduzzaman, Md",
+        "Billah, Masum",
+        "Banu, Laila Arjuman",
+        "Alam, Mahbub-Ul",
+        "Ahsan, Atik",
+        "Traore, Tieble",
+        "Uddin, Md Jamal",
+        "Galizi, Roberto",
+        "Russo, Ilaria",
+        "Zumla, Alimuddin",
+        "Haider, Najmul"
+      ],
+      "volume": "61",
+      "issue": "2",
+      "pages": "345-353"
+    },
+    "openalex": {
+      "status": "DOI matched",
+      "id": "https://openalex.org/W4391143877",
+      "title": "Two decades of endemic dengue in Bangladesh (2000–2022): trends, seasonality, and impact of temperature and rainfall patterns on transmission dynamics",
+      "year": 2024,
+      "venue": "Journal of Medical Entomology",
+      "license": "cc-by",
+      "candidate": "https://academic.oup.com/jme/advance-article-pdf/doi/10.1093/jme/tjae001/56334174/tjae001.pdf",
+      "retracted": false
+    },
+    "unpaywall": {
+      "status": "NOT RUN (no LITERATURE_EMAIL)"
+    },
+    "pdf": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10936167.1/PMC10936167.1.pdf",
+      "sha256": "1ee29e50f5a2568d41f878651e805ae5cef0eb2150cb29ae8abdeaa5ad462550",
+      "bytes": 12939466,
+      "checked": "2026-12-21",
+      "check": "PDF signature, end marker and expected DOI on opening pages"
+    }
+  },
+  {
+    "doi": "10.24171/j.phrp.2025.0397",
+    "checked_utc": "2026-12-21T15:20:10+00:00",
+    "crossref": {
+      "status": "DOI matched",
+      "doi": "10.24171/j.phrp.2025.0397",
+      "key": "hamedin2026-69f18f",
+      "title": "Time-series decomposition and modeling of dengue cases in Malaysia, 2022–2024: a nationwide observational study",
+      "type": "journal-article",
+      "year": 2026,
+      "journal": "Osong Public Health and Research Perspectives",
+      "publisher": "Korea Disease Control and Prevention Agency",
+      "authors": [
+        "Hamedin, Mohamad Afiq Amsyar",
+        "Musa, Kamarul Imran",
+        "Sulong, Mohd Rahim"
+      ],
+      "volume": "17",
+      "issue": "1",
+      "pages": "50-60"
+    },
+    "openalex": {
+      "status": "DOI matched",
+      "id": "https://openalex.org/W7125813534",
+      "title": "Time-series decomposition and modeling of dengue cases in Malaysia, 2022–2024: a nationwide observational study",
+      "year": 2026,
+      "venue": "Osong Public Health and Research Perspectives",
+      "license": "cc-by-nc-nd",
+      "candidate": null,
+      "retracted": false
+    },
+    "unpaywall": {
+      "status": "NOT RUN (no LITERATURE_EMAIL)"
+    },
+    "pdf": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12980637.1/PMC12980637.1.pdf",
+      "sha256": "343ce74260de4608401c70050e79a6c69afba730f3e1e20a8492abdd29126544",
+      "bytes": 749293,
+      "checked": "2026-12-21",
+      "check": "PDF signature, end marker and expected DOI on opening pages"
+    }
+  },
+  {
+    "doi": "10.3389/fpubh.2023.1213514",
+    "checked_utc": "2026-12-21T15:20:10+00:00",
+    "crossref": {
+      "status": "DOI matched",
+      "doi": "10.3389/fpubh.2023.1213514",
+      "key": "mdiderus2023-8e603e",
+      "title": "The effects of the COVID-19 pandemic on dengue cases in Malaysia",
+      "type": "journal-article",
+      "year": 2023,
+      "journal": "Frontiers in Public Health",
+      "publisher": "Frontiers Media SA",
+      "authors": [
+        "Md Iderus, Nuur Hafizah",
+        "Singh, Sarbhan Singh Lakha",
+        "Ghazali, Sumarni Mohd",
+        "Zulkifli, Asrul Anuar",
+        "Ghazali, Nur Ain Mohd",
+        "Lim, Mei Cheng",
+        "Ahmad, Lonny Chen Rong Qi",
+        "Md Nadzri, Mohamad Nadzmi",
+        "Tan, Cia Vei",
+        "Md Zamri, Ahmed Syahmi Syafiq",
+        "Lai, Chee Herng",
+        "Nordin, Nur Shuhada",
+        "Kamarudin, Mohd Kamarulariffin",
+        "Wan, Ming Keong",
+        "Mokhtar, Norhayati",
+        "Jelip, Jenarun",
+        "Gill, Balvinder Singh",
+        "Ahmad, Nur Ar Rabiah"
+      ],
+      "volume": "11",
+      "issue": "",
+      "pages": "1213514"
+    },
+    "openalex": {
+      "status": "DOI matched",
+      "id": "https://openalex.org/W4386165513",
+      "title": "The effects of the COVID-19 pandemic on dengue cases in Malaysia",
+      "year": 2023,
+      "venue": "Frontiers in Public Health",
+      "license": "cc-by",
+      "candidate": "https://www.frontiersin.org/articles/10.3389/fpubh.2023.1213514/pdf",
+      "retracted": false
+    },
+    "unpaywall": {
+      "status": "NOT RUN (no LITERATURE_EMAIL)"
+    },
+    "pdf": {
+      "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2023.1213514/pdf",
+      "sha256": "36cd434ffd93252ec63494bb12abcc243180f89c9df9f8163961fb8076719354",
+      "bytes": 1835862,
+      "checked": "2026-12-21",
+      "check": "PDF signature, end marker and expected DOI on opening pages"
+    }
+  },
+  {
+    "doi": "10.1038/s41597-024-03120-7",
+    "checked_utc": "2026-12-21T15:20:10+00:00",
+    "crossref": {
+      "status": "DOI matched",
+      "doi": "10.1038/s41597-024-03120-7",
+      "key": "clarke2024-6b159d",
+      "title": "A global dataset of publicly available dengue case count data",
+      "type": "journal-article",
+      "year": 2024,
+      "journal": "Scientific Data",
+      "publisher": "Springer Science and Business Media LLC",
+      "authors": [
+        "Clarke, J.",
+        "Lim, A.",
+        "Gupte, P.",
+        "Pigott, D. M.",
+        "van Panhuis, W. G.",
+        "Brady, O. J."
+      ],
+      "volume": "11",
+      "issue": "1",
+      "pages": "296"
+    },
+    "openalex": {
+      "status": "DOI matched",
+      "id": "https://openalex.org/W4392799600",
+      "title": "A global dataset of publicly available dengue case count data",
+      "year": 2024,
+      "venue": "Scientific Data",
+      "license": "cc-by",
+      "candidate": "https://www.nature.com/articles/s41597-024-03120-7.pdf",
+      "retracted": false
+    },
+    "unpaywall": {
+      "status": "NOT RUN (no LITERATURE_EMAIL)"
+    },
+    "pdf": {
+      "url": "https://www.nature.com/articles/s41597-024-03120-7.pdf",
+      "sha256": "4e9c556c6ab443e553170ed6f6ff782eb0e6a1bbef2e11ccc203315711ca8fea",
+      "bytes": 6612057,
+      "checked": "2026-12-21",
+      "check": "PDF signature, end marker and expected DOI on opening pages"
+    }
+  },
+  {
+    "doi": "10.1371/journal.pcbi.1008618",
+    "checked_utc": "2026-12-21T15:20:11+00:00",
+    "crossref": {
+      "status": "DOI matched",
+      "doi": "10.1371/journal.pcbi.1008618",
+      "key": "bracher2021-b8b585",
+      "title": "Evaluating epidemic forecasts in an interval format",
+      "type": "journal-article",
+      "year": 2021,
+      "journal": "PLOS Computational Biology",
+      "publisher": "Public Library of Science (PLoS)",
+      "authors": [
+        "Bracher, Johannes",
+        "Ray, Evan L.",
+        "Gneiting, Tilmann",
+        "Reich, Nicholas G."
+      ],
+      "volume": "17",
+      "issue": "2",
+      "pages": "e1008618"
+    },
+    "openalex": {
+      "status": "DOI matched",
+      "id": "https://openalex.org/W3031381838",
+      "title": "Evaluating epidemic forecasts in an interval format",
+      "year": 2021,
+      "venue": "PLoS Computational Biology",
+      "license": "cc-by",
+      "candidate": null,
+      "retracted": false
+    },
+    "unpaywall": {
+      "status": "NOT RUN (no LITERATURE_EMAIL)"
+    },
+    "pdf": {
+      "url": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1008618&type=printable",
+      "sha256": "afdc84df52e1f3854fc7a380428f8fe1d91ba5f0061b28057712d514c9b9d76f",
+      "bytes": 1982772,
+      "checked": "2026-12-21",
+      "check": "PDF signature, end marker and expected DOI on opening pages"
+    }
+  },
+  {
+    "doi": "10.1371/journal.pmed.1003793",
+    "checked_utc": "2026-12-21T15:20:11+00:00",
+    "crossref": {
+      "status": "DOI matched",
+      "doi": "10.1371/journal.pmed.1003793",
+      "key": "pollett2021-feb98e",
+      "title": "Recommended reporting items for epidemic forecasting and prediction research: The EPIFORGE 2020 guidelines",
+      "type": "journal-article",
+      "year": 2021,
+      "journal": "PLOS Medicine",
+      "publisher": "Public Library of Science (PLoS)",
+      "authors": [
+        "Pollett, Simon",
+        "Johansson, Michael A.",
+        "Reich, Nicholas G.",
+        "Brett-Major, David",
+        "Del Valle, Sara Y.",
+        "Venkatramanan, Srinivasan",
+        "Lowe, Rachel",
+        "Porco, Travis",
+        "Berry, Irina Maljkovic",
+        "Deshpande, Alina",
+        "Kraemer, Moritz U. G.",
+        "Blazes, David L.",
+        "Pan-ngum, Wirichada",
+        "Vespigiani, Alessandro",
+        "Mate, Suzanne E.",
+        "Silal, Sheetal P.",
+        "Kandula, Sasikiran",
+        "Sippy, Rachel",
+        "Quandelacy, Talia M.",
+        "Morgan, Jeffrey J.",
+        "Ball, Jacob",
+        "Morton, Lindsay C.",
+        "Althouse, Benjamin M.",
+        "Pavlin, Julie",
+        "van Panhuis, Wilbert",
+        "Riley, Steven",
+        "Biggerstaff, Matthew",
+        "Viboud, Cecile",
+        "Brady, Oliver",
+        "Rivers, Caitlin"
+      ],
+      "volume": "18",
+      "issue": "10",
+      "pages": "e1003793"
+    },
+    "openalex": {
+      "status": "DOI matched",
+      "id": "https://openalex.org/W3207646715",
+      "title": "Recommended reporting items for epidemic forecasting and prediction research: The EPIFORGE 2020 guidelines",
+      "year": 2021,
+      "venue": "PLoS Medicine",
+      "license": "public-domain",
+      "candidate": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.1003793&type=printable",
+      "retracted": false
+    },
+    "unpaywall": {
+      "status": "NOT RUN (no LITERATURE_EMAIL)"
+    },
+    "pdf": {
+      "url": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.1003793&type=printable",
+      "sha256": "f120af7274bf42c366f8ef45fa31aee4586f792db5bd7384ff001bcd6f9ba7a1",
+      "bytes": 463732,
+      "checked": "2026-12-21",
+      "check": "PDF signature, end marker and expected DOI on opening pages"
+    }
+  },
+  {
+    "doi": "10.1002/hsr2.1210",
+    "checked_utc": "2026-12-21T15:20:11+00:00",
+    "crossref": {
+      "status": "DOI matched",
+      "doi": "10.1002/hsr2.1210",
+      "key": "bhowmik2023-4afdfb",
+      "title": "Recent outbreak of dengue in Bangladesh: A threat to public health",
+      "type": "journal-article",
+      "year": 2023,
+      "journal": "Health Science Reports",
+      "publisher": "Wiley",
+      "authors": [
+        "Bhowmik, Khokon Kanti",
+        "Ferdous, Jannatul",
+        "Baral, Prodip Kumar",
+        "Islam, Mohammad Safiqul"
+      ],
+      "volume": "6",
+      "issue": "4",
+      "pages": "e1210"
+    },
+    "openalex": {
+      "status": "DOI matched",
+      "id": "https://openalex.org/W4365148425",
+      "title": "Recent outbreak of dengue in Bangladesh: A threat to public health",
+      "year": 2023,
+      "venue": "Health Science Reports",
+      "license": "cc-by-nc",
+      "candidate": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/hsr2.1210",
+      "retracted": false
+    },
+    "unpaywall": {
+      "status": "NOT RUN (no LITERATURE_EMAIL)"
+    },
+    "pdf": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10090488.1/PMC10090488.1.pdf",
+      "sha256": "e2d052a994734bc7c4f3106e4073c0b2b5cbd6657e8f42c1687f0c3f6172222e",
+      "bytes": 1832067,
+      "checked": "2026-12-21",
+      "check": "PDF signature, end marker and expected DOI on opening pages"
+    }
+  },
+  {
+    "doi": "10.1371/journal.pcbi.1010592",
+    "checked_utc": "2026-12-21T15:20:11+00:00",
+    "crossref": {
+      "status": "DOI matched",
+      "doi": "10.1371/journal.pcbi.1010592",
+      "key": "bracher2022-f409c8",
+      "title": "Correction: Evaluating epidemic forecasts in an interval format",
+      "type": "journal-article",
+      "year": 2022,
+      "journal": "PLOS Computational Biology",
+      "publisher": "Public Library of Science (PLoS)",
+      "authors": [
+        "Bracher, Johannes",
+        "Ray, Evan L.",
+        "Gneiting, Tilmann",
+        "Reich, Nicholas G."
+      ],
+      "volume": "18",
+      "issue": "10",
+      "pages": "e1010592"
+    },
+    "openalex": {
+      "status": "DOI matched",
+      "id": "https://openalex.org/W4302012254",
+      "title": "Correction: Evaluating epidemic forecasts in an interval format",
+      "year": 2022,
+      "venue": "PLoS Computational Biology",
+      "license": "cc-by",
+      "candidate": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1010592&type=printable",
+      "retracted": false
+    },
+    "unpaywall": {
+      "status": "NOT RUN (no LITERATURE_EMAIL)"
+    },
+    "pdf": {
+      "url": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1010592&type=printable",
+      "sha256": "0a240e96bdd44888f77a4d84c423e3791dfbc0693cc05e75a42d4a24ef88fe74",
+      "bytes": 782048,
+      "checked": "2026-12-21",
+      "check": "PDF signature, end marker and expected DOI on opening pages"
+    }
+  }
+]

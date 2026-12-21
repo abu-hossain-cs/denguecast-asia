@@ -1,4 +1,59 @@
-# Stage 1 · Data feasibility
+# Stage 2 · Literature support
+
+**21 December 2026 · Review tools ready. Researcher checkpoint pending.**
+
+[Reading list](../paper/literature/READING_LIST.md) /
+[Workbook](../paper/literature/literature_matrix.xlsx) /
+[DOI import instructions](../paper/literature/README.md)
+
+| Researcher checkpoint | Status | Evidence at this revision |
+| --- | --- | --- |
+| At least 15 papers marked read in full | FAIL · pending | 0 confirmed. There are 12 paper records plus one separate correction. Even if all 12 qualify, the review needs at least 3 more papers. |
+| Five closest studies compared | FAIL · pending | 0 completed. Five title-based starting suggestions await screening, full reads and evidence. |
+| Researcher edited and approved the gap paragraph | FAIL · pending | The evidence questions are open. The paragraph is blank and the decision is Pending. |
+
+### Completed support work
+
+- **PASS.** The workbook has the requested 12 fields, six supporting sheets,
+  live progress counts, dropdowns and 11 proposed searches. Search dates
+  and hit counts remain blank pending actual database searches.
+- **PASS.** All 13 [DOIs](../paper/literature/project_dois.txt) matched both
+  Crossref and OpenAlex. Each checked PDF contained the expected DOI on its
+  opening pages. [Metadata and checksums](../paper/literature/metadata.json)
+  support the links. PDFs themselves are excluded from Git. The
+  [bibliography](../paper/references.bib) reproduces from the Crossref fields.
+- **PASS for offline tests.** The importer preserves notes on new imports.
+  A live repeat lookup of two existing DOIs added zero duplicates.
+  **UNVERIFIED live.** Unpaywall was skipped because the contact email
+  environment variable was unset. Its request and response handling were
+  tested with a simulated response.
+- [Introduction](../paper/sections/01_introduction.md) and
+  [related work](../paper/sections/02_related_work.md) contain evidence
+  prompts tagged `[NEEDS SOURCE]`. There are no eligible manuscript citations yet.
+
+### Local checks
+
+```text
+$ uv run --locked ruff check .
+All checks passed!
+$ uv run --locked ruff format --check .
+31 files already formatted
+$ uv run --locked pytest -q
+....................................                                     [100%]
+36 passed in 0.83s
+```
+
+The saved workbook reopened in LibreOffice Calc without formula errors.
+Temporary edits checked the full-read count, duplicate handling, exclusion
+of corrections, comparison progress and a missing gap paragraph. The
+published copy contains no simulated decisions.
+
+The project stays in Stage 2. Both country data conditions remain open.
+No change was made to the title, horizons, test lock or experiment log.
+
+---
+
+## Prior checkpoint · Stage 1 · Data feasibility
 
 **21 December 2026 · CONDITIONAL GO for further source verification**
 

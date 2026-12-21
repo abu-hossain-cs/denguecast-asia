@@ -1,7 +1,16 @@
 # denguecast-asia
 Probabilistic climate-informed dengue early warning for Malaysia and Bangladesh
 
-**Stage 1 · Data feasibility**
+**Stage 2 · Literature review in progress**
+
+The [reading list](paper/literature/READING_LIST.md) links 12 papers and
+one correction to free PDFs. The [Excel review workbook](https://raw.githubusercontent.com/abu-hossain-cs/denguecast-asia/main/paper/literature/literature_matrix.xlsx)
+tracks searches, reading decisions, study comparisons and evidence for the
+research gap. See the [DOI importer and workbook guide](paper/literature/README.md)
+and [checkpoint record](docs/PROGRESS.md). The researcher has yet to confirm
+full reads, complete the five comparisons and approve a gap paragraph.
+
+### Data feasibility
 
 The current review supports further verification of **state-week data for
 Malaysia** and **division-month data for Bangladesh**. Both decisions are
@@ -53,11 +62,12 @@ Weekly data coverage, delays, licensing and cross-country comparability require 
 | `.python-version`, `pyproject.toml`, `uv.lock` | Set Python 3.12, define the package and tools, and fix dependency versions. |
 | `config/project.yaml` | Records the horizons, quantiles, outbreak rule, evaluation settings and inactive test period. |
 | `config/malaysia.yaml`, `config/bangladesh.yaml` | Record conditional units and link source IDs to public probes. |
-| `src/denguecast/` | Contains the source probes in `ingest/` and reserves modules for the later research stages. |
+| `src/denguecast/` | Contains data source probes in `ingest/` and DOI import tools in `literature/`. |
 | `data/raw/manifest.csv`, `data/processed/` | Keep a public provenance index and local derived files. Raw downloads are ignored by Git. |
 | `docs/DATA_DICTIONARY.md`, `docs/EXPERIMENT_LOG.csv` | Describe source fields and reserve an experiment log for model runs. |
 | `docs/DECISION_RULES.md`, `docs/DECISIONS.md`, `docs/PROGRESS.md` | Distinguish planned rules, decisions taken and verified progress. |
-| `notebooks/`, `results/`, `paper/` | Reserve space for exploration, logged outputs and script-generated figures and tables. |
+| `paper/literature/`, `paper/references.bib`, `paper/sections/` | Track literature, verified references and manuscript sections awaiting evidence. |
+| `notebooks/`, `results/`, `paper/figures/`, `paper/tables/` | Reserve space for exploration, logged outputs and script-generated figures and tables. |
 | `site/` | Contains the Quarto project and a status page with the research disclaimer. |
 | `tests/`, `.pre-commit-config.yaml`, `.github/workflows/tests.yml` | Check the configuration locally and on GitHub pushes and pull requests. |
 | `.gitignore`, `.gitattributes` | Exclude credentials and local files, and normalise text line endings across systems. |
