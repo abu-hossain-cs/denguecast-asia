@@ -1,3 +1,7 @@
+# Stage 6 rolling selection, baselines and scoring · 28 December 2026
+
+Baseline, calendar, alert and metric tests pass. Next implement candidate fits using synthetic inputs only.
+
 # Stage 5 issue-time features and leakage tests · 28 December 2026
 
 The synthetic issue snapshots and leakage tests pass. Next implement rolling scoring.

@@ -96,3 +96,7 @@ Use the licensed Open-Meteo AWS archive because the CDS presence check failed. P
 ### Stage 5 issue-time features and leakage tests · 28 December 2026
 
 Use separately timestamped fictional vintages. Test mutable future information, delayed labels, missing windows, week 53 and dates. Simulate earlier history from 2010 to test folds without using historical case observations. No gate change.
+
+### Stage 6 rolling selection, baselines and scoring · 28 December 2026
+
+Pool baseline errors only inside each task and its permitted training window. Use shared dates within contiguous runs for bootstrap draws, preserve missingness, and exclude 2025 from selection. Test tied quantiles, empty denominators and deterministic scores.
