@@ -100,3 +100,7 @@ Use separately timestamped fictional vintages. Test mutable future information, 
 ### Stage 6 rolling selection, baselines and scoring · 28 December 2026
 
 Pool baseline errors only inside each task and its permitted training window. Use shared dates within contiguous runs for bootstrap draws, preserve missingness, and exclude 2025 from selection. Test tied quantiles, empty denominators and deterministic scores.
+
+### Stage 7 synthetic candidate banks and time-limited recalibration · 28 December 2026
+
+Synthetic-only GLM dispersion is estimated iteratively. Fit each negative binomial GAM with R dlnm and mgcv REML. Introduce independent fictional min/max variations after the first fixed offsets made the weather columns collinear. Use the first registered setting for the short exercise and a separate full grid. Fit every 2025 candidate before validation-only selection. Fit guards still reject actual cases.

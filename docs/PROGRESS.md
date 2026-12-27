@@ -1,3 +1,7 @@
+# Stage 7 synthetic candidate banks and time-limited recalibration · 28 December 2026
+
+All eight synthetic tasks ran through 2023–25 with the first registered settings. 134 local tests passed. Full search is running. Next implement transfer, attribution, stability, sensitivities and the fictional dashboard.
+
 # Stage 6 rolling selection, baselines and scoring · 28 December 2026
 
 Baseline, calendar, alert and metric tests pass. Next implement candidate fits using synthetic inputs only.
