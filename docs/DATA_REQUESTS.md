@@ -1,78 +1,75 @@
-# Aggregate data requests
+# Aggregate surveillance requests
 
-These are unsent templates. Add the researcher's identity, institution and contact
-details privately. No patient information is requested. The proposed date ranges
-are for source verification and do not set a training or test period.
+**Ready to send · Unsent · 28 December 2026**
 
-## Malaysia
+The addresses below are institutional routing contacts. Neither office has been confirmed as the dataset custodian. Each message asks for referral if necessary. The sender’s institutional account supplies the reply address. Do not include credentials, identifiable records or protected counts in public correspondence.
 
-The [Ministry of Health Planning Division FAQ](https://www.moh.gov.my/soalan-lazim/bahagian-perancangan)
-describes written requests to the Health Informatics Centre. The
-[eDengue study](https://doi.org/10.3389/fpubh.2023.1213514) directs data
-requests to the Ministry. Ask for routing to the responsible data custodian.
+## Malaysia · Ministry of Health
 
-**Subject — Request for weekly aggregate dengue counts by state for academic research**
+**To**  pa.pengarahperancangan@moh.gov.my
 
-Dear Health Informatics Centre team,
+**For**  Health Informatics Centre (Pusat Informatik Kesihatan), Planning Division
 
-I am preparing a university research project on how far in advance weekly dengue
-reports can be forecast using information available at the time. Could you advise
-whether the Ministry can provide aggregate counts by state and federal territory
-for 2014 through the latest complete year, or at least five complete seasons?
-If another unit manages this information, I would appreciate a referral.
+**Subject**  Academic request for weekly dengue notifications by Malaysian state, 2014–2025
 
-A CSV or Excel file with one row per area and epidemiological week would be ideal.
-I would be grateful for the area code and name, week number and dates, reported
-dengue count, date of first release, and revision dates where available. Could
-you clarify the inclusion of suspected, confirmed and haemorrhagic cases,
-the date used to assign a case to a week, treatment of week 53, and any changes
-to reporting or territory groupings?
+Dear Planning Division team,
 
-Please advise on applicable approvals, attribution and reuse terms for an academic
-paper, reproducible code and a public research display of derived forecasts.
-I would also appreciate guidance on how to access future weekly updates. I am
-requesting aggregate statistics only and will respect any limits on redistribution.
+I am a Computer Science student at Albukhary International University in Malaysia. My research project, DengueCast Asia, will examine whether weather observations improve dengue forecasts when only information available on the forecast date is used.
 
-Thank you for your guidance.
+Could you please route this request to the Health Informatics Centre or the Ministry unit responsible for eDengue surveillance? I would be grateful for an official extract of newly reported dengue cases by state and federal territory for epidemiological weeks ending in 2014–2025. If full coverage is unavailable, please identify the available years and any gaps.
+
+A CSV or Excel file with one row per area and week would be ideal. Please include area codes and names, week numbers, start and end dates, counts, missing or suppressed cells, first publication dates, and any dated revisions. If available, separate official calendar-month totals would help us avoid splitting weeks across months.
+
+Could you clarify which cases are included, whether haemorrhagic cases overlap with other categories, and whether the assigned week follows onset, notification or another date? I would also appreciate guidance on week 53, any territory changes, reporting delays and access to archived releases.
+
+We are reserving 2026 for an independent retrospective evaluation. Please send **no 2026 or later counts** with this request. For 2026, we need only the availability schedule and instructions for requesting a separate extract later. For 2027, could you identify the official route for future updates?
+
+We need aggregate statistics only. Please advise on the application process, any ethics or institutional requirements, secure access, attribution, retention and permitted reuse for academic analysis, a paper, reproducible code and a research website showing derived forecasts. We will not redistribute source data without permission.
+
+Thank you for your time and guidance.
 
 Kind regards,
 
-[Researcher name and institutional contact]
+DengueCast Asia student researcher
 
-## Bangladesh
+Computer Science, Albukhary International University, Malaysia
 
-The [Health Emergency Operation Center and Control Room](https://dashboard.dghs.gov.bd/pages/heoc_dengue_v1.php)
-publishes dengue reports. Confirm the appropriate DGHS recipient through an
-official channel before sending.
+---
 
-**Subject — Verification of monthly dengue surveillance totals by division**
+## Bangladesh · Directorate General of Health Services
 
-Dear DGHS Health Emergency Operation Center and Control Room team,
+**To**  dg@ld.dghs.gov.bd
 
-I am preparing an academic study of dengue forecasting and would appreciate your
-guidance on the monthly surveillance series for Bangladesh. Could you provide or
-identify an official source for monthly aggregate dengue counts by division from
-January 2020 through the latest complete month?
+**For**  Director, Management Information System, and the Health Emergency Operation Center and Control Room
 
-For each division and month, I would appreciate the official code and name,
-the count, whether it measures new admissions or confirmed cases, the first
-publication date, and any revised totals or missing-report flags. Could you
-clarify whether geography refers to residence or reporting facility, how city
-corporations and hospitals are included in division totals, and which date and
-daily reporting cut-off determine the reporting month?
+**Subject**  Request for verified monthly dengue data by division in Bangladesh, 2020–2025
 
-A public third-party workbook ([version 2](https://doi.org/10.17632/cgwjshkx5k.2))
-includes December 2025 although it was published on 11 December. I would like
-to compare it with an official final series. I also could not locate reports
-for 18–23 July 2024 or 18 September 2026 in the listings reviewed. Were any of
-these dates covered by consolidated or corrected reports?
+Dear Directorate General of Health Services team,
 
-Please let me know the applicable permissions, attribution and reuse terms for
-an academic paper and a research website displaying derived results. I am
-requesting aggregate data only.
+I am a Computer Science student at Albukhary International University in Malaysia. I am preparing an academic study of dengue forecasting in Bangladesh and Malaysia. Could you please forward this request to the DGHS team responsible for historical dengue surveillance and publication records?
 
-Thank you for your time and assistance.
+Could DGHS provide an official source or an aggregate extract for each division and calendar month from January 2020 through December 2025? Confirmation of 2020 and 2021 is particularly important because our validation requires three earlier observations for the same division and calendar month. If those years are incomplete, please identify the earliest comparable month for each division.
+
+A CSV or Excel file with division codes and names, monthly totals, missing or suppressed records, first publication dates, reporting delays and dated revisions would be ideal. Could you confirm whether totals refer to new admissions, laboratory-confirmed notifications or another measure? Please clarify whether the geography follows residence or the reporting facility, how transfers and city corporations are counted, and how daily cutoffs are assigned to calendar months.
+
+We would also appreciate confirmation of whether reports for 18–23 July 2024 were consolidated or corrected, and where to find the final December 2025 release. We need to check a third-party compilation against the official record.
+
+Please keep **all 2026 and later counts out of this delivery**. For 2026, we request only metadata on coverage, including the reporting status of 18 September, release schedules and the procedure for a separate future request. Please also advise how to obtain official updates during 2027.
+
+We seek aggregate statistics only. Please advise on permissions, institutional or ethics requirements, secure access, retention, attribution and permitted use in academic analysis, a paper, reproducible code and a research website displaying derived forecasts. We will not redistribute source data without permission.
+
+Thank you for your assistance.
 
 Kind regards,
 
-[Researcher name and institutional contact]
+DengueCast Asia student researcher
+
+Computer Science, Albukhary International University, Malaysia
+
+---
+
+## Routing references for the researcher
+
+- The [Malaysian Ministry’s Planning Division FAQ](https://www.moh.gov.my/soalan-lazim/bahagian-perancangan) directs written health-statistics requests to the Health Informatics Centre. The [director’s office contact in MOH circular 21/2026, section 5](https://www.moh.gov.my/images/04-penerbitan/pekeliling/SURAT%20PEKELILING%20KPK%20BIL.%2021_2026_PELAKSANAAN%20GARIS%20PANDUAN%20PERSETUJUAN%20PEMPROSESAN%20DATA%20KESIHATAN.pdf#page=4) provides a routing address.
+- The [DGHS Facility Registry](https://hrm.dghs.gov.bd/index.php/public/facility-registry/facilities/2/profile?tab=at-a-glance) lists the directorate’s institutional email. Ask the office to refer the request to the surveillance custodian.
+- Preserve reply metadata and permission references privately. If any reply unexpectedly contains protected outcomes, quarantine the attachment unopened. Do not publish private replies or put mixed files into a development pipeline.

@@ -12,7 +12,7 @@ from pathlib import Path
 
 import yaml
 
-from .access import cds_sample, fetch, tiny_request
+from .access import cds_sample, check_resource, fetch, tiny_request
 
 RAW = Path("data/raw/probes")
 
@@ -35,8 +35,10 @@ def registry() -> tuple[dict, dict]:
 
 def run(directory: Path, *, with_cds: bool = False, only_cds: bool = False):
     resources, links = registry()
-    directory.mkdir(parents=True, exist_ok=False)
     selected = {} if only_cds else resources
+    for name, spec in selected.items():
+        check_resource(name, spec)
+    directory.mkdir(parents=True, exist_ok=False)
     with ThreadPoolExecutor(max_workers=4) as pool:
         rows = list(pool.map(lambda key: fetch(key, selected[key], directory), selected))
     if with_cds or only_cds:

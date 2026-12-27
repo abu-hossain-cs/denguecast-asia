@@ -15,6 +15,15 @@ See the [Stage 1 review](DATA_FEASIBILITY.md) for the current evidence.
 | 90% interval coverage below 80% on validation | Add conformal recalibration before the locked test. |
 | A study already does the same transfer with WIS | Narrow the novelty to what remains (for example the deployed, explainable platform) and rewrite the gap. |
 
+## Protocol v2 conditions for this project
+
+The table preserves the original guide. The following conditions take precedence in the [proposed revision](PROTOCOL.md). They do not grant approval.
+
+- Stage 4 is limited to data acquisition, checks and pipeline code. No modelling. Verify source, case definition, reporting delay and reuse permission with evidence for every participating country before any later fitting.
+- Require three distinct earlier years for the same area and seasonal slot at issue. Bangladesh is exploratory unless 2023 and 2024 both support validation. No borrowing from 2025 or 2026. If Bangladesh cannot be used, record the Malaysia-only decision before changing the participating-country list.
+- A matched monthly outcome and an eligible validation design are both necessary for the transfer claim. Preserve the title pending author approval.
+- The 2026 retrospective test remains sealed until a single authorised Stage 11 evaluation. Never backfill the separate 2027 prospective archive. A retrospective release does not open that archive.
+
 ## Applying the table
 
 1. Link each decision to a dated source record or logged run. Record the denominator

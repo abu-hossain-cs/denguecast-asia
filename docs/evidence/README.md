@@ -1,4 +1,6 @@
-# Reproducing the source review
+# Historical source review
+
+**Protocol v2 protection.** The commands below describe the earlier review. A full replay is now blocked before download because the original registry includes unbounded or live resources. The original 2026 archive must stay closed. For permitted future checks use a separately scoped, date-bounded development extract through 2025. A checksum does not establish its time coverage. The existing public manifest contains metadata only.
 
 The 21 December 2026 review paired [17 country-specific candidates](../../config/)
 with [59 public requests](../../config/probes.yaml) and two optional climate

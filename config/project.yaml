@@ -60,28 +60,58 @@ validation:
     - lead_time
     - brier_score
 protocol:
-  version: protocol-v1
+  version: protocol-v2
   approval: pending
-  validation_years: [2023, 2024, 2025]
-  tuning_end: 2025-09-30
-  tuning_as_of: 2025-10-31
-  calibration_start: 2026-01-01
-  calibration_end: 2026-09-30
-  calibration_as_of: 2026-10-31
+  stage: 3
+  validation_years: [2023, 2024]
+  # Split by target END. A full year is eligible even when its first issue is earlier.
+  tuning_end: 2024-12-31
+  tuning_as_of: 2025-03-31
+  calibration_start: 2025-01-01
+  calibration_end: 2025-12-31
+  calibration_as_of: 2026-03-31
+  label_maturity_days: 90
+  calibration_cutoff: prior_day
+  training_windows:
+    2023: {target_cap: 2022-07-31, label_cutoff: 2022-10-31}
+    2024: {target_cap: 2023-07-31, label_cutoff: 2023-10-31}
+    2025: {target_cap: 2024-07-31, label_cutoff: 2024-10-31}
+  # The final candidate bank stays fixed through recalibration and both evaluations.
+  minimum_prior_seasons: 3
   weekly_end: Saturday
   issue_clock: "23:59:59"
   monthly_horizons: [1, 2]
   monthly_transfer: conditional
   alert_probability: 0.50
   xai_horizons: {week: 4, month: 1}
-  bootstrap_draws: 2000
+  bootstrap:
+    method: paired_circular_within_year
+    draws: 2000
+    confidence: 0.95
+    block_lengths: {week: 8, month: 2}
+    minimum_blocks_per_year: 5
+    validation_years_required: 2
+data_gate:
+  participating_countries: [MY, BD]
+  malaysia_only_decision: null
+  modelling_authorised: false
+  stage_4_scope: [acquisition, checks, pipeline_code]
 locked_test:
-  # Inclusive target end dates. Even earlier issue dates can predict locked outcomes.
-  start_date: 2027-01-01
-  end_date: 2027-12-31
+  design: retrospective
+  start_date: 2026-01-01
+  end_date: 2026-12-31
   status: locked
   allowed_evaluations: 1
   protocol_approved: false
+  release_record: null
+prospective:
+  design: secondary_prospective
+  start_date: 2027-01-01
+  end_date: 2027-12-31
+  status: closed
+  require_preissue_archive: true
+  backfill: false
+  release_record: null
 
 xai:
   examples_per_country: {true_alerts: 3, false_alarms: 3, misses: 3}

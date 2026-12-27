@@ -16,6 +16,12 @@ areas: []
 areas_status: UNVERIFIED
 reporting_delay_days: null
 reporting_delay_status: UNVERIFIED
+# Cite dated custodian records, not credentials, raw data or personal correspondence.
+data_gate:
+  source: {status: UNVERIFIED, evidence: null}
+  case_definition: {status: UNVERIFIED, evidence: null}
+  reporting_delay: {status: UNVERIFIED, evidence: null}
+  reuse_permission: {status: UNVERIFIED, evidence: null}
 population_source: UNVERIFIED
 sources:
 - id: my_archive

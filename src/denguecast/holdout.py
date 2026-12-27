@@ -1,56 +1,68 @@
-"""Gate dated observations before opening a partition. The calendar contains no outcomes."""
+"""Reject protected observation windows before any loader or legacy probe runs."""
 
 import os
 from collections.abc import Callable
 from datetime import date
-from pathlib import Path
 
 import yaml
 
-PROJECT = Path(__file__).resolve().parents[2] / "config" / "project.yaml"
+from .eligibility import PROJECT, FittingBlocked, documented, require_fitting_clearance
 
 
 class TestPeriodLocked(PermissionError):
     """Observation access was denied. Never retry by changing the environment."""
 
 
-def _policy() -> tuple[date, date, bool]:
+def _policy() -> dict:
     try:
         config = yaml.safe_load(PROJECT.read_text(encoding="utf-8"))
-        lock = config["locked_test"]
-        start, end = lock["start_date"], lock["end_date"]
+        lock, future = config["locked_test"], config["prospective"]
         valid = (
-            type(start) is date
-            and type(end) is date
-            and (start, end) == (date(2027, 1, 1), date(2027, 12, 31))
+            config["protocol"]["version"] == "protocol-v2"
+            and lock["design"] == "retrospective"
+            and (lock["start_date"], lock["end_date"]) == (date(2026, 1, 1), date(2026, 12, 31))
             and lock["allowed_evaluations"] == 1
             and lock["status"] == "locked"
-            and config["protocol"]["version"] == "protocol-v1"
+            and future["design"] == "secondary_prospective"
+            and (future["start_date"], future["end_date"])
+            == (date(2027, 1, 1), date(2027, 12, 31))
+            and future["status"] == "closed"
+            and future["backfill"] is False
+            and future["require_preissue_archive"] is True
         )
-        approved = (
-            lock["protocol_approved"] is True and config["protocol"]["approval"] == "approved"
-        )
-    except (KeyError, TypeError, OSError, yaml.YAMLError, UnicodeError) as exc:
+    except (KeyError, TypeError, OSError, yaml.YAMLError, UnicodeError, ValueError) as exc:
         raise TestPeriodLocked("Unavailable or invalid test policy") from exc
     if not valid:
         raise TestPeriodLocked("Unrecognised test policy or dates")
-    return start, end, approved
+    return config
 
 
 def guard_period(first: date, last: date) -> None:
-    """Use inclusive observation dates, never issue dates. Unknown bounds fail closed."""
+    """Guard inclusive observation dates. Never substitute the issue date for a target."""
     if type(first) is not date or type(last) is not date or last < first:
         raise TestPeriodLocked("Expected ordered calendar dates")
-    start, end, approved = _policy()
-    if last < start:
+    config = _policy()
+    lock = config["locked_test"]
+    if last < lock["start_date"]:
         return
-    if last > end:
-        raise TestPeriodLocked("Dates beyond the registered study require a new policy")
-    if not approved or os.environ.get("UNLOCK_TEST") != "1":
-        raise TestPeriodLocked("Locked outcome window. Author approval and release required")
+    if first < lock["start_date"] or last > lock["end_date"]:
+        # 2027 requires its own prospective archive and release path. No test override.
+        raise TestPeriodLocked("Mixed, prospective or out-of-study partition")
+    if not (
+        config["protocol"].get("approval") == "approved"
+        and config["protocol"].get("stage") == 11
+        and lock.get("protocol_approved") is True
+        and documented(lock.get("release_record"))
+        and os.environ.get("UNLOCK_TEST") == "1"
+    ):
+        raise TestPeriodLocked("2026 retrospective outcomes are locked")
+    try:
+        require_fitting_clearance()
+    except FittingBlocked as exc:
+        raise TestPeriodLocked("Country evidence gate is closed") from exc
 
 
 def read_partition[T](first: date, last: date, loader: Callable[[], T]) -> T:
-    """Check trusted manifest limits before invoking a loader, even for mixed partitions."""
+    """Verify trusted manifest coverage before invoking a loader, even for mixed partitions."""
     guard_period(first, last)
     return loader()

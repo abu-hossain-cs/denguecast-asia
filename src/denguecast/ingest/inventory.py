@@ -5,7 +5,7 @@ import hashlib
 import json
 import re
 from collections import Counter
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from ..holdout import TestPeriodLocked, guard_period
@@ -29,7 +29,9 @@ def checked(directory: Path) -> tuple[dict, dict]:
             if ts.tzinfo is None:
                 raise TestPeriodLocked("Unknown archive time zone")
             last = ts.astimezone(timezone(timedelta(hours=8))).date()
-            guard_period(last, last)
+            # A legacy archive has no partition manifest. A post-2025 capture might
+            # contain both development and protected outcomes, even after release.
+            guard_period(date.min, last)
             path = directory / f"{key}.{row['format']}"
             with path.open("rb") as stream:
                 digest = hashlib.file_digest(stream, "sha256").hexdigest()

@@ -1,11 +1,11 @@
 # denguecast-asia
 Probabilistic climate-informed dengue early warning for Malaysia and Bangladesh
 
-**Stage 3 · Protocol v1 awaiting author review**
+**Stage 3 · Protocol v2 awaiting author review**
 
-[Stage 3 review](docs/reviews/STAGE_3.md) · [Protocol](docs/PROTOCOL.md) · [PDF](docs/PROTOCOL.pdf) · [All forecast dates](docs/forecast_origins.csv)
+[Review and change table](docs/reviews/STAGE_3_V2.md) · [Protocol](docs/PROTOCOL.md) · [PDF](docs/PROTOCOL.pdf) · [Forecast dates](docs/forecast_origins.csv) · [Preserved v1](https://github.com/abu-hossain-cs/denguecast-asia/tree/protocol-v1)
 
-The design reserves 2027 outcomes for one final evaluation. No test data were accessed. The analysis plan does not certify data availability or author approval.
+Full 2023 and 2024 are for validation. Full 2025 is reserved for recalibration. The 2026 retrospective test is locked. The 2027 prospective evaluation will accept only forecasts archived by their issue dates. Neither country is cleared for modelling.
 
 **Stage 2 · PASS (AI) — awaiting author review**
 
@@ -21,7 +21,7 @@ before either series can support forecasts.
 - Read the [country decisions](docs/DATA_FEASIBILITY.md) and [data dictionary](docs/DATA_DICTIONARY.md).
 - Inspect the [access log](data/raw/manifest.csv), [evidence](docs/evidence/structure.json)
   and [checkpoint record](docs/PROGRESS.md).
-- Follow the [probe instructions](docs/evidence/README.md) to repeat the source review,
+- See the [historical probe instructions and current restrictions](docs/evidence/README.md),
   or see the [unsent aggregate data requests](docs/DATA_REQUESTS.md).
 
 This checkout contains no raw observations, published forecasts or validation results.
@@ -61,7 +61,7 @@ Weekly data coverage, delays, licensing and cross-country comparability require 
 | Path | What it does |
 | --- | --- |
 | `.python-version`, `pyproject.toml`, `uv.lock` | Set Python 3.12, define the package and tools, and fix dependency versions. |
-| `config/project.yaml` | Records the horizons, quantiles, outbreak rule, evaluation settings and inactive test period. |
+| `config/project.yaml` | Records the horizons, quantiles, outbreak rule, evaluation settings and protected evaluation periods. |
 | `config/malaysia.yaml`, `config/bangladesh.yaml` | Record conditional units and link source IDs to public probes. |
 | `src/denguecast/` | Contains data source probes in `ingest/` and DOI import tools in `literature/`. |
 | `data/raw/manifest.csv`, `data/processed/` | Keep a public provenance index and local derived files. Raw downloads are ignored by Git. |
@@ -94,4 +94,4 @@ cannot establish that a hosted run passed.
 
 Keep credentials in local account configuration or GitHub secrets. Never include
 keys, private URLs or source files in the public log. Record only measurements
-supported by source evidence. Use the [guarded reader](src/denguecast/holdout.py) on dated partitions before opening observations. The 2027 test window is closed. A separate leakage check on actual features must pass before any experiment counts.
+supported by source evidence. Use the [guarded reader](src/denguecast/holdout.py) on dated partitions before opening observations. The 2026 retrospective and 2027 prospective outcomes are closed separately. Stage 4 is limited to acquisition, checks and pipeline code. The [data gate](src/denguecast/eligibility.py) requires evidence of source, case definition, reporting delay and reuse permission before fitting. A separate leakage check on actual features must pass before any experiment counts.

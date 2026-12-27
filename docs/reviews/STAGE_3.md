@@ -1,8 +1,10 @@
-# Stage 3 review · Forecast protocol
+# Stage 3 review · Original v1 snapshot
+
+**Historical record.** See the [current v2 review](STAGE_3_V2.md). For the unchanged v1 files use the [original tagged review](https://github.com/abu-hossain-cs/denguecast-asia/blob/protocol-v1/docs/reviews/STAGE_3.md).
 
 **Decision requested · Approve the design or send corrections.** The protocol snapshot fixes the proposed analysis, subject to author review. Approval would permit work on the data pipeline. It would grant no permission to fit an unverified series or open the final test.
 
-[Open the seven-page PDF](https://raw.githubusercontent.com/abu-hossain-cs/denguecast-asia/main/docs/PROTOCOL.pdf) · [Read the protocol online](../PROTOCOL.md) · [Inspect every forecast date](../forecast_origins.csv)
+[Open the seven-page PDF](https://raw.githubusercontent.com/abu-hossain-cs/denguecast-asia/protocol-v1/docs/PROTOCOL.pdf) · [Read the protocol online](https://github.com/abu-hossain-cs/denguecast-asia/blob/protocol-v1/docs/PROTOCOL.md) · [Inspect every forecast date](https://github.com/abu-hossain-cs/denguecast-asia/blob/protocol-v1/docs/forecast_origins.csv)
 
 ## What changed
 
@@ -30,11 +32,11 @@ The primary comparison uses the ensemble’s mean weighted interval score relati
 
 | Role | Changed files |
 | --- | --- |
-| Design | [PROTOCOL.md](../PROTOCOL.md), [PROTOCOL.pdf](../PROTOCOL.pdf), [forecast_origins.csv](../forecast_origins.csv), [project.yaml](../../config/project.yaml) |
-| Calendar and access controls | [origins.py](../../src/denguecast/origins.py), [holdout.py](../../src/denguecast/holdout.py), [access.py](../../src/denguecast/ingest/access.py), [inventory.py](../../src/denguecast/ingest/inventory.py), [structure.py](../../src/denguecast/ingest/structure.py) |
-| Verification | [Protocol tests](../../tests/test_protocol.py), [settings tests](../../tests/test_project.py), [source tests](../../tests/test_probes.py), [one-time snapshot after checks](../../.github/workflows/tests.yml) |
-| Project record | [Overview](../../README.md), [progress](../PROGRESS.md), [decisions](../DECISIONS.md) and this review |
+| Design | [PROTOCOL.md](https://github.com/abu-hossain-cs/denguecast-asia/blob/protocol-v1/docs/PROTOCOL.md), [PROTOCOL.pdf](https://github.com/abu-hossain-cs/denguecast-asia/blob/protocol-v1/docs/PROTOCOL.pdf), [forecast_origins.csv](https://github.com/abu-hossain-cs/denguecast-asia/blob/protocol-v1/docs/forecast_origins.csv), [project.yaml](https://github.com/abu-hossain-cs/denguecast-asia/blob/protocol-v1/config/project.yaml) |
+| Calendar and access controls | [origins.py](https://github.com/abu-hossain-cs/denguecast-asia/blob/protocol-v1/src/denguecast/origins.py), [holdout.py](https://github.com/abu-hossain-cs/denguecast-asia/blob/protocol-v1/src/denguecast/holdout.py), [access.py](https://github.com/abu-hossain-cs/denguecast-asia/blob/protocol-v1/src/denguecast/ingest/access.py), [inventory.py](https://github.com/abu-hossain-cs/denguecast-asia/blob/protocol-v1/src/denguecast/ingest/inventory.py), [structure.py](https://github.com/abu-hossain-cs/denguecast-asia/blob/protocol-v1/src/denguecast/ingest/structure.py) |
+| Verification | [Protocol tests](https://github.com/abu-hossain-cs/denguecast-asia/blob/protocol-v1/tests/test_protocol.py), [settings tests](https://github.com/abu-hossain-cs/denguecast-asia/blob/protocol-v1/tests/test_project.py), [source tests](https://github.com/abu-hossain-cs/denguecast-asia/blob/protocol-v1/tests/test_probes.py), [one-time snapshot after checks](https://github.com/abu-hossain-cs/denguecast-asia/blob/protocol-v1/.github/workflows/tests.yml) |
+| Project record | [Overview](https://github.com/abu-hossain-cs/denguecast-asia/blob/protocol-v1/README.md), [progress](https://github.com/abu-hossain-cs/denguecast-asia/blob/protocol-v1/docs/PROGRESS.md), [decisions](https://github.com/abu-hossain-cs/denguecast-asia/blob/protocol-v1/docs/DECISIONS.md) and this review |
 
 ## What remains outside this checkpoint
 
-The [country approvals](../DATA_FEASIBILITY.md) cover verification only. Malaysia still needs a comparable state-week series and Bangladesh needs DGHS confirmation. ERA5 access was not verified. No agency was contacted, no outcome data were fitted or scored and no warnings were published. The guard applies to project readers, not arbitrary filesystem access. The future evaluation runner must enforce one logged run and the later leakage tests before any release.
+The [country approvals](https://github.com/abu-hossain-cs/denguecast-asia/blob/protocol-v1/docs/DATA_FEASIBILITY.md) cover verification only. Malaysia still needs a comparable state-week series and Bangladesh needs DGHS confirmation. ERA5 access was not verified. No agency was contacted, no outcome data were fitted or scored and no warnings were published. The guard applies to project readers, not arbitrary filesystem access. The future evaluation runner must enforce one logged run and the later leakage tests before any release.

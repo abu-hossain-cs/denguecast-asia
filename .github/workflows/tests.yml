@@ -33,30 +33,32 @@ jobs:
       - name: Run tests
         run: uv run --locked pytest -q
 
-  # Only the initial protocol push on top of the reviewed literature commit is eligible.
-  # The tag identifies the analysis plan. It never changes approval or data access.
-  protocol-snapshot:
+  # One immutable review snapshot for this push only. The job never updates a ref.
+  protocol-v2-snapshot:
     needs: checks
     if: >-
       github.event_name == 'push' &&
       github.repository == 'abu-hossain-cs/denguecast-asia' &&
       github.ref == 'refs/heads/main' &&
-      github.event.before == '5ee51f1af109636d2a6ba11b8808991369bc061d' &&
-      github.event.head_commit.message == 'Freeze Stage 3 protocol v1, calendar and guarded test access'
+      github.event.before == 'a31623165cec6c39c82fdaa0edb54c8bc440a18c' &&
+      github.event.head_commit.message == 'Prepare protocol-v2 for author review with 2026 retrospective outcomes locked'
     permissions:
       contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
-      - name: Create protocol-v1 once without moving any existing tag
+      - name: Verify v1 and create the v2 review tag only if absent
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           api="repos/$GITHUB_REPOSITORY/git"
-          if existing=$(gh api "$api/ref/tags/protocol-v1" --jq '.object.sha' 2>/dev/null); then
+          expected_v1="a31623165cec6c39c82fdaa0edb54c8bc440a18c"
+          test "$(gh api "$api/ref/tags/protocol-v1" --jq '.object.sha')" = "$expected_v1"
+          if existing=$(gh api "$api/ref/tags/protocol-v2" --jq '.object.sha' 2>/dev/null); then
             test "$existing" = "$GITHUB_SHA"
           else
-            gh api --method POST "$api/refs" -f ref=refs/tags/protocol-v1 -f sha="$GITHUB_SHA" --silent
+            gh api --method POST "$api/refs" -f ref=refs/tags/protocol-v2 -f sha="$GITHUB_SHA" --silent
           fi
-          test "$(gh api "$api/ref/tags/protocol-v1" --jq '.object.sha')" = "$GITHUB_SHA"
+          test "$(gh api "$api/ref/tags/protocol-v2" --jq '.object.sha')" = "$GITHUB_SHA"
+          test "$(gh api "$api/ref/tags/protocol-v1" --jq '.object.sha')" = "$expected_v1"

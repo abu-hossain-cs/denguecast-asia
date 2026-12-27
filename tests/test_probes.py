@@ -82,7 +82,13 @@ def test_pinned_checksum_mismatch_is_blocked_and_never_overwritten(tmp_path, mon
         url = "https://host.test/data?signature=private"
 
     monkeypatch.setattr(access, "urlopen", lambda *_a, **_k: Example(b"date,label\n"))
-    spec = {"format": "csv", "url": "https://host.test/test", "expected_sha256": "0" * 64}
+    spec = {
+        "format": "csv",
+        "url": "https://host.test/test",
+        "expected_sha256": "0" * 64,
+        "observation_start": "2021-01-01",
+        "observation_end": "2021-12-31",
+    }
     result = access.fetch("sample", spec, tmp_path)
     assert result["status"] == "CHECKSUM_MISMATCH"
     assert result["sha256"] == hashlib.sha256(b"date,label\n").hexdigest()
@@ -95,7 +101,7 @@ def test_edited_local_download_fails_recheck(tmp_path):
     (tmp_path / "x.csv").write_bytes(b"modified")
     (tmp_path / "manifest.csv").write_text(
         "resource_id,status,format,sha256,size_bytes,accessed_at_utc\n"
-        "x,OK,csv,0,8,2026-12-21T00:00:00+00:00\n"
+        "x,OK,csv,0,8,2025-12-21T00:00:00+00:00\n"
     )
     with pytest.raises(ValueError, match="no longer matches"):
         checked(tmp_path)

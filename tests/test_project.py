@@ -54,8 +54,8 @@ def test_held_out_period_defaults_to_locked():
     lock = PROJECT["locked_test"]
     assert lock["status"] == "locked"
     assert lock["allowed_evaluations"] == 1
-    assert lock["start_date"] == date(2027, 1, 1)
-    assert lock["end_date"] == date(2027, 12, 31)
+    assert lock["start_date"] == date(2026, 1, 1)
+    assert lock["end_date"] == date(2026, 12, 31)
     assert lock["protocol_approved"] == (PROJECT["protocol"]["approval"] == "approved")
 
 

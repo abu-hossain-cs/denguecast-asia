@@ -1,6 +1,14 @@
-# Stage 3 · Protocol snapshot ready for author review
+# Stage 3 · Protocol v2 awaiting author review
 
-[Review package](reviews/STAGE_3.md) · [Analysis plan](PROTOCOL.md) · [PDF](PROTOCOL.pdf) · [Calendar](forecast_origins.csv)
+**28 December 2026** · [Review and change table](reviews/STAGE_3_V2.md) · [Plan](PROTOCOL.md) · [PDF](PROTOCOL.pdf) · [Schedule](forecast_origins.csv) · [Unsent emails](DATA_REQUESTS.md)
+
+The author withheld approval of v1. This proposed revision separates full-year validation in 2023–24, recalibration in 2025, the protected retrospective test in 2026 and eligible prospective forecasts in 2027. The 2026 results already existed at registration but were never assembled or scored. No case outcomes were opened for this change. The original version remains available at [protocol-v1](https://github.com/abu-hossain-cs/denguecast-asia/tree/protocol-v1).
+
+The calendar reproduces from configuration. Local lint, formatting and 91 offline tests passed. The [new snapshot job](../.github/workflows/tests.yml) verifies the existing v1 reference, runs only after tests pass on the specific revision push and cannot update either tag. A version tag does not grant approval. The fitting gate is closed for both countries. Stage 4 is limited to acquisition, verification checks and pipeline code. No fitting, evaluation, OSF filing or messages to agencies occurred.
+
+# Earlier Stage 3 record · Protocol v1, retained for history
+
+[Original v1 files and review](https://github.com/abu-hossain-cs/denguecast-asia/tree/protocol-v1/docs)
 
 The protocol specifies the conditional study, including every planned issue and target date. The 2027 test window is locked. Local Ruff checks, formatting and 62 tests passed. The calendar can be regenerated without any outcome input. No model was trained, no test outcomes were read and no OSF registration was made. Author approval is pending.
 

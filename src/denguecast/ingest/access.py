@@ -3,7 +3,7 @@
 import hashlib
 import json
 import os
-from datetime import UTC, datetime, timedelta, timezone
+from datetime import UTC, date, datetime
 from pathlib import Path
 from urllib.error import HTTPError
 from urllib.parse import parse_qsl, quote, urlencode, urlsplit, urlunsplit
@@ -11,7 +11,7 @@ from urllib.request import Request, urlopen
 
 import yaml
 
-from ..holdout import guard_period
+from ..holdout import TestPeriodLocked, guard_period
 
 CDS = "https://cds.climate.copernicus.eu/api"
 COLLECTION = "reanalysis-era5-single-levels"
@@ -67,13 +67,27 @@ def blank(name: str, spec: dict) -> dict:
     }
 
 
+def check_resource(name: str, spec: dict) -> None:
+    """Never let a checksum, download date or issue date stand in for coverage."""
+    if name in {"idengue_daily", "idengue_trends", "heoc", "heoc_dynamic"}:
+        raise TestPeriodLocked("Live feeds require separate release-bounded ingestion")
+    if spec["format"] not in {"csv", "xlsx", "pdf", "zip"} or name in {
+        "dosm_state",
+        "bbs_pocketbook",
+        "open_provenance",
+    }:
+        return
+    try:
+        first, last = (
+            date.fromisoformat(str(spec[k])) for k in ("observation_start", "observation_end")
+        )
+    except (KeyError, ValueError) as exc:
+        raise TestPeriodLocked("Missing verified observation bounds") from exc
+    guard_period(first, last)
+
+
 def fetch(name: str, spec: dict, directory: Path, *, location: str | None = None) -> dict:
-    # Live structural probes may expose current counts. Stop before the network request.
-    if name in {"idengue_daily", "idengue_trends", "heoc", "heoc_dynamic"} or (
-        spec["format"] in {"csv", "xlsx", "zip", "pdf"} and not spec.get("expected_sha256")
-    ):
-        today = datetime.now(timezone(timedelta(hours=8))).date()
-        guard_period(today, today)
+    check_resource(name, spec)
     row = blank(name, spec)
     req = Request(
         location or row["source_url"],
