@@ -1,0 +1,91 @@
+@page {
+  size: A4;
+  margin: 22mm 20mm 21mm;
+  @top-left {
+    content: "DENGUECAST  /  ASIA";
+    font: bold 8.5pt "Liberation Sans", sans-serif;
+    letter-spacing: 1.4pt;
+    color: #106963;
+  }
+  @top-right {
+    content: "RESEARCH DRAFT     /     28 DEC 2026";
+    font: bold 8pt "Liberation Sans", sans-serif;
+    color: #506678;
+    letter-spacing: .7pt;
+  }
+  @bottom-left {
+    content: "PROTOCOL V2     /     AWAITING OFFICIAL DATA";
+    font: bold 7.6pt "Liberation Sans", sans-serif;
+    color: #536777;
+    letter-spacing: .55pt;
+  }
+  @bottom-right {
+    content: counter(page) "   /   " counter(pages);
+    font: bold 8.5pt "Liberation Sans", sans-serif;
+    color: #106963;
+  }
+}
+body {margin:0; color:#172d39; font:11.6pt/1.34 "Liberation Serif",serif}
+.sheet {break-before:page; border-top: 2.5pt solid #14766b; padding-top:12pt}
+.sheet.start {break-before:auto}
+h1,h2,h3,table,blockquote,.start #abstract+p,.limits h1+p {
+  font-family:"Liberation Sans",sans-serif
+}
+h1,h2,h3 {break-after:avoid; margin:13pt 0 5pt; line-height:1.16; color:#0a3448}
+h1 {font-size:21pt; letter-spacing:-.48pt}
+h1.title {font-size:22pt; line-height:1.12; letter-spacing:-.56pt; margin-bottom:18pt}
+h2 {font-size:14.4pt; color:#12635e}
+h3 {font-size:12pt;color:#12635e}
+.sheet > :first-child {margin-top:0}
+.sheet > h2:first-child {font-size:19pt;color:#0a3448;margin:0 0 11pt;letter-spacing:-.38pt}
+.sheet.method0 h1 + h2 {margin-top:9pt}
+p {margin:0 0 8pt; widows:3; orphans:3}
+strong {color:#0b464f}
+a {color:#096761;text-decoration:none}
+#abstract, .limits h1:not(#planned-limitations) {
+  font-size:11.6pt; letter-spacing:.2pt; margin:4.5pt 0 3pt; color:#0d5354
+}
+#abstract+p,.limits h1+p:not(#planned-limitations+p) {
+  background:#f5f2e9; border-left:2pt solid #bf8437; padding:7pt 9pt;
+  font-size:9.5pt; color:#5a4c39; margin-bottom:11pt
+}
+.limits #planned-limitations+p {font-family:"Liberation Serif",serif}
+blockquote {margin:10pt 0 11pt; background:#e7f4ef; border-left:2.5pt solid #14766b;
+  font-size:10pt;line-height:1.33; padding:9pt 12pt; break-inside:avoid}
+blockquote p,td p,th p {margin:0}
+table {font-size:9.9pt;line-height:1.28;width:100%;margin:9pt 0 12pt;border-collapse:collapse}
+tr {break-inside:avoid}
+th, td {padding:6pt 6.5pt; vertical-align:top;text-align:left}
+th {background:#153f50;color:white; font-size:9.25pt}
+td {border-bottom:.6pt solid #cbd9dd}
+tbody tr:nth-child(even){background:#f1f6f6}
+td:first-child {font-weight:bold;color:#105450}
+.method2 td:first-child, .method4 td:first-child {width:23%}
+.method0 td, .method0 th {font-size:9.4pt}
+.related {font-size:10.85pt; line-height:1.235}
+.related p {margin-bottom:6.4pt}
+.related h2 {font-size:12.6pt;margin-top:9pt}
+.start {font-size:11.25pt; line-height:1.29}
+.method1,.method3,.method4 {font-size:11.45pt;line-height:1.31}
+.references {font-size:10.2pt;line-height:1.2}
+.references h1 {margin-bottom:13pt}
+.csl-entry {break-inside:avoid; padding:0 0 7pt 13pt; text-indent:-13pt;overflow-wrap:anywhere}
+.checklist p {font-size:10.8pt}
+.checklist table {font-size:9.4pt;line-height:1.2}
+.checklist td,.checklist th {padding:4.5pt 5pt}
+.checklist td:nth-child(2) {width:25%;font-weight:bold}
+.checklist td:first-child {width:6%}
+table {table-layout:fixed}
+.checklist th:nth-child(3) {width:64%}
+.method2 th:first-child,.method4 th:first-child {width:23%}
+.method0 th:nth-child(1) {width:14%}
+.method0 th:nth-child(2) {width:29%}
+.method0 th:nth-child(3) {width:24%}
+.checklist th:first-child {width:6%}
+.checklist th:nth-child(2) {width:25%}
+.checklist td,.checklist th {padding:4pt 5pt}
+.related {font-size:10.85pt; line-height:1.24}
+.method1 {font-size:11.85pt;line-height:1.36}
+.method3 {line-height:1.365}
+.declarations {font-size:11.9pt;line-height:1.38}
+.references {font-size:10.6pt;line-height:1.225}

@@ -120,3 +120,7 @@ Test the full development grid with synthetic inputs only. Keep both years toget
 ### Verify selection ties and paired lead summaries on archived synthetic predictions · 28 December 2026
 
 An exact ensemble and tree tie below the distributed lag score must go to the ensemble. Correct the priority order and verify that all eight existing selections are unchanged. Add joint date resampling of the equally weighted weekly ratios, reject malformed alert targets and check the requested year before file access. Verify synthetic task identity and digest before parsing a panel. Check all scheduled adjustment caps on synthetic 2025 rows with a forced interval correction. Future dates supply metadata only.
+
+### Stage 12 manuscript draft and consolidated Part A review · 28 December 2026
+
+Use planned methods throughout. Keep the screened bibliography intact, with six additional verified method sources separate. Preserve four explicitly empty sections. Report the two distinct evaluation years, the registration disclosure, 31 July 2024 base training ceiling and unconfirmed declarations. Map all 19 EPIFORGE items with partial and pending statuses. Leave the availability rule as a proposal. The author will handle OSF and official correspondence. No protocol tag, real-country flag, forecast job, DOI or external submission has changed.
