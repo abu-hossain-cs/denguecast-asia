@@ -1,3 +1,7 @@
+# Stage 10 synthetic transfer in both directions · 28 December 2026
+
+Synthetic transfer code ran in both directions at one and two months. The local fallback path ran on six fictional areas. No real transfer claim or eligibility decision is possible without compatible records.
+
 # Stage 8 private fictional dashboard with weekly releases disabled · 28 December 2026
 
 Static dashboard and all eight lead and format combinations verified. Browser inspection covered five views, the country and area controls, and the synthetic labels. Next finish the reproducible diagnostics and paper.

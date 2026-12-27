@@ -108,3 +108,7 @@ Synthetic-only GLM dispersion is estimated iteratively. Fit each negative binomi
 ### Stage 8 private fictional dashboard with weekly releases disabled · 28 December 2026
 
 Deploy an owner-only [preview](https://denguecast-asia-lab.hello-gpt-student.chatgpt.site) with fictional geography. All five views share the demo banner. A static validation fixture illustrates the map, ranges, drivers and scoring. No scheduled job, clinical data or issued forecast. Check the identical export against the diagnostics run.
+
+### Stage 10 synthetic transfer in both directions · 28 December 2026
+
+Keep source selection independent of destination outcomes. Exercise both monthly leads in both directions with the full tree grid, a local reference, source-range diagnostics and nonnegative local slope. Check adaptation on time-eligible 2025 pairs without issuing evaluation forecasts. Exercise all six held-out fictional areas with the first tree setting at one month as a fallback smoke test. This does not trigger a country exclusion or title change.
