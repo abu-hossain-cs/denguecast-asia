@@ -1,3 +1,7 @@
+# Stage 8 private fictional dashboard with weekly releases disabled · 28 December 2026
+
+Static dashboard and all eight lead and format combinations verified. Browser inspection covered five views, the country and area controls, and the synthetic labels. Next finish the reproducible diagnostics and paper.
+
 # Stage 7 synthetic candidate banks and time-limited recalibration · 28 December 2026
 
 All eight synthetic tasks ran through 2023–25 with the first registered settings. 134 local tests passed. Full search is running. Next implement transfer, attribution, stability, sensitivities and the fictional dashboard.

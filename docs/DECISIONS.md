@@ -104,3 +104,7 @@ Pool baseline errors only inside each task and its permitted training window. Us
 ### Stage 7 synthetic candidate banks and time-limited recalibration · 28 December 2026
 
 Synthetic-only GLM dispersion is estimated iteratively. Fit each negative binomial GAM with R dlnm and mgcv REML. Introduce independent fictional min/max variations after the first fixed offsets made the weather columns collinear. Use the first registered setting for the short exercise and a separate full grid. Fit every 2025 candidate before validation-only selection. Fit guards still reject actual cases.
+
+### Stage 8 private fictional dashboard with weekly releases disabled · 28 December 2026
+
+Deploy an owner-only [preview](https://denguecast-asia-lab.hello-gpt-student.chatgpt.site) with fictional geography. All five views share the demo banner. A static validation fixture illustrates the map, ranges, drivers and scoring. No scheduled job, clinical data or issued forecast. Check the identical export against the diagnostics run.
