@@ -1,3 +1,7 @@
+# Stage 11 synthetic diagnostics and sensitivity checks · 28 December 2026
+
+Verified all 1,056 candidate arrays and 264 selected or reference arrays across eight synthetic tasks. The receipt covers 96 stress checks, six additive explanations and the exact preview export. 138 tests passed locally. No real case file, operational release, real model freeze or holdout run. See docs/SYNTHETIC_RUN.md and docs/evidence/part_a.json.
+
 # Stage 10 synthetic transfer in both directions · 28 December 2026
 
 Synthetic transfer code ran in both directions at one and two months. The local fallback path ran on six fictional areas. No real transfer claim or eligibility decision is possible without compatible records.

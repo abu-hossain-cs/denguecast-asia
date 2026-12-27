@@ -14,3 +14,24 @@ uv run --locked python -m denguecast.models.experiment --out .local-review/full 
 Use fresh output directories. The first run uses the first registered setting for each family. The second covers all four GLM configurations with and without weather, four distributed lag combinations and sixteen tree settings with and without weather. No root option changes eligibility. Candidate predictions are archived per fold before validation-only selection. Audit logs contain configuration, predictor signature, seed, revision, input checksums, crossings, exclusions, tied-baseline decisions, uncertainty checks and calibrated interval availability. Treat all local outputs as software fixtures.
 
 The GLM uses iterative moment estimation of negative binomial dispersion. The R GAM uses negative binomial REML with cubic natural exposure and lag bases, cyclic seasonality and area effects. The 23 separate LightGBM fits use deterministic CPU quantile loss. Mean ensemble weights are fixed at one third. Sorting and nonnegative clipping precede scores. Conformal checks use only eligible 2025 releases, leaving the median fixed. The live job is absent and the test-year reader is never invoked.
+
+## Transfer, diagnostics and release checks
+
+After the full grid, run these commands from the project root. Keep all paths private and point them only to the synthetic products above. The transfer command regenerates its own monthly fixtures. The report command creates the demonstration JSON independently of the website.
+
+```sh
+uv run --locked python -m denguecast.evaluate.checks .local-review/full .local-review/transfer transfer
+uv run --locked python -m denguecast.evaluate.checks .local-review/full .local-review/stress stress
+uv run --locked python -m denguecast.explain.report .local-review/full .local-review/deep
+uv run --locked python -m denguecast.evaluate.receipt .local-review/full .local-review/deep .local-review/stress .local-review/transfer .local-review/deep/latest.json
+```
+
+To check the shipped site byte for byte, use `site/demo/latest.json` as the final argument. Library versions and floating point changes can alter hashes. Investigate mismatches before changing any distributed file. This command never writes a site. The [verification record](evidence/part_a.json) retains inventory and checksums only. The recorded run called the two transfer functions separately, then wrapped their JSON outputs in the same structure.
+
+Every candidate and selected array must be finite, ordered and nonnegative with 23 columns. The checker verifies all 24 task-year archives, matched no-weather settings, baselines, input digests, alert additivity, preview consistency and the expected experiment keys. No performance conclusion follows from any of these checks.
+
+- Transfer includes two directions, two horizons, locally trained references and two as-of examples of destination adjustment. The within-country fallback checks one setting at one month across six held-out fictional areas.
+- Both validation years contribute to paired resampling. Median TreeSHAP uses a training background. Split ranks preserve native tree decisions during the explanation step. Checks compare native predictions and reject failed additivity. ALE is evaluated on the first temperature and rain groups. Two designated tasks have deeper lag, event, block perturbation and shuffled-label checks. The 2024 perturbation exercise is a diagnostic.
+- Fixed-threshold probability attributions use 100 training draws and 128 orderings. Only misses qualified for the two example sets. No other classes were substituted. No model or explanatory pattern has been validated on real data.
+- Stress tests use the chosen settings without selection. Delays, event thresholds, an alternative synthetic weather field and excluded years are varied independently. The alternative field exercises code only. It cannot establish agreement with ERA5-Land.
+- Use `python -m http.server 8080 --directory site/demo` for the local site. The static export shows September 2024 fictional issue dates. No background process can issue forecasts.

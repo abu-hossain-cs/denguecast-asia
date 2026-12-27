@@ -112,3 +112,7 @@ Deploy an owner-only [preview](https://denguecast-asia-lab.hello-gpt-student.cha
 ### Stage 10 synthetic transfer in both directions · 28 December 2026
 
 Keep source selection independent of destination outcomes. Exercise both monthly leads in both directions with the full tree grid, a local reference, source-range diagnostics and nonnegative local slope. Check adaptation on time-eligible 2025 pairs without issuing evaluation forecasts. Exercise all six held-out fictional areas with the first tree setting at one month as a fallback smoke test. This does not trigger a country exclusion or title change.
+
+### Stage 11 synthetic diagnostics and sensitivity checks · 28 December 2026
+
+Test the full development grid with synthetic inputs only. Keep both years together for paired bands after a one-year attempt correctly failed the support check. Recode tree splits by comparison rank to avoid floating-point changes in SHAP traversal and require native prediction equality and additivity. Explain median components and fixed-threshold probability separately. Retain the qualifying misses without substituting alert examples. Use a synthetic weather alternative for the ERA5-Land branch and never interpret that as product validation. Archive checksums and sizes only. Stage 11 here covers code diagnostics only. The one-use real evaluation remains sealed.
