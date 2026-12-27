@@ -1,0 +1,22 @@
+{
+  "MYS": {
+    "areas": 16,
+    "first_year": 2014,
+    "last_year": 2025,
+    "periods": 12304,
+    "grid_hours": 227214720,
+    "rh_capped_grid_hours": 9150,
+    "max_excess_c": 0.05,
+    "sha256": "173eb7586a13e485c3686373d1ec54a102373208f080cc0f0962cf6d55391d5d"
+  },
+  "BGD": {
+    "areas": 8,
+    "first_year": 2020,
+    "last_year": 2025,
+    "periods": 576,
+    "grid_hours": 26304000,
+    "rh_capped_grid_hours": 436,
+    "max_excess_c": 0.05,
+    "sha256": "0d9846a4ae12e3e4ee346c02c83fd498eca5ad0ad0d9baddb2cda7a22c1b27b9"
+  }
+}

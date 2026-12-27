@@ -88,3 +88,7 @@ The author withheld approval of v1 and requested the following changes. The orig
 ## Standing authorisation · 28 December 2026
 
 The author authorises continued implementation and testing with synthetic records only, plus licensed weather and geography acquisition. Part B requires supplied official records and verified source, definition, delay and permission evidence before any country is admitted. Keep the real-data stage at 4 while blocked. No protected outcome access, prospective issue, DOI release or submission. Check the presence of the CDS secret in a push-only job without passing its value to a process. Prefer CDS where available and use the authorised Open-Meteo fallback otherwise.
+
+### Stage 4 climate reconstruction and evidence audit · 28 December 2026
+
+Use the licensed Open-Meteo AWS archive because the CDS presence check failed. Pin geoBoundaries, aggregate WorldPop by pixel centre, record unmatched mass and quarantine later vintages. Compare against public CDS-derived ARCO at matched points. Direct CDS access remains untested. Record a proposed evidence-dependent seven-day minimum for synthetic exercises only. Correct the Bangladesh country-code conversion using an explicit ISO lookup. See [audit](../data/geography/README.md).

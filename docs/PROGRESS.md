@@ -1,3 +1,7 @@
+# Stage 4 climate reconstruction and evidence audit · 28 December 2026
+
+Both retrospective climate panels and 24 sets of annual weights are available for quality checks only. Neither country has supplied surveillance clearance. Continue synthetic engineering.
+
 # Stage 4 · Data acquisition and verification only
 
 **28 December 2026.** The author confirmed reading and approving [protocol-v2](https://github.com/abu-hossain-cs/denguecast-asia/tree/protocol-v2) at `6b22315ba9a4fdd79d1dd6ddc2627ec884fe91a7`. The tag remains unchanged. This authorisation covers only the protocol, acquisition, checks and pipeline code. Both countries are blocked for fitting. The 2026 retrospective test remains locked and 2027 forecasting is closed. The author will submit to OSF personally.
