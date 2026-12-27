@@ -84,3 +84,63 @@ def test_rolling_cap_ref_and_validation_only_selection():
     assert choose(bank) == "seasonal"
     with pytest.raises(ValueError):
         list(folds(df.assign(mature=df.end)))
+
+
+def test_exact_ties_and_malformed_pairs():
+    from datetime import date
+
+    q = np.ones((1, 23))
+    bank = {
+        year: (
+            pd.DataFrame({"end": [date(year, 1, 31)], "y": [1]}),
+            {"seasonal": q * 5, "dlnm": q * 3, "lgb": q, "ensemble": q},
+        )
+        for year in (2023, 2024)
+    }
+    assert choose(bank) == "ensemble"
+    for _, records in bank.values():
+        records["dlnm"] = q
+    assert choose(bank) == "dlnm"
+    for y in ([np.nan], [], [1, 2], [-1]):
+        with pytest.raises(ValueError):
+            alert_metrics(y, [2], [0.8])
+
+
+def test_joint_draws_weight_lead_ratios_equally():
+    from datetime import date
+
+    from denguecast.evaluate.scores import weekly_summary
+
+    rows = pd.DataFrame(
+        [
+            dict(
+                area="SYN-MY-1",
+                country="MY",
+                unit="week",
+                lead=h,
+                end=start + 7 * i * DAY,
+                reference=h * (1 + i),
+                candidate=h * h * (1 + i),
+            )
+            for h in (1, 2, 4, 8)
+            for start in (date(2023, 1, 7), date(2024, 1, 6))
+            for i in range(52)
+        ]
+    )
+    out = weekly_summary(rows, draws=20)
+    assert out["relative"] == 3.75 and out["interval"] == [3.75, 3.75]
+    assert "suppressed" in weekly_summary(rows.iloc[1:])
+    with pytest.raises(ValueError):
+        weekly_summary(rows[rows.lead < 8])
+
+
+def test_synthetic_bank_rejects_unknown_year_before_io(tmp_path):
+    from denguecast.models.experiment import collect
+
+    with pytest.raises(PermissionError):
+        collect(tmp_path, ("MY", "week", 4), 2026)
+    folder = tmp_path / "MY-week-4"
+    folder.mkdir()
+    (folder / "audit.json").write_text("{}")
+    with pytest.raises(PermissionError):
+        collect(tmp_path, ("MY", "week", 4), 2023)

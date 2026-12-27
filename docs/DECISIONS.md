@@ -116,3 +116,7 @@ Keep source selection independent of destination outcomes. Exercise both monthly
 ### Stage 11 synthetic diagnostics and sensitivity checks · 28 December 2026
 
 Test the full development grid with synthetic inputs only. Keep both years together for paired bands after a one-year attempt correctly failed the support check. Recode tree splits by comparison rank to avoid floating-point changes in SHAP traversal and require native prediction equality and additivity. Explain median components and fixed-threshold probability separately. Retain the qualifying misses without substituting alert examples. Use a synthetic weather alternative for the ERA5-Land branch and never interpret that as product validation. Archive checksums and sizes only. Stage 11 here covers code diagnostics only. The one-use real evaluation remains sealed.
+
+### Verify selection ties and paired lead summaries on archived synthetic predictions · 28 December 2026
+
+An exact ensemble and tree tie below the distributed lag score must go to the ensemble. Correct the priority order and verify that all eight existing selections are unchanged. Add joint date resampling of the equally weighted weekly ratios, reject malformed alert targets and check the requested year before file access. Verify synthetic task identity and digest before parsing a panel. Check all scheduled adjustment caps on synthetic 2025 rows with a forced interval correction. Future dates supply metadata only.

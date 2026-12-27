@@ -24,7 +24,7 @@ from denguecast.explain.analysis import (
 )
 from denguecast.features.asof import REGIONS, synthetic_panel
 from denguecast.models.bank import Trees, design, dlnm, ensemble, glm, lightgbm
-from denguecast.models.experiment import TASKS, collect, key
+from denguecast.models.experiment import TASKS, collect, key, load_panel
 from denguecast.process.synthetic import LABEL
 
 
@@ -34,7 +34,7 @@ def task_info(root, task, year):
     if audit["dataset"] != LABEL or year not in (2023, 2024):
         raise PermissionError
     winners = audit["winners"]
-    data = pd.read_parquet(folder / "panel.parquet")
+    data = load_panel(root, task)
     fold = next(f for f in folds(data) if f.year == year)
     x, z = design(fold.train, fold.held, tree=True)
     loc = folder / str(year) / winners["lgb"]

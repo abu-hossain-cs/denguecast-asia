@@ -17,6 +17,9 @@
     2024,
     2025
   ],
+  "adjustment_date_checks_using_2025_vectors": 512,
+  "validation_selections_rechecked": 8,
+  "joint_weekly_resamples": 2000,
   "candidate_matrices": 1056,
   "selected_and_reference_matrices": 264,
   "quantiles_per_row": 23,

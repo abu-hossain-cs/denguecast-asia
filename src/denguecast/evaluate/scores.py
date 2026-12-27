@@ -75,7 +75,17 @@ def alert_metrics(y, t, p):
     p = np.asarray(p, float)
     if not len(p) or not np.all((p >= 0) & (p <= 1)):
         raise ValueError("Invalid probabilities")
-    event = np.asarray(y) > np.asarray(t)
+    y, t = np.asarray(y, float), np.asarray(t, float)
+    if (
+        p.ndim != 1
+        or y.shape != p.shape
+        or t.shape not in ((), p.shape)
+        or not np.isfinite(y).all()
+        or not np.isfinite(t).all()
+        or (y < 0).any()
+    ):
+        raise ValueError("Expected one valid observation and threshold per forecast")
+    event = y > t
     alert = p >= 0.5
     false = (alert & ~event).sum()
     bins = []
@@ -183,3 +193,42 @@ def paired(scores, unit, **kw):
         return np.quantile(np.mean(a, axis=0), [0.025, 0.975]).tolist()
 
     return {"relative": interval(ratios), "difference": interval(diffs)}
+
+
+def weekly_summary(frame, **kw):
+    """Give the four Malaysian leads and validation years equal weight in paired draws."""
+    cols = ["candidate", "reference"]
+    if (
+        set(frame.lead) != {1, 2, 4, 8}
+        or set(frame.country) != {"MY"}
+        or set(frame.unit) != {"week"}
+        or frame.duplicated(["area", "end", "lead"]).any()
+    ):
+        raise ValueError("Expected paired Malaysian state-weeks and all four horizons")
+    if not np.isfinite(frame[cols]).all().all() or (frame[cols] < 0).any().any():
+        raise ValueError("Invalid scores")
+    series = frame.groupby(["end", "lead"])[cols].sum().unstack()
+    if series.isna().any().any():
+        return {"suppressed": "incomplete lead calendar"}
+    if any(len(g[cols].drop_duplicates()) < 2 for _, g in frame.groupby("lead")):
+        return {"suppressed": "constant pairs"}
+    try:
+        draws = blocks(series.index, "week", **kw)
+    except ValueError as e:
+        return {"suppressed": str(e)}
+    estimates = []
+    simulations = []
+    years = np.asarray([t.year for t in series.index])
+    for year in sorted(set(years)):
+        idx = years == year
+        point = series.to_numpy()[idx].sum(0)
+        sampled = series.to_numpy()[draws[:, idx]].sum(1)
+        if (point[4:] <= 0).any() or (sampled[:, 4:] <= 0).any():
+            return {"suppressed": "zero reference"}
+        estimates.append(point[:4] / point[4:])
+        simulations.append(sampled[:, :4] / sampled[:, 4:])
+    values = np.mean(simulations, axis=(0, 2))
+    return {
+        "relative": float(np.mean(estimates)),
+        "interval": np.quantile(values, [0.025, 0.975]).tolist(),
+    }

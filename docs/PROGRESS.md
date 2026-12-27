@@ -1,3 +1,7 @@
+# Verify selection ties and paired lead summaries on archived synthetic predictions · 28 December 2026
+
+141 tests passed locally. Archived selections and preview bytes are unchanged. The joint summary and 512 date checks passed without generating any retrospective or prospective forecasts.
+
 # Stage 11 synthetic diagnostics and sensitivity checks · 28 December 2026
 
 Verified all 1,056 candidate arrays and 264 selected or reference arrays across eight synthetic tasks. The receipt covers 96 stress checks, six additive explanations and the exact preview export. 138 tests passed locally. No real case file, operational release, real model freeze or holdout run. See docs/SYNTHETIC_RUN.md and docs/evidence/part_a.json.

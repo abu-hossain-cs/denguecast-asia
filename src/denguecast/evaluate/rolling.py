@@ -98,5 +98,5 @@ def select(bank, names):
 
 
 def choose(bank):
-    winner, scores = select(bank, ["dlnm", "lgb", "ensemble"])
+    winner, scores = select(bank, ["dlnm", "ensemble", "lgb"])
     return winner if scores[winner] < 1 else "seasonal"

@@ -6,9 +6,14 @@ import json
 from pathlib import Path
 
 import numpy as np
+import pandas as pd
+import yaml
 
-from denguecast.evaluate.rolling import BASE
-from denguecast.models.experiment import SPECS, TASKS, key
+from denguecast.evaluate.rolling import BASE, choose
+from denguecast.evaluate.scores import weekly_summary, wis
+from denguecast.models.calibration import allowed, conformal
+from denguecast.models.experiment import SPECS, TASKS, collect, key
+from denguecast.origins import PROJECT, origins
 from denguecast.process.synthetic import LABEL
 
 
@@ -31,6 +36,47 @@ def check_matrix(q, n):
     require(q.shape == (n, 23), "Wrong quantile dimensions")
     require(np.isfinite(q).all() and (q >= 0).all(), "Invalid count prediction")
     require((np.diff(q, axis=1) >= 0).all(), "Crossing after repair")
+
+
+def replay(root):
+    """Recheck saved validation results and date arithmetic on 2025 fixture rows only."""
+    calendar = list(origins(yaml.safe_load(PROJECT.read_text(encoding="utf8"))))
+    tests = 0
+    weekly = []
+    for task in TASKS:
+        audit = fixture(root / key(task) / "audit.json")
+        val = {y: collect(root, task, y) for y in (2023, 2024)}
+        require(choose(val) == audit["selection"], "Selection changed")
+        if task[1] == "week":
+            for df, q in val.values():
+                weekly.append(
+                    df[["area", "end", "unit", "lead", "country"]].assign(
+                        candidate=wis(df.y, q["ensemble"])["wis"],
+                        reference=wis(df.y, q["seasonal"])["wis"],
+                    )
+                )
+        cal, pred = collect(root, task, 2025)
+        q = pred["ensemble"]
+        for origin in calendar:
+            if (
+                origin.calibration_target_end_cap is None
+                or (origin.country, origin.unit, origin.horizon) != task
+            ):
+                continue
+            keep = allowed(cal, origin.issue_date)
+            require(
+                np.array_equal(keep, cal.end <= origin.calibration_target_end_cap),
+                "Adjustment disagrees with calendar",
+            )
+            # Exercise widening on a single 2025 test vector regardless of trigger.
+            adjusted, _ = conformal(cal, q, q[:1], origin.issue_date, 0.7)
+            check_matrix(adjusted, 1)
+            require(adjusted[0, 11] == q[0, 11], "Changed median")
+            tests += 1
+    require(tests == 512, "Incomplete date audit")
+    summary = weekly_summary(pd.concat(weekly, ignore_index=True))
+    require("interval" in summary and np.isfinite(summary["relative"]), "Lead summary")
+    return tests
 
 
 def verify(root, deep, stress, transfer, preview):
@@ -102,6 +148,9 @@ def verify(root, deep, stress, transfer, preview):
         "model_revision": meta["revision"],
         "tasks": keys,
         "years": [2023, 2024, 2025],
+        "adjustment_date_checks_using_2025_vectors": replay(root),
+        "validation_selections_rechecked": len(keys),
+        "joint_weekly_resamples": 2000,
         "candidate_matrices": len(tags) * 3 * len(keys),
         "selected_and_reference_matrices": len(selected) * 3 * len(keys),
         "quantiles_per_row": 23,

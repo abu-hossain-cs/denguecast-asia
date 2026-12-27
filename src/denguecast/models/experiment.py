@@ -13,7 +13,7 @@ import pandas as pd
 
 from denguecast.evaluate.rolling import BASE, choose, rolling, select
 from denguecast.evaluate.scores import alert_metrics, episodes, exceed, paired, repair, wis
-from denguecast.features.asof import assemble
+from denguecast.features.asof import assemble, fictional
 from denguecast.models.bank import DLNM, GLM, TREE, dlnm, ensemble, glm, lightgbm
 from denguecast.models.calibration import conformal
 from denguecast.process.synthetic import LABEL
@@ -139,12 +139,31 @@ def run(task, root, grid=False, areas=6, options=None):
     return key(task)
 
 
-def collect(root, task, year):
+def load_panel(root, task):
+    if task not in TASKS:
+        raise PermissionError("Unknown fixture")
     folder = root / key(task)
-    df = pd.read_parquet(folder / "panel.parquet")
+    audit = json.loads((folder / "audit.json").read_text())
+    if (
+        audit.get("dataset") != LABEL
+        or audit.get("purpose") != "software verification only"
+        or audit.get("task") != list(task)
+    ):
+        raise PermissionError("Unverified synthetic manifest")
+    path = folder / "panel.parquet"
+    if hashlib.sha256(path.read_bytes()).hexdigest() != audit.get("sha256"):
+        raise PermissionError("Changed synthetic panel")
+    df = pd.read_parquet(path)
+    fictional(df)
+    return df
+
+
+def collect(root, task, year):
+    if year not in (2023, 2024, 2025):
+        raise PermissionError("Only synthetic development years")
+    folder = root / key(task)
+    df = load_panel(root, task)
     held = df[df.end.map(lambda d: d.year == year)].reset_index(drop=True)
-    if year not in (2023, 2024, 2025) or set(df.dataset) != {LABEL}:
-        raise PermissionError
     with np.load(folder / str(year) / "selected.npz") as data:
         pred = dict(data)
     return held, pred

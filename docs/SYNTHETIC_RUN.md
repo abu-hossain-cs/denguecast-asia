@@ -35,3 +35,5 @@ Every candidate and selected array must be finite, ordered and nonnegative with 
 - Fixed-threshold probability attributions use 100 training draws and 128 orderings. Only misses qualified for the two example sets. No other classes were substituted. No model or explanatory pattern has been validated on real data.
 - Stress tests use the chosen settings without selection. Delays, event thresholds, an alternative synthetic weather field and excluded years are varied independently. The alternative field exercises code only. It cannot establish agreement with ERA5-Land.
 - Use `python -m http.server 8080 --directory site/demo` for the local site. The static export shows September 2024 fictional issue dates. No background process can issue forecasts.
+
+The receipt also repeats model choice from validation predictions and computes the four-lead weekly ratio with one common set of 2,000 paired date draws. It checks all 512 evaluation-calendar cutoffs against synthetic 2025 calibration rows, forcing the widening branch on an isolated 2025 vector. The later years supply dates only. There are no later outcomes or forecasts in this exercise.
