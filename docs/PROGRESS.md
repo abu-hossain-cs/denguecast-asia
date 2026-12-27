@@ -1,3 +1,7 @@
+# Stage 5 issue-time features and leakage tests · 28 December 2026
+
+The synthetic issue snapshots and leakage tests pass. Next implement rolling scoring.
+
 # Stage 4 climate reconstruction and evidence audit · 28 December 2026
 
 Both retrospective climate panels and 24 sets of annual weights are available for quality checks only. Neither country has supplied surveillance clearance. Continue synthetic engineering.

@@ -92,3 +92,7 @@ The author authorises continued implementation and testing with synthetic record
 ### Stage 4 climate reconstruction and evidence audit · 28 December 2026
 
 Use the licensed Open-Meteo AWS archive because the CDS presence check failed. Pin geoBoundaries, aggregate WorldPop by pixel centre, record unmatched mass and quarantine later vintages. Compare against public CDS-derived ARCO at matched points. Direct CDS access remains untested. Record a proposed evidence-dependent seven-day minimum for synthetic exercises only. Correct the Bangladesh country-code conversion using an explicit ISO lookup. See [audit](../data/geography/README.md).
+
+### Stage 5 issue-time features and leakage tests · 28 December 2026
+
+Use separately timestamped fictional vintages. Test mutable future information, delayed labels, missing windows, week 53 and dates. Simulate earlier history from 2010 to test folds without using historical case observations. No gate change.
