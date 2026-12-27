@@ -1,4 +1,12 @@
-# Stage 3 · Protocol v2 awaiting author review
+# Stage 4 · Data acquisition and verification only
+
+**28 December 2026.** The author confirmed reading and approving [protocol-v2](https://github.com/abu-hossain-cs/denguecast-asia/tree/protocol-v2) at `6b22315ba9a4fdd79d1dd6ddc2627ec884fe91a7`. The tag remains unchanged. This authorisation covers only the protocol, acquisition, checks and pipeline code. Both countries are blocked for fitting. The 2026 retrospective test remains locked and 2027 forecasting is closed. The author will submit to OSF personally.
+
+**Stopped at the data gate.** The offline pipeline verified 914 synthetic area-periods. The separate licensed climate pilot verified 18 receipts for eight ERA5 cells and 3,364 period summaries. One humidity exception is logged. Both rebuilds were byte-identical. The 121 local tests passed. Neither country has any of the four required case-data checks verified. No real case series was retrieved, fitted or scored. No forecasts were issued. The [planned limitations](../paper/sections/limitations.md) record the July 2024 training cutoff for both evaluations.
+
+[Approved copy](PROTOCOL.pdf) · [OSF instructions](OSF_REGISTRATION.md) · [Stage 4 review](reviews/STAGE_4.md)
+
+# Historical review of v2 before author approval
 
 **28 December 2026** · [Review and change table](reviews/STAGE_3_V2.md) · [Plan](PROTOCOL.md) · [PDF](PROTOCOL.pdf) · [Schedule](forecast_origins.csv) · [Unsent emails](DATA_REQUESTS.md)
 

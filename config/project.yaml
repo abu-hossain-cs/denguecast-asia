@@ -61,8 +61,10 @@ validation:
     - brier_score
 protocol:
   version: protocol-v2
-  approval: pending
-  stage: 3
+  approval: approved
+  approved_on: 2026-12-28
+  approved_revision: "6b22315ba9a4fdd79d1dd6ddc2627ec884fe91a7"
+  stage: 4
   validation_years: [2023, 2024]
   # Split by target END. A full year is eligible even when its first issue is earlier.
   tuning_end: 2024-12-31
@@ -102,7 +104,7 @@ locked_test:
   end_date: 2026-12-31
   status: locked
   allowed_evaluations: 1
-  protocol_approved: false
+  protocol_approved: true  # Design approval only. No test release.
   release_record: null
 prospective:
   design: secondary_prospective

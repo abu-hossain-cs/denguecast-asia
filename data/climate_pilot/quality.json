@@ -1,0 +1,33 @@
+{
+  "dataset": "REAL_ERA5_GRID_QC_ONLY",
+  "credit": "ERA5 via Open-Meteo (https://open-meteo.com/), ECMWF, Copernicus Climate Change Service. Modified for local calendar summaries and derived humidity. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ https://doi.org/10.24381/cds.adbb2d47",
+  "receipts_verified": 18,
+  "grid_cells": 8,
+  "local_hours_over_cells": 631200,
+  "BD_grid_days": 8768,
+  "BD_grid_months": 288,
+  "BD_month_edge_days_omitted": 0,
+  "MY_grid_days": 17532,
+  "MY_grid_weeks": 2500,
+  "MY_week_edge_days_omitted": 32,
+  "MY_grid_months": 576,
+  "MY_month_edge_days_omitted": 0,
+  "period_rows": 3364,
+  "flags": [
+    {
+      "country": "BD",
+      "latitude": 23.75,
+      "longitude": 90.5,
+      "utc": "2023-12-23T22:00Z",
+      "air_c": 15.5,
+      "dewpoint_c": 15.6,
+      "action": "RH capped at 100% for grid QC only"
+    }
+  ],
+  "complete_periods_only": true,
+  "availability_at_historical_issue": "UNVERIFIED",
+  "population_weighted": false,
+  "case_join": false,
+  "eligible_for_modelling": false,
+  "parquet_sha256": "aae366bb05b6e19a7652c0f943fc8d2bae65bf4c6bfeec312055716fe2e9702a"
+}

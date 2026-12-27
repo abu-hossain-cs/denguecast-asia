@@ -1,10 +1,10 @@
 # DengueCast Asia
 
-## 1. Study design and review status
+## 1. Approved study design
 
-**Protocol v2 · 28 December 2026 · Awaiting author review**
+**Protocol v2 · Author approval recorded on 28 December 2026**
 
-The primary evaluation will replay Malaysian dengue forecasts for 2026. A separate 2027 evaluation will cover forecasts actually issued and archived in time. Both evaluations remain closed. This revision does not approve data access, model fitting, public warnings or submission.
+The primary evaluation will replay Malaysian dengue forecasts for 2026. A separate 2027 evaluation will cover forecasts actually issued and archived in time. Both evaluations remain closed. The author approved the design and Stage 4 acquisition, checks and pipeline code only. There is no permission to fit models, open 2026 outcomes or issue forecasts.
 
 ### Registration disclosure
 
@@ -23,9 +23,9 @@ The primary comparison is the ratio of mean weighted interval score (WIS) for th
 | RQ3 · Warnings | Do probabilities of exceeding a historical threshold agree with event frequencies? How many episodes are detected, missed or preceded by false alarms, and with what lead? |
 | RQ4 · Interpretation | Which groups of lagged weather features are associated with forecasts? How stable are these patterns across locations, seasons and alert outcomes? This analysis is secondary. |
 
-### Scope of the next stage
+### Stage 4 scope
 
-Stage 4 may cover data acquisition, verification checks and pipeline code only. It excludes fitting, tuning, recalibration, scoring and deployment. The [country review](DATA_FEASIBILITY.md) and [agency requests](DATA_REQUESTS.md) describe the outstanding evidence. No change in stage releases an outcome automatically.
+Stage 4 covers data acquisition, verification checks and pipeline code only. It excludes fitting, tuning, recalibration, scoring and deployment. The [country review](DATA_FEASIBILITY.md) and [agency requests](DATA_REQUESTS.md) describe the outstanding evidence. No change in stage releases an outcome automatically.
 
 ## 2. Target years and forecast calendar
 
@@ -76,6 +76,10 @@ The first 2025 issue is 9 November 2024. Generate and seal predictions for every
 The entire 2025 target year is reserved for recalibration. At each evaluation issue, use only 2025 target labels that matured and were available by the earlier of the preceding day and 31 March 2026. Subtract 90 days from that cutoff and round down to the last closed native period. This rule applies to both interval adjustment and the transfer intercept and slope. Freeze the sequence of adjustments before any 2026 evaluation. No 2026 or 2027 labels enter it.
 
 **Example.** The eight-week forecast for 3 January 2026 was due 8 November 2025. Its cutoff is 7 November, so the last eligible 2025 target Saturday is 9 August. The two-month January forecast was due 30 November, with a last eligible target of 31 August. Never apply December labels retroactively.
+
+### Planned limitation · age of the training data
+
+The base models for 2026 and 2027 will use only targets ending on or before **31 July 2024**. Seasonal patterns, care seeking or reporting practices may have changed since then. Recent predictors and the separate 2025 adjustments do not retrain the base models. Interpret performance as that of a fixed historical model, with a longer gap in 2027.
 
 ## 4. Country evidence and eligibility
 
@@ -240,13 +244,13 @@ The earliest scheduled 2027 issues were 7 November 2026 weekly and 30 November 2
 
 ### Reproducibility and permissions
 
-Log the source versions, code revision, environment, seeds, parameters and run identifiers. Retain all results, including null findings. Report according to [EPIFORGE](https://doi.org/10.1371/journal.pmed.1003793). Record any scientific amendment before outcome access. After author approval, archive the protocol and calendar together with the registration disclosure. No email, external registration or public forecast is authorised by this draft.
+Log the source versions, code revision, environment, seeds, parameters and run identifiers. Retain all results, including null findings. Report according to [EPIFORGE](https://doi.org/10.1371/journal.pmed.1003793). Record any scientific amendment before outcome access. The author will submit the protocol and calendar with the registration disclosure. No OSF submission is claimed here.
 
 ## 11. Changes from protocol v1
 
-**Review copy · Author approval pending.** The version identifier records the proposed design. It gives no authority to fit a model or open protected data.
+**Approved on 28 December 2026.** This copy records approval and explains the July 2024 training limitation. The [tagged design](https://github.com/abu-hossain-cs/denguecast-asia/tree/protocol-v2) and forecast calendar are unchanged.
 
-| Decision | Protocol v1 | Protocol v2 for review |
+| Decision | Protocol v1 | Approved protocol v2 |
 | --- | --- | --- |
 | Validation | 2023, 2024 and Jan–Sep 2025 | Full 2023 and 2024 only. Equal fold weights. Selection closes 31 March 2025. |
 | Recalibration | Jan–Sep 2026 | Full 2025. Use only mature 2025 pairs at each issue. The last labels mature 31 March 2026. |
@@ -261,6 +265,6 @@ Log the source versions, code revision, environment, seeds, parameters and run i
 | Access | 2027 locked | 2026 protected separately. Its release cannot open mixed files or the prospective stream. |
 | Agency requests | Drafts with blanks | Two unsent institutional emails request development records through 2025 and metadata only thereafter. |
 
-### Author review
+### Approved scope
 
-The recommended scope is a Malaysian state-week analysis, with international comparisons conditional on compatible outcomes and both eligible validation folds. If Bangladesh lacks the required history, retain its exploratory status and make no confirmatory transfer claim. See the [decision log](DECISIONS.md) and [review package](reviews/STAGE_3_V2.md).
+The approved design is a Malaysian state-week analysis, with international comparisons conditional on compatible outcomes and both eligible validation folds. If Bangladesh lacks the required history, retain its exploratory status and make no confirmatory transfer claim. See the [decision log](DECISIONS.md) and [historical review](reviews/STAGE_3_V2.md).

@@ -174,7 +174,12 @@ def test_calendar_matches_plan_and_has_only_design_fields():
     }
     assert len({(r.country, r.unit, r.horizon, r.target_end) for r in ROWS}) == len(ROWS)
     p = CONFIG["protocol"]
-    assert p["approval"] == "pending" and CONFIG["locked_test"]["protocol_approved"] is False
+    assert p["approval"] == "approved" and CONFIG["locked_test"]["protocol_approved"] is True
+    assert p["approved_on"] == date(2026, 12, 28) and p["stage"] == 4
+    assert p["approved_revision"] == "6b22315ba9a4fdd79d1dd6ddc2627ec884fe91a7"
+    assert CONFIG["locked_test"]["release_record"] is None
+    assert CONFIG["prospective"]["release_record"] is None
+    assert CONFIG["data_gate"]["modelling_authorised"] is False
     assert CONFIG["prospective"]["status"] == "closed"
     assert p["tuning_as_of"] == date(2025, 3, 31)
     assert p["calibration_as_of"] == date(2026, 3, 31)
@@ -299,3 +304,24 @@ def test_calendar_counts_and_protocol_sections_agree():
         "false_alarms": 3,
         "misses": 3,
     }
+
+
+def test_approved_copy_and_registration_files_match_guide():
+    import hashlib
+
+    guide = (ROOT / "docs/OSF_REGISTRATION.md").read_text(encoding="utf-8")
+    for filename in ("PROTOCOL.pdf", "forecast_origins.csv"):
+        payload = (ROOT / "docs" / filename).read_bytes()
+        assert hashlib.sha256(payload).hexdigest() in guide
+    assert CONFIG["paper_title"] in guide
+    for path in ("docs/DECISIONS.md", "docs/PROGRESS.md"):
+        record = (ROOT / path).read_text(encoding="utf-8")
+        assert CONFIG["protocol"]["approved_revision"] in record
+    for path in (
+        "docs/PROTOCOL.md",
+        "paper/sections/limitations.md",
+        "docs/OSF_REGISTRATION.md",
+    ):
+        text = (ROOT / path).read_text(encoding="utf-8")
+        assert "31 July 2024" in text
+        assert "2026" in text and "2027" in text

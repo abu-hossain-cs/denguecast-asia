@@ -1,6 +1,6 @@
 # Protocol v2 · Stage 3 review package
 
-**28 December 2026 · Awaiting author review.** The 2026 test is sealed. No case outcomes were opened during this revision. No model fitting, evaluation, external registration or email transmission took place.
+**Historical review copy · Superseded by the [author approval and Stage 4 record](STAGE_4.md) on 28 December 2026.** The 2026 test is sealed. No case outcomes were opened during this revision. No model fitting, evaluation, external registration or email transmission took place.
 
 [Download the 11-page PDF](https://raw.githubusercontent.com/abu-hossain-cs/denguecast-asia/protocol-v2/docs/PROTOCOL.pdf) · [Read online](../PROTOCOL.md) · [Forecast calendar](../forecast_origins.csv) · [Agency emails](../DATA_REQUESTS.md) · [Original v1](https://github.com/abu-hossain-cs/denguecast-asia/tree/protocol-v1)
 

@@ -1,0 +1,30 @@
+{
+  "dataset": "SYNTHETIC_ONLY",
+  "description": "Artificial reports, population, weather and geography. No empirical interpretation.",
+  "target_range": [
+    "2020-01-01",
+    "2025-12-31"
+  ],
+  "areas": [
+    "SYN-MY-A",
+    "SYN-MY-B",
+    "SYN-BD-A",
+    "SYN-BD-B"
+  ],
+  "raw_versions": 922,
+  "case_periods": 914,
+  "climate_periods": 914,
+  "BD_month": 144,
+  "releases_after_maturity": 8,
+  "explicit_zero": 4,
+  "report_missing": 4,
+  "no_vintage_by_cutoff": 4,
+  "MY_month": 144,
+  "MY_week": 626,
+  "eligible_for_modelling": false,
+  "sha256": {
+    "SYNTHETIC_reports.csv": "621b819387fb0081ec0fcffeca0043a4f7e93f95bd34077ac061a2b6e54e0552",
+    "SYNTHETIC_cases.parquet": "9652a2864748c5d2251ed3b13a1cf74bba5d0482d3b29daa9a33fdba1ed81e4b",
+    "SYNTHETIC_climate.parquet": "15cf210c16818a3351cf88240245f1391c7604b91326e75c5ce8a83ab3e1bbad"
+  }
+}

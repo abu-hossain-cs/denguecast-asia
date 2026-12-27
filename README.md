@@ -1,9 +1,13 @@
 # denguecast-asia
 Probabilistic climate-informed dengue early warning for Malaysia and Bangladesh
 
-**Stage 3 · Protocol v2 awaiting author review**
+**Stage 4 · Protocol v2 approved on 28 December 2026 · Stopped at the data gate**
 
-[Review and change table](docs/reviews/STAGE_3_V2.md) · [Protocol](docs/PROTOCOL.md) · [PDF](docs/PROTOCOL.pdf) · [Forecast dates](docs/forecast_origins.csv) · [Preserved v1](https://github.com/abu-hossain-cs/denguecast-asia/tree/protocol-v1)
+[Stage 4 review](docs/reviews/STAGE_4.md) · [OSF guide for the author](docs/OSF_REGISTRATION.md) · [Planned limitations](paper/sections/limitations.md) · [Weather checks](data/climate_pilot/README.md)
+
+The author approved acquisition, checks and pipeline code only. The [protocol-v2 tag](https://github.com/abu-hossain-cs/denguecast-asia/tree/protocol-v2) preserves the design reviewed by the author. The PDF below adds the approval record and explains the 31 July 2024 ceiling for training targets in both evaluations.
+
+[Historical change table](docs/reviews/STAGE_3_V2.md) · [Protocol](docs/PROTOCOL.md) · [PDF](docs/PROTOCOL.pdf) · [Forecast dates](docs/forecast_origins.csv) · [Preserved v1](https://github.com/abu-hossain-cs/denguecast-asia/tree/protocol-v1)
 
 Full 2023 and 2024 are for validation. Full 2025 is reserved for recalibration. The 2026 retrospective test is locked. The 2027 prospective evaluation will accept only forecasts archived by their issue dates. Neither country is cleared for modelling.
 
@@ -24,7 +28,17 @@ before either series can support forecasts.
 - See the [historical probe instructions and current restrictions](docs/evidence/README.md),
   or see the [unsent aggregate data requests](docs/DATA_REQUESTS.md).
 
-This checkout contains no raw observations, published forecasts or validation results.
+The repository includes licensed weather summaries for eight grid cells and an audit of fictional reports. It contains no surveillance counts or model results. The data requests remain unsent.
+
+## Reproduce the synthetic check
+
+Use a new output directory. The command writes a marked CSV, two Parquet files and a quality report under `SYNTHETIC_ONLY`. It has no input path for real case records and needs no credentials or network access.
+
+```sh
+uv run --locked python -m denguecast.process.synthetic --out data/processed
+```
+
+Compare the output with the [recorded checks](docs/evidence/stage4_synthetic.json). The [weather pilot](data/climate_pilot/README.md) has a separate cache, command and licence. Its rows cannot establish historical availability for modelling.
 
 > Research tool. Not an official health warning. For official advice follow the Ministry of Health Malaysia or DGHS Bangladesh.
 
@@ -63,7 +77,7 @@ Weekly data coverage, delays, licensing and cross-country comparability require 
 | `.python-version`, `pyproject.toml`, `uv.lock` | Set Python 3.12, define the package and tools, and fix dependency versions. |
 | `config/project.yaml` | Records the horizons, quantiles, outbreak rule, evaluation settings and protected evaluation periods. |
 | `config/malaysia.yaml`, `config/bangladesh.yaml` | Record conditional units and link source IDs to public probes. |
-| `src/denguecast/` | Contains data source probes in `ingest/` and DOI import tools in `literature/`. |
+| `src/denguecast/` | Contains source checks and weather retrieval in `ingest/`, synthetic and climate pipelines in `process/` and reference tools in `literature/`. |
 | `data/raw/manifest.csv`, `data/processed/` | Keep a public provenance index and local derived files. Raw downloads are ignored by Git. |
 | `docs/DATA_DICTIONARY.md`, `docs/EXPERIMENT_LOG.csv` | Describe source fields and reserve an experiment log for model runs. |
 | `docs/DECISION_RULES.md`, `docs/DECISIONS.md`, `docs/PROGRESS.md` | Distinguish planned rules, decisions taken and verified progress. |
