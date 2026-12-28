@@ -4,6 +4,8 @@ Official data gates closed. All three protocol tags are fixed. No surveillance c
 
 ## Part C log
 
+**C · Website quality and release** — 181 tests passed locally. Run the browser checks at 1440, 390 and 320 pixels. Use same-origin scripts, installed system fonts and a static offline allowlist. Cache weather in tab memory and preserve the exact grey-layer notice. Include English, Malay and Bangla map labels pending human review. Keep the existing English demo identical under /demo/. Ship the two trees alone to Pages. Next is E, isolated local intake and rehearsal.
+
 **B · Closed publication contract** — 179 tests passed locally. Use dca-map/1 with all eight mandatory fields and nested interval checks. A verified string alone is insufficient. No digest is approved, the map imports no forecast loader and the weekly job is disabled. Node contract tests run under pytest. Next is web accessibility, translation and deployment.
 
 **A · Live weather map** — 179 tests passed locally. Serve Natural Earth locally with Leaflet to avoid tile requests. Simplify the pinned geoBoundaries coverage with shared edges and distribute the transformed geography under ODbL. Retain original labels and identifiers while normalising familiar display names. Match location inside the tab and request weather only at precomputed interior points. Compare the last complete month with matching 2014–25 Malaysian or 2020–25 Bangladeshi ERA5 months. The point and population-weighted products differ. Keep geographic shading neutral and the demo isolated. Next comes the disabled forecast contract.

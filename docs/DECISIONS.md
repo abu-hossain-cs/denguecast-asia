@@ -170,3 +170,9 @@ Serve Natural Earth locally with Leaflet to avoid tile requests. Simplify the pi
 ### Part C · B · Closed publication contract · 29 December 2026
 
 Use dca-map/1 with all eight mandatory fields and nested interval checks. A verified string alone is insufficient. No digest is approved, the map imports no forecast loader and the weekly job is disabled. Node contract tests run under pytest. Next is web accessibility, translation and deployment.
+
+### Part C · C · Website quality and release · 29 December 2026
+
+Run the browser checks at 1440, 390 and 320 pixels. Use same-origin scripts, installed system fonts and a static offline allowlist. Cache weather in tab memory and preserve the exact grey-layer notice. Include English, Malay and Bangla map labels pending human review. Keep the existing English demo identical under /demo/. Ship the two trees alone to Pages. Next is E, isolated local intake and rehearsal.
+
+A publication check blocked an unrecognised font binary. Use the device’s Bengali fonts and generic fallback instead. This removes font downloads and reduces startup size. Retain only the desktop and mobile map screenshots as evidence.

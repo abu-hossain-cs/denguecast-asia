@@ -24,3 +24,49 @@ def test_coverage_and_weather_normals():
 
 def test_node_privacy_and_climate():
     subprocess.run(["node", "--test", "tests/map.test.mjs"], check=True)
+
+
+def test_public_isolation_and_weekly_shutdown():
+    code = "\n".join(
+        (WEB / name).read_text() for name in ("index.html", "core.mjs", "map.mjs", "offline.js")
+    )
+    for token in (
+        "latest.json",
+        "contract.mjs",
+        "SYNTHETIC_ONLY",
+        "Juniper Bay",
+        "localStorage",
+        "sessionStorage",
+        "sendBeacon",
+        "watchPosition",
+        "google-analytics",
+        "gtag(",
+    ):
+        assert token not in code
+    assert code.count("getCurrentPosition(") == 1
+    assert "No verified dengue forecast yet - awaiting official data" in code
+    assert "https://api.open-meteo.com" in code
+    assert "DEMO - SYNTHETIC DATA" in Path("site/demo/index.html").read_text()
+    for w in Path(".github/workflows").glob("*.y*ml"):
+        assert "schedule:" not in w.read_text()
+
+
+def test_translation_keys():
+    subprocess.run(
+        [
+            "node",
+            "--input-type=module",
+            "-e",
+            """
+    import {languages} from './site/live/words.mjs';
+    import fs from 'node:fs';
+    const doc=fs.readFileSync('site/live/index.html','utf8');
+    for(const l of ['bn','ms']){
+      for(const [,key] of doc.matchAll(/data-i="([^"]*)"/g)){
+        if(!languages[l][key])throw Error(key)
+      }
+    }
+    """,
+        ],
+        check=True,
+    )

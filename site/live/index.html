@@ -1,49 +1,205 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.open-meteo.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
-<meta name="theme-color" content="#0d4546">
-<title>DengueCast Asia · Live weather map</title>
-<link rel="icon" href="mark.svg">
-<link rel="stylesheet" href="vendor/leaflet.css">
-<link rel="stylesheet" href="map.css">
-<script defer src="vendor/leaflet.js"></script>
-<script type="module" src="map.mjs"></script>
-</head>
-<body>
-<a class="skip" href="#areas" data-i="skip">Skip to area list</a>
-<header><div class="wrap header"><div class="brand"><img width="38" height="38" src="mark.svg" alt="">DengueCast <em>Asia</em></div>
-<nav><a class="on" href="./" aria-current="page" data-i="live">Live map</a>
-<a href="../demo/" target="_blank" rel="noopener noreferrer" data-i="demo">Demo ↗</a>
-<a href="#about" data-i="about">About</a></nav>
-<select id="language" aria-label="Language · Bahasa · ভাষা"><option value="en">English</option><option value="ms">Bahasa Melayu</option><option value="bn">বাংলা</option></select></div></header>
-<main class="wrap"><div class="intro"><div><p class="eyebrow" data-i="kicker">Weather explorer</p><h1 data-i="title">Local weather</h1></div>
-<div id="switch" role="group" aria-label="Country"><button data-country="MY" aria-pressed="true" data-i="my">Malaysia</button><button data-country="BD" aria-pressed="false" data-i="bd">Bangladesh</button></div></div>
-<p id="translation" hidden></p>
-<div class="frame">
-<section class="mapcard card" aria-label="Interactive map">
-<div class="tools"><label class="search"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" type="search" autocomplete="off" placeholder="Search areas" aria-label="Search areas" aria-controls="areas"></label>
-<button class="find" id="locate" disabled><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 0v5M12 19v5M0 12h5M19 12h5"/></svg><span data-i="find">Find my location</span></button></div>
-<p id="locstatus" role="status"></p>
-<div class="mapstage"><div id="map" aria-label="Area map. Use the area list for keyboard selection."></div>
-<button id="reset" data-i="fit">Fit country</button></div>
-<div class="notice"><i aria-hidden="true"></i><div><strong id="safety">No verified dengue forecast yet - awaiting official data</strong><p data-i="caution">Weather information only. No dengue risk is shown.</p></div></div>
-<div class="credit"><a href="https://www.naturalearthdata.com/">Natural Earth</a> · <a href="https://www.geoboundaries.org/">geoBoundaries</a> · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a> · <a href="#sources" data-i="sources">Data sources</a></div>
-</section>
-<section class="card detail"><div class="dhead"><div><div id="kind" class="eyebrow"></div><h2 id="heading" tabindex="-1" data-i="choose">Choose an area</h2></div><button id="back" hidden data-i="all">All areas</button></div>
-<div id="areas" tabindex="-1"></div><div id="weather" aria-live="polite"></div></section>
-</div>
-<div class="footgrid">
-<section id="about"><h2 data-i="about">About</h2><p data-i="aboutText">Select a state, territory or division to see current conditions, a seven-day outlook and a monthly comparison. The separate Demo contains only fictional places.</p><p><a href="https://infosihat.moh.gov.my/images/projek_khas/Program_Doktor_Muda/36_1_dr_muda_cegah_denggi.pdf">MOH Malaysia · Cegah Denggi</a> · <a href="https://16263.dghs.gov.bd/">DGHS · স্বাস্থ্য বাতায়ন 16263</a></p></section>
-<section id="sources"><h2 data-i="sources">Data sources</h2><p> <a href="https://open-meteo.com/">Open-Meteo</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://doi.org/10.24381/cds.adbb2d47">ERA5</a> · WorldPop · geoBoundaries · Natural Earth · Leaflet.</p>
-<p><a href="CREDITS.txt" data-i="credits">Licences and attribution</a> · <a href="MYS.geojson" download>MY GeoJSON</a> · <a href="BGD.geojson" download>BD GeoJSON</a></p></section>
-<section><h2 data-i="limits">Limitations</h2><p data-i="limitsText">A fixed point cannot represent every neighbourhood. Boundaries are simplified and may be inaccurate near borders. The monthly comparison is approximate. This is not an official health warning.</p></section>
-<section><h2 data-i="privacy">Privacy</h2><p data-i="privacyText">Location is optional. The browser matches your position locally, then discards it. Only a fixed area point goes to Open-Meteo. Hosts receive normal network metadata including IP addresses. No trackers or location history.</p></section>
-</div>
-</main>
-<footer><div class="wrap">DengueCast Asia · <a href="https://github.com/abu-hossain-cs/denguecast-asia">GitHub</a> · <span data-i="review">Malay and Bangla translations need human review.</span></div></footer>
-<noscript>JavaScript is required for the map and weather requests.</noscript>
-</body></html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'self' https://api.open-meteo.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="theme-color" content="#0d4546" />
+    <title>DengueCast Asia · Live weather map</title>
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="vendor/leaflet.css" />
+    <link rel="stylesheet" href="map.css" />
+    <script defer src="vendor/leaflet.js"></script>
+    <script type="module" src="map.mjs"></script>
+  </head>
+  <body>
+    <a class="skip" href="#areas" data-i="skip">Skip to area list</a>
+    <header>
+      <div class="wrap header">
+        <div class="brand">
+          <img width="38" height="38" src="mark.svg" alt="" />DengueCast
+          <em>Asia</em>
+        </div>
+        <nav>
+          <a class="on" href="./" aria-current="page" data-i="live">Live map</a>
+          <a
+            href="../demo/"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i="demo"
+            >Demo</a
+          >
+          <a href="#about" data-i="about">About</a>
+        </nav>
+        <select id="language" aria-label="Language · Bahasa · ভাষা">
+          <option value="en">English</option>
+          <option value="ms">Bahasa Melayu</option>
+          <option value="bn">বাংলা</option>
+        </select>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="intro">
+        <div>
+          <p class="eyebrow" data-i="kicker">Weather explorer</p>
+          <h1 data-i="title">Local weather</h1>
+        </div>
+        <div id="switch" role="group" aria-label="Country">
+          <button data-country="MY" aria-pressed="true" data-i="my">
+            Malaysia</button
+          ><button data-country="BD" aria-pressed="false" data-i="bd">
+            Bangladesh
+          </button>
+        </div>
+      </div>
+      <p id="translation" hidden></p>
+      <div class="frame">
+        <section class="mapcard card" aria-label="Interactive map">
+          <div class="tools">
+            <label class="search"
+              ><svg
+                width="21"
+                height="21"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <circle cx="10" cy="10" r="7" />
+                <path d="m15 15 6 6" /></svg
+              ><input
+                id="search"
+                type="search"
+                autocomplete="off"
+                placeholder="Search areas"
+                aria-label="Search areas"
+                aria-controls="areas"
+            /></label>
+            <button class="find" id="locate" disabled>
+              <svg
+                width="19"
+                height="19"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="7" />
+                <circle cx="12" cy="12" r="2" />
+                <path d="M12 0v5M12 19v5M0 12h5M19 12h5" /></svg
+              ><span data-i="find">Find my location</span>
+            </button>
+          </div>
+          <p id="locstatus" role="status"></p>
+          <div class="mapstage">
+            <div
+              id="map"
+              aria-label="Area map. Use the area list for keyboard selection."
+            ></div>
+            <button id="reset" data-i="fit">Fit country</button>
+          </div>
+          <div class="notice">
+            <i aria-hidden="true"></i>
+            <div>
+              <strong id="safety"
+                >No verified dengue forecast yet - awaiting official
+                data</strong
+              >
+              <p data-i="caution">
+                Weather information only. No dengue risk is shown.
+              </p>
+            </div>
+          </div>
+          <div class="credit">
+            <a href="https://www.naturalearthdata.com/">Natural Earth</a> ·
+            <a href="https://www.geoboundaries.org/">geoBoundaries</a> ·
+            <a href="https://www.openstreetmap.org/copyright"
+              >© OpenStreetMap contributors</a
+            >
+            ·
+            <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a> ·
+            <a href="#sources" data-i="sources">Data sources</a>
+          </div>
+        </section>
+        <section class="card detail">
+          <div class="dhead">
+            <div>
+              <div id="kind" class="eyebrow"></div>
+              <h2 id="heading" tabindex="-1" data-i="choose">Choose an area</h2>
+            </div>
+            <button id="back" hidden data-i="all">All areas</button>
+          </div>
+          <div id="areas" tabindex="-1"></div>
+          <div id="weather" aria-live="polite"></div>
+        </section>
+      </div>
+      <div class="footgrid">
+        <section id="about">
+          <h2 data-i="about">About</h2>
+          <p data-i="aboutText">
+            Select a state, territory or division to see current conditions, a
+            seven-day outlook and a monthly comparison. The separate Demo
+            contains only fictional places.
+          </p>
+          <p>
+            <a
+              href="https://infosihat.moh.gov.my/images/projek_khas/Program_Doktor_Muda/36_1_dr_muda_cegah_denggi.pdf"
+              >MOH Malaysia · Cegah Denggi</a
+            >
+            ·
+            <a href="https://16263.dghs.gov.bd/">DGHS · স্বাস্থ্য বাতায়ন 16263</a>
+          </p>
+        </section>
+        <section id="sources">
+          <h2 data-i="sources">Data sources</h2>
+          <p>
+            <a href="https://open-meteo.com/">Open-Meteo</a> ·
+            <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+            · <a href="https://doi.org/10.24381/cds.adbb2d47">ERA5</a> ·
+            WorldPop · geoBoundaries · Natural Earth · Leaflet.
+          </p>
+          <p>
+            <a href="CREDITS.txt" data-i="credits">Licences and attribution</a>
+            · <a href="MYS.geojson" download>MY GeoJSON</a> ·
+            <a href="BGD.geojson" download>BD GeoJSON</a>
+          </p>
+        </section>
+        <section>
+          <h2 data-i="limits">Limitations</h2>
+          <p data-i="limitsText">
+            A fixed point cannot represent every neighbourhood. Boundaries are
+            simplified and may be inaccurate near borders. The monthly
+            comparison is approximate. This is not an official health warning.
+          </p>
+        </section>
+        <section>
+          <h2 data-i="privacy">Privacy</h2>
+          <p data-i="privacyText">
+            Location is optional. The browser matches your position locally,
+            then discards it. Only a fixed area point goes to Open-Meteo. Hosts
+            receive normal network metadata including IP addresses. No trackers
+            or location history.
+          </p>
+        </section>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap">
+        DengueCast Asia ·
+        <a href="https://github.com/abu-hossain-cs/denguecast-asia">GitHub</a> ·
+        <span data-i="review"
+          >Malay and Bangla translations need human review.</span
+        >
+      </div>
+    </footer>
+    <noscript
+      >JavaScript is required for the map and weather requests.</noscript
+    >
+  </body>
+</html>
