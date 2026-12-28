@@ -1,1 +1,0 @@
-"""DengueCast Asia research software."""
