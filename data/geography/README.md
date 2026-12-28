@@ -19,7 +19,7 @@
 - The [weight table](weights.parquet) assigns non-missing pixel centres inside each polygon to their nearest quarter-degree grid point. Divide assigned population by that area-year's total, then check sums and normalize floating point residuals. No redistribution of [unmatched pixels](coverage.csv). Release the derived geographic database under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), with source credits and component rights retained. Source links and transformation code allow reconstruction.
 - Contains modified Copernicus Climate Change Service information (2026). Credit ECMWF, [ERA5 hourly single levels](https://doi.org/10.24381/cds.adbb2d47) and [Open-Meteo AWS Open Data](https://github.com/open-meteo/open-data), CC BY 4.0. [Archive receipts](archive.csv) identify 237 objects, their ETags and SHA-256 for the decoded hourly float32 slabs in time, latitude and longitude order. The ETags identify provider objects. Neither the European Commission nor ECMWF is responsible for this use. No endorsement is implied. No MIT licence is asserted for data.
 
-The clock conversion, humidity equation and precipitation convention follow the [pilot](../climate_pilot/README.md). Use the previous UTC day for padding. Select the annual archive through 2021, then unique 21-day slices. Apply that year's weights to local daily means, extrema, precipitation sums and humidity. Then compute the period means, extrema of the daily area summaries and precipitation totals. Exclude partial weekly edges. Apply the pilot humidity rule across the full rectangles, including uninhabited cells. The largest positive dew point excess was 0.05°C. Original files are retained locally. See [quality checks](quality.json).
+The clock conversion, humidity equation and precipitation convention follow the [pilot](../climate_pilot/README.md). Use the previous UTC day for padding. Select the annual archive through 2021, then unique 21-day slices. Apply that year's weights to local daily means, extrema, precipitation sums and humidity. Then compute the period means, extrema of the daily area summaries and precipitation totals. Exclude partial weekly edges. Apply the pilot humidity rule across the full rectangles, including uninhabited cells. The largest positive dew point excess was 0.05°C. The raw cache is temporary. The public source identifiers and decoded checksums support reconstruction. See [quality checks](quality.json).
 
 ## Matched comparison
 
@@ -34,6 +34,23 @@ Compare the same eight [pilot](../climate_pilot/manifest.csv) coordinates at 00 
 | Preceding-hour precipitation, mm | 96 | −0.0107 | 0.0158 | 0.0847 |
 
 The sample cannot certify equivalence under extremes, release-time parity or all archive hours. The API rounds its outputs differently from the bulk archive.
+
+### Bulk inputs used for aggregation
+
+The [second GitHub check](https://github.com/abu-hossain-cs/denguecast-asia/actions/runs/52146125540/job/161781764334) again found no configured credential. We therefore repeated the comparison with the **bulk files used in the regional analysis**. The same 12 UTC hours were retained to distinguish differences between delivery methods from changes to the sample. The [comparison table](bulk_comparison.csv) covers both rectangles in full, including cells outside the administrative polygons.
+
+We verified the 27 sampled Open-Meteo objects against the archived versions and all 54 decoded regional checksums. We checked 36 ARCO objects against the previous digests, reversed latitude, shifted longitude and checked all eight pilot coordinates at every hour and variable. We also applied the same area-year population weights to the signed differences before taking absolute values. Each grid cell or area receives equal weight within a country and variable across the 12 hours.
+
+| Region | Variable | Grid pairs | Grid mean absolute difference | Weighted area pairs | Area mean absolute difference | Largest absolute area difference |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Malaysia | Air temperature (°C) | 25,920 | 0.012465 | 192 | 0.005663 | 0.023998 |
+| Malaysia | Dew point (°C) | 25,920 | 0.012458 | 192 | 0.006348 | 0.024267 |
+| Malaysia | Rain (mm) | 25,920 | 0.015732 | 192 | 0.011094 | 0.076762 |
+| Bangladesh | Air temperature (°C) | 6,000 | 0.012392 | 96 | 0.002545 | 0.009569 |
+| Bangladesh | Dew point (°C) | 6,000 | 0.012582 | 96 | 0.002179 | 0.006958 |
+| Bangladesh | Rain (mm) | 6,000 | 0.011123 | 96 | 0.007190 | 0.045672 |
+
+The 95,760 grid comparisons and 864 area comparisons describe the same weather observations at different spatial scales. These checks cannot support an inference about performance at extreme rainfall, live release timing, a direct authenticated CDS download or any association with dengue. The [reproduction script](../../src/denguecast/ingest/bulk_check.py) checks source identities before writing statistics. It does not access surveillance data.
 
 ## Proposed issue-time rule, pending scientific review
 
@@ -50,4 +67,5 @@ uv run --locked python -m denguecast.ingest.bulk
 uv run --locked python -m denguecast.process.regional
 uv run --locked python -m denguecast.ingest.era5
 uv run --locked python -m denguecast.ingest.compare
+uv run --locked python -m denguecast.ingest.bulk_check
 ```

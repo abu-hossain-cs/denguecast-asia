@@ -1,3 +1,7 @@
+# Part A reproducibility check · 28 December 2026
+
+Restored the saved Git project and verified the dashboard is active with restricted access. Verified the [matched bulk sample](../data/geography/README.md) on 95,760 grid values and 864 area values using the public CDS-derived replica. The credential check still reports absent. All 148 local tests passed. Repeat the synthetic run from the locked environment and compare the original receipts before resuming the official data gate. No protected data, operational job or registration action.
+
 # Stage 12 manuscript draft and consolidated Part A review · 28 December 2026
 
 [Part A review](reviews/PART_A.md) · [Manuscript](../paper/Manuscript.pdf) · [Reproduction](SYNTHETIC_RUN.md). 144 local tests, lint, formatting and hooks passed. Synthetic development is complete. Real surveillance remains at Stage 4, with zero of four evidence fields cleared in each country. On continuation, verify supplied development-only extracts, custodial evidence, history and issue-time vintages, never mixed or protected counts. If Bangladesh fails the history or data checks, record the authorised Malaysia-only fallback. Once the participating gates pass, proceed to cleaning, EDA, 2023–24 validation, selection, 2025 recalibration and the separate freeze under protocol v2. No test access or live issues.

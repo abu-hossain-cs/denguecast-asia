@@ -124,3 +124,7 @@ An exact ensemble and tree tie below the distributed lag score must go to the en
 ### Stage 12 manuscript draft and consolidated Part A review · 28 December 2026
 
 Use planned methods throughout. Keep the screened bibliography intact, with six additional verified method sources separate. Preserve four explicitly empty sections. Report the two distinct evaluation years, the registration disclosure, 31 July 2024 base training ceiling and unconfirmed declarations. Map all 19 EPIFORGE items with partial and pending statuses. Leave the availability rule as a proposal. The author will handle OSF and official correspondence. No protocol tag, real-country flag, forecast job, DOI or external submission has changed.
+
+### Stage 4 follow-up · 28 December 2026
+
+The [second credential presence check](https://github.com/abu-hossain-cs/denguecast-asia/actions/runs/52146125540/job/161781764334) returned absent. Use Open-Meteo under the standing authorisation. Check the actual bulk product at the same 12 UTC hours as the original API comparison to avoid conflating time selection with a difference in delivery. Match the public ARCO replica at all cells inside the two grid rectangles and apply identical population weights to both sources. Verify the bulk and ARCO receipts, orientation and pilot coordinates before exporting differences. Leave all issue-time evidence fields null. The temporary cache was pruned, so the GitHub receipts are the reference for a fresh rebuild. Unchanged protocol tags and closed surveillance gates are mandatory.
