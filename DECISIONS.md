@@ -1,0 +1,12 @@
+# Bangladesh v3 · decision log
+
+## 29 December 2026 · scope and preservation
+
+The new brief supersedes the two-country plan. Preserve main, its three protocol tags, existing working files and public site. The unfinished review is archived on archive-two-country at the archive-two-country-snapshot tag. The Bangladesh branch starts at main 75787ad. New work lives separately under bd3. This is a proposed replacement study. Approval for earlier protocols does not apply to it. Use public sources only, never fit a model to actual observations before v3 approval and withhold the 2026 values. No health page will be deployed. Existing decision history remains in docs/DECISIONS.md.
+
+## Before reading the development panel · audit plan
+
+* Treat the reporting hospital's district as the unit. Keep city and non-city Dhaka for diagnostics, combine for the 64-district analysis only with both components present. Test disjointness and avoid adding an already inclusive division. Use new_total_24h only. A seven-day sum requires seven valid observations. Use Saturday through Friday, Asia/Dhaka. No automatic imputation.
+* As an initial volume screen, use only complete weeks fully in 2022–24, at least 90% complete, 30 nonzero weeks and 10 weeks with five or more reported hospital admissions. Also report stricter support. This does not certify predictive reliability. Pool estimation across districts. Withhold unsupported local grades. No data-driven change of the volume rule.
+* For source comparison select 25 district-days per year, spread across quarters and all divisions and covering all districts, including Dhaka components. Use deterministic seed 29501. Sample days with a district table and an official PDF URL. Record retrieval or layout failures, keep a reserve within stratum for unusable sources only and never replace discrepancies. Compare the printed new 24-hour column against the target field, combining the two Dhaka components. Require fewer than two discrepancies in 100 readable comparisons. Report 95% uncertainty and incomplete verification separately.
+* Changes in consecutive days of at least 10 and at least fourfold versus the preceding seven-day median (floor one) are review flags. Flag a return of five or more after three zero days, and a run of four equal positive values. Check weekends, public holidays and delayed reporting separately. Do not alter a positive observation just because it looks unusual.
