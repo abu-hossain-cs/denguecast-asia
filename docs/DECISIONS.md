@@ -176,3 +176,7 @@ Use dca-map/1 with all eight mandatory fields and nested interval checks. A veri
 Run the browser checks at 1440, 390 and 320 pixels. Use same-origin scripts, installed system fonts and a static offline allowlist. Cache weather in tab memory and preserve the exact grey-layer notice. Include English, Malay and Bangla map labels pending human review. Keep the existing English demo identical under /demo/. Ship the two trees alone to Pages. Next is E, isolated local intake and rehearsal.
 
 A publication check blocked an unrecognised font binary. Use the device’s Bengali fonts and generic fallback instead. This removes font downloads and reduces startup size. Retain only the desktop and mobile map screenshots as evidence.
+
+### Part C · E · Private intake, synthetic runner and agency contingency · 29 December 2026
+
+Kept the clearance check ahead of all receipt access. The local screen quarantines unknown structures, personal fields and unclear or later dates. Passing it grants no fitting rights. The agency decoder remains disconnected until an approved mapping exists. Tested the automatic renderer with the prior synthetic grid and launched a fresh end-to-end timed grid in private temporary storage. Record its receipt at final review. Prepared the 31 January options note without selecting a source and drafted reminders without sending them. Continue with metadata-only literature review while that run finishes.

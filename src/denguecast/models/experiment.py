@@ -37,8 +37,12 @@ def metrics(held, q):
     }
 
 
-def run(task, root, grid=False, areas=6, options=None):
+def run(task, root, grid=False, areas=6, options=None, *, rehearsal=False):
     df, loss = assemble(*task, areas=areas, **(options or {}))
+    if rehearsal:
+        from denguecast.local.fixture import roundtrip
+
+        df = roundtrip(df)
     out = root / key(task)
     out.mkdir(parents=True, exist_ok=False)
     loss.to_csv(out / "excluded.csv", index=False)
