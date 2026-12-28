@@ -1,3 +1,7 @@
+# Part A verification · 28 December 2026
+
+The licensed climate archive rebuilt byte for byte from 237 objects and the stored weights. All eight synthetic task audits, the diagnostics, sensitivity checks and the website export matched the earlier run. Reconstructed 72 baselines, 40 family selections, 48 matched weather comparisons and 24 ensembles. Verified all 512 adjustment dates on 2025 vectors only. All 157 local tests and pre-commit checks passed. The registration guide now discloses the synthetic runs. The separate transfer reproduction remains to be compared. Neither country has real-data clearance.
+
 # Calendar support and manuscript update · 28 December 2026
 
 [Calendar check](DATA_FEASIBILITY.md#calendar-feasibility-update--28-december-2026) distinguishes the three prior seasons needed for target comparisons from support for 30 training errors. Seven checks passed across short fictional histories and both leads. The [unsent request](DATA_REQUESTS.md) now asks for earlier Bangladesh records where available. Page 4 of the manuscript explains why. No source has been accepted or ruled out.

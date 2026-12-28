@@ -51,3 +51,40 @@ def test_synthetic_receipt_rejects_invalid_banks(tmp_path):
     path.write_text("{}")
     with pytest.raises(ValueError, match="Unmarked"):
         fixture(path)
+
+
+def test_model_identity_cannot_be_checked_by_quantile_order_alone():
+    from denguecast.evaluate.bank_audit import check_composition, search_again
+    from denguecast.models.experiment import SPECS
+
+    winners = {n: n + "_0" for n in SPECS}
+    candidates = {tag: np.full((1, 23), float(i + 1)) for i, tag in enumerate(winners.values())}
+    selected = {name: candidates[tag].copy() for name, tag in winners.items()}
+    for name in ("lgb", "glm"):
+        selected["matched_dry_" + name] = selected["dry_" + name].copy()
+    selected["ensemble"] = (selected["lgb"] + selected["dlnm"] + selected["glm"]) / 3
+    check_composition(candidates, selected, winners)
+    for name in ("lgb", "matched_dry_glm", "ensemble"):
+        with pytest.raises(ValueError):
+            check_composition(candidates, {**selected, name: selected[name] + 1}, winners)
+    with pytest.raises(ValueError, match="family"):
+        check_composition(candidates, selected, {**winners, "glm": "dlnm_0"})
+    with pytest.raises(ValueError, match="exactly two"):
+        search_again({2023: None, 2024: None, 2025: None}, {})
+
+
+def test_alert_example_rules_cover_three_outcomes_and_exact_threshold_ties():
+    forecasts = pd.DataFrame(
+        {
+            "area": ["SYN-X"] * 11,
+            "end": range(11),
+            "issue": range(-1, 10),
+            "threshold": [2] * 11,
+            "y": [3, 3, 3, 3, 2, 2, 1, 1, 3, 3, 3],
+            "p": [0.5, 0.99, 0.7, 0.99, 0.99, 0.5, 0.94, 0.1, 0.1, 0.2, 0.05],
+        }
+    )
+    classes = dict(examples(forecasts))
+    assert classes["true"].end.tolist() == [1, 3, 2]
+    assert classes["false"].end.tolist() == [4, 6, 5]
+    assert classes["miss"].end.tolist() == [10, 8, 9]

@@ -17,10 +17,10 @@ See the [Stage 1 review](DATA_FEASIBILITY.md) for the current evidence.
 
 ## Protocol v2 conditions for this project
 
-The table preserves the original guide. The [protocol approved on 28 December 2026](PROTOCOL.md) takes precedence. The author limited implementation to acquisition, checks and pipeline code.
+The table preserves the original guide. The [protocol approved on 28 December 2026](PROTOCOL.md) takes precedence. The author subsequently authorised the [Part A synthetic work](reviews/PART_A.md) and conditional development work after official evidence arrives. The separate real-data controls still apply.
 
-- Stage 4 is limited to data acquisition, checks and pipeline code. No modelling. Verify source, case definition, reporting delay and reuse permission with evidence for every participating country before any later fitting.
-- Require three distinct earlier years for the same area and seasonal slot at issue. Bangladesh is exploratory unless 2023 and 2024 both support validation. No borrowing from 2025 or 2026. If Bangladesh cannot be used, record the Malaysia-only decision before changing the participating-country list.
+- For official surveillance, Stage 4 is limited to acquisition, checks and pipeline code. Verify the supplied source, case definition, reporting delay and reuse permission separately for each country. Only verified participants may enter the approved development workflow. Synthetic model checks give no country clearance.
+- Require three distinct earlier years for the same area and seasonal slot at issue. Bangladesh is exploratory unless 2023 and 2024 both support validation. Check the [30 historical baseline errors per lead](DATA_FEASIBILITY.md#calendar-feasibility-update--28-december-2026) separately at each training cutoff. No borrowing from 2025 or 2026. If Bangladesh cannot be used, record the Malaysia-only decision before changing the participating-country list.
 - A matched monthly outcome and an eligible validation design are both necessary for the transfer claim. Preserve the title pending author approval.
 - The 2026 retrospective test remains sealed until a single authorised Stage 11 evaluation. Never backfill the separate 2027 prospective archive. A retrospective release does not open that archive.
 

@@ -26,7 +26,7 @@ uv run --locked python -m denguecast.explain.report .local-review/full .local-re
 uv run --locked python -m denguecast.evaluate.receipt .local-review/full .local-review/deep .local-review/stress .local-review/transfer .local-review/deep/latest.json
 ```
 
-To check the shipped site byte for byte, use `site/demo/latest.json` as the final argument. Library versions and floating point changes can alter hashes. Investigate mismatches before changing any distributed file. This command never writes a site. The [verification record](evidence/part_a.json) retains inventory and checksums only. The recorded run called the two transfer functions separately, then wrapped their JSON outputs in the same structure.
+To check the shipped site byte for byte, use `site/demo/latest.json` as the final argument. Library versions and floating point changes can alter hashes. Investigate mismatches before changing any distributed file. This command never writes a site. The [verification record](evidence/part_a.json) retains inventory and checksums only. The first exercise called the two transfer functions separately. The fresh reproduction uses the combined transfer command. Stress checks can be run as each task finishes, then written in task order.
 
 Every candidate and selected array must be finite, ordered and nonnegative with 23 columns. The checker verifies all 24 task-year archives, matched no-weather settings, baselines, input digests, alert additivity, preview consistency and the expected experiment keys. No performance conclusion follows from any of these checks.
 
@@ -37,3 +37,10 @@ Every candidate and selected array must be finite, ordered and nonnegative with 
 - Use `python -m http.server 8080 --directory site/demo` for the local site. The static export shows September 2024 fictional issue dates. No background process can issue forecasts.
 
 The receipt also repeats model choice from validation predictions and computes the four-lead weekly ratio with one common set of 2,000 paired date draws. It checks all 512 evaluation-calendar cutoffs against synthetic 2025 calibration rows, forcing the widening branch on an isolated 2025 vector. The later years supply dates only. There are no later outcomes or forecasts in this exercise.
+
+
+## Verifying the selected predictions
+
+After the shape, finiteness and ordering checks, the [bank audit](../src/denguecast/evaluate/bank_audit.py) checks the contents of the predictions. It recomputes the three empirical baselines from each training window and reconstructs the equal-weight ensemble. It checks the climate-free comparators against the matching grid positions and verifies that the selected arrays are exactly those saved in their candidate files. It repeats the grid search from the archived 2023 and 2024 predictions alone. The search rejects any additional year. The retained counts and file digests are for software verification.
+
+Use the [calendar preflight](DATA_FEASIBILITY.md#calendar-feasibility-update--28-december-2026) to understand why the long synthetic fixture cannot establish real feasibility. The shortened fixture tests keep the target-season and training-error checks separate.

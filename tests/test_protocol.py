@@ -314,6 +314,9 @@ def test_approved_copy_and_registration_files_match_guide():
         payload = (ROOT / "docs" / filename).read_bytes()
         assert hashlib.sha256(payload).hexdigest() in guide
     assert CONFIG["paper_title"] in guide
+    assert "fitted and tested models only on synthetic data" in guide
+    assert "no 2026 or later case counts" in guide
+    assert "No model has been fitted or evaluated." not in guide
     for path in ("docs/DECISIONS.md", "docs/PROGRESS.md"):
         record = (ROOT / path).read_text(encoding="utf-8")
         assert CONFIG["protocol"]["approved_revision"] in record

@@ -3,12 +3,14 @@
 import argparse
 import hashlib
 import json
+from collections import Counter
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 import yaml
 
+from denguecast.evaluate.bank_audit import audit_task
 from denguecast.evaluate.rolling import BASE, choose
 from denguecast.evaluate.scores import weekly_summary, wis
 from denguecast.models.calibration import allowed, conformal
@@ -104,6 +106,7 @@ def verify(root, deep, stress, transfer, preview):
         )
     }
     evidence = {}
+    reconstructed = Counter()
     examples = []
     for task in TASKS:
         code = key(task)
@@ -122,6 +125,7 @@ def verify(root, deep, stress, transfer, preview):
                     require(set(bank.files) == labels, f"Missing {name}")
                     for label in labels:
                         check_matrix(bank[label], 312 if task[1] == "week" else 72)
+        reconstructed.update(audit_task(root, task, audit))
         if code in {"MY-week-4", "BD-month-1"}:
             checks = info[code]["diagnostics"]
             require(checks["permutations"] and checks["shuffled_importance"], "Diagnostics")
@@ -150,6 +154,7 @@ def verify(root, deep, stress, transfer, preview):
         "years": [2023, 2024, 2025],
         "adjustment_date_checks_using_2025_vectors": replay(root),
         "validation_selections_rechecked": len(keys),
+        "reconstructed": dict(reconstructed),
         "joint_weekly_resamples": 2000,
         "candidate_matrices": len(tags) * 3 * len(keys),
         "selected_and_reference_matrices": len(selected) * 3 * len(keys),
