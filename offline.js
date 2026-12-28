@@ -1,5 +1,5 @@
 // Static allowlist only. Never intercept weather, the demo, map searches or position.
-const VERSION = "dca-weather-c1";
+const VERSION = "dca-weather-c2";
 const paths = [
   "./",
   "index.html",
