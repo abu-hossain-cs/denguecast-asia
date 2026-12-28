@@ -1,3 +1,11 @@
+# Part C · 29 December 2026
+
+Official data gates closed. All three protocol tags are fixed. No surveillance counts may be accessed in this work.
+
+## Part C log
+
+**A · Live weather map** — 179 tests passed locally. Serve Natural Earth locally with Leaflet to avoid tile requests. Simplify the pinned geoBoundaries coverage with shared edges and distribute the transformed geography under ODbL. Retain original labels and identifiers while normalising familiar display names. Match location inside the tab and request weather only at precomputed interior points. Compare the last complete month with matching 2014–25 Malaysian or 2020–25 Bangladeshi ERA5 months. The point and population-weighted products differ. Keep geographic shading neutral and the demo isolated. Next comes the disabled forecast contract.
+
 # Protocol v2.1 · 29 December 2026
 
 [Single review package](reviews/PROTOCOL_V2_1.md) · [Registration guide](OSF_REGISTRATION.md) · [Live synthetic demo](https://abu-hossain-cs.github.io/denguecast-asia/)

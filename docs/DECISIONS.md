@@ -162,3 +162,7 @@ The author explicitly authorised the seven-part amendment before OSF registratio
 - Publish the [fictional dashboard](https://abu-hossain-cs.github.io/denguecast-asia/) from a separate five-file GitHub Pages branch. The four public assets match the demo directory byte for byte. The fifth file disables Jekyll. The permanent banner and disabled weekly job prevent a simulated display from being mistaken for a live service.
 - Restrict creation of the new tag to the tested amendment push on main. Verify the two fixed tag IDs before and after creating the new reference and refuse replacement. No OSF, DOI, paper or real forecast submission is authorised here.
 - The phone-width check exposed a partially visible navigation tab and an unsupported arrow glyph. Fit all five navigation labels at 320 pixels and use an inline vector icon. Recheck the published files at four widths. The fictional JSON remains unchanged.
+
+### Part C · A · Live weather map · 29 December 2026
+
+Serve Natural Earth locally with Leaflet to avoid tile requests. Simplify the pinned geoBoundaries coverage with shared edges and distribute the transformed geography under ODbL. Retain original labels and identifiers while normalising familiar display names. Match location inside the tab and request weather only at precomputed interior points. Compare the last complete month with matching 2014–25 Malaysian or 2020–25 Bangladeshi ERA5 months. The point and population-weighted products differ. Keep geographic shading neutral and the demo isolated. Next comes the disabled forecast contract.

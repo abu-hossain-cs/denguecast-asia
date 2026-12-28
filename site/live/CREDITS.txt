@@ -1,0 +1,29 @@
+DengueCast Asia | map data and software | 29 December 2026
+
+The modified geographic database is available for unrestricted download under the Open Database License 1.0.
+https://opendatacommons.org/licenses/odbl/1-0/
+https://abu-hossain-cs.github.io/denguecast-asia/MYS.geojson
+https://abu-hossain-cs.github.io/denguecast-asia/BGD.geojson
+
+Malaysia 2017 ADM1 © OpenStreetMap contributors, via Wambacher and geoBoundaries. ODbL 1.0.
+https://www.openstreetmap.org/copyright
+Bangladesh 2015 ADM1, geoBoundaries and Wikimedia Commons. Original metadata identifies CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+William & Mary geoLab, geoBoundaries gbOpen. Runfola et al. (2020), https://doi.org/10.1371/journal.pone.0231866
+https://www.geoboundaries.org/ · https://creativecommons.org/licenses/by/4.0/
+Source URLs, hashes, date and original names are retained. Simplified polygons and interior points were derived from commit 8ce2700661a28ee944350e2b329bbabb58d2ff83.
+https://github.com/abu-hossain-cs/denguecast-asia/blob/main/data/geography/sources.csv
+https://github.com/abu-hossain-cs/denguecast-asia/blob/main/src/denguecast/process/webmap.py
+
+Basemap made with Natural Earth 1:50m physical land, clipped and simplified. Public domain.
+https://www.naturalearthdata.com/about/terms-of-use/
+Leaflet 1.9.4 © Volodymyr Agafonkin and CloudMade. BSD-2-Clause. See vendor/Leaflet-LICENSE.txt.
+
+Weather by Open-Meteo (https://open-meteo.com/), CC BY 4.0. Non-commercial research display.
+https://open-meteo.com/en/terms · https://creativecommons.org/licenses/by/4.0/
+Recent daily values are averaged or summed by calendar month. Historical monthly means use the project's population-weighted ERA5 regional archive distributed via Open-Meteo.
+Contains modified Copernicus Climate Change Service information (2026), ECMWF. https://doi.org/10.24381/cds.adbb2d47
+Neither the European Commission nor ECMWF is responsible for any use of this information.
+WorldPop, University of Southampton. https://www.worldpop.org/ · https://doi.org/10.5258/SOTON/WP00839
+Climate and population inputs retain CC BY 4.0 permissions. Derived geographic database rights apply separately under ODbL 1.0.
+https://github.com/abu-hossain-cs/denguecast-asia/tree/main/data/geography
