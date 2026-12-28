@@ -1,3 +1,7 @@
+# Calendar support and manuscript update · 28 December 2026
+
+[Calendar check](DATA_FEASIBILITY.md#calendar-feasibility-update--28-december-2026) distinguishes the three prior seasons needed for target comparisons from support for 30 training errors. Seven checks passed across short fictional histories and both leads. The [unsent request](DATA_REQUESTS.md) now asks for earlier Bangladesh records where available. Page 4 of the manuscript explains why. No source has been accepted or ruled out.
+
 # Part A reproducibility check · 28 December 2026
 
 Restored the saved Git project and verified the dashboard is active with restricted access. Verified the [matched bulk sample](../data/geography/README.md) on 95,760 grid values and 864 area values using the public CDS-derived replica. The credential check still reports absent. All 148 local tests passed. Repeat the synthetic run from the locked environment and compare the original receipts before resuming the official data gate. No protected data, operational job or registration action.

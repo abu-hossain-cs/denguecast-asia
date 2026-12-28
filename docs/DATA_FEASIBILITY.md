@@ -14,6 +14,27 @@ for aggregate counts with dates of first publication and revisions. The
 | What can we check now? | Daily reporting labels, state bulletins, historical annual counts and population keys. | Daily report dates, selected report layouts, division-day and division-month keys. |
 | What could change the decision? | A documented state-week extract or validated bulletin series, plus a route to future updates. | DGHS confirmation of monthly incidence or admissions, area definitions and source records for each month. |
 
+## Calendar feasibility update · 28 December 2026
+
+The approved three-season rule applies both to the target comparison and to historical forecast errors used by the seasonal baseline. These are separate checks. For the 2023 validation fold, that baseline needs 30 previous errors per lead, pooled across divisions. Each historical forecast must use information available at its own issue. The latest training target ends on 31 July 2022. With history from January 2020, a July 2022 target has at most July 2020 and July 2021 as previous matching seasons. No earlier training month can supply three. A 2023 target could have three, but that cannot repair the missing training errors.
+
+The table gives best-case calendar limits assuming eight stable divisions, promptly released complete months and no further exclusions. The limits are identical at each of the two monthly leads. They are calculated separately without pooling leads. They are neither measured sample sizes nor clearance decisions.
+
+| History begins | Matching target months per division in 2023 / 2024 | Maximum pooled training errors for 2023 | Maximum for 2024 |
+| --- | ---: | ---: | ---: |
+| January 2018 | 12 / 12 | 152 | 248 |
+| January 2019 | 12 / 12 | 56 | 152 |
+| January 2020 | 12 / 12 | 0 | 56 |
+| January 2022 | 0 / 0 | 0 | 0 |
+
+With full coverage from 2019, January–July 2022 offers at most seven eligible errors per division, or 56 in total. Fewer areas, gaps, changed definitions, late releases and missing input vintages can reduce support. A start in 2019 can help but cannot guarantee usable models. Request earlier years where available. No new start-year cutoff has been adopted.
+
+If verified history begins only in 2020, the prespecified baseline cannot support the first validation fold. Keep Bangladesh exploratory and record the authorised Malaysia-only fallback for the main analysis if the checks fail. Do not pool leads, count later errors or shorten the history rule. The existing country list remains unchanged pending verification.
+
+[Scenario calculations](evidence/bangladesh_calendar.csv) · [Calendar-only code](../src/denguecast/history_support.py) · [Short-history synthetic tests](../tests/test_history_support.py) · [Protocol sections 3–6](PROTOCOL.md)
+
+To reproduce the scenarios, run `uv run --locked python -m denguecast.history_support`. This command reads only the approved design settings.
+
 ## What the probe measured
 
 The [manifest](../data/raw/manifest.csv) links every configured source to a download

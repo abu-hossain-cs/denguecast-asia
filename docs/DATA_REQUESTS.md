@@ -50,6 +50,8 @@ I am a Computer Science student at Albukhary International University in Malaysi
 
 Could DGHS provide an official source or an aggregate extract for each division and calendar month from January 2020 through December 2025? Confirmation of 2020 and 2021 is particularly important because our validation requires three earlier observations for the same division and calendar month. If those years are incomplete, please identify the earliest comparable month for each division.
 
+If possible, could you also include comparable months from 2019 and any earlier years available? We need earlier observations to estimate historical forecast errors before the July 2022 training cutoff. Even a list of available years and any changes to division boundaries would help us assess feasibility.
+
 A CSV or Excel file with division codes and names, monthly totals, missing or suppressed records, first publication dates, reporting delays and dated revisions would be ideal. Could you confirm whether totals refer to new admissions, laboratory-confirmed notifications or another measure? Please clarify whether the geography follows residence or the reporting facility, how transfers and city corporations are counted, and how daily cutoffs are assigned to calendar months.
 
 We would also appreciate confirmation of whether reports for 18–23 July 2024 were consolidated or corrected, and where to find the final December 2025 release. We need to check a third-party compilation against the official record.
