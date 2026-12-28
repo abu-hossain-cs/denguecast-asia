@@ -170,6 +170,7 @@ nav a:hover,
   color: var(--green);
 }
 .code {
+  gap: 5px;
   font-size: 13px;
 }
 .toolbar {
@@ -714,10 +715,11 @@ footer strong {
     font-size: 10px;
   }
   nav {
-    gap: 19px;
+    justify-content: space-between;
+    gap: 6px;
   }
   nav a {
-    font-size: 13px;
+    font-size: clamp(11px, 3.28vw, 13px);
   }
   .toolbar p {
     font-size: 13px;
