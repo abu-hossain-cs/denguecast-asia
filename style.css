@@ -647,7 +647,7 @@ footer strong {
     height: 32px;
   }
   .code {
-    display: block;
+    display: inline-flex;
     position: absolute;
     right: 5%;
     top: 52px;
