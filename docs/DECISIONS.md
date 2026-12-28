@@ -166,3 +166,7 @@ The author explicitly authorised the seven-part amendment before OSF registratio
 ### Part C · A · Live weather map · 29 December 2026
 
 Serve Natural Earth locally with Leaflet to avoid tile requests. Simplify the pinned geoBoundaries coverage with shared edges and distribute the transformed geography under ODbL. Retain original labels and identifiers while normalising familiar display names. Match location inside the tab and request weather only at precomputed interior points. Compare the last complete month with matching 2014–25 Malaysian or 2020–25 Bangladeshi ERA5 months. The point and population-weighted products differ. Keep geographic shading neutral and the demo isolated. Next comes the disabled forecast contract.
+
+### Part C · B · Closed publication contract · 29 December 2026
+
+Use dca-map/1 with all eight mandatory fields and nested interval checks. A verified string alone is insufficient. No digest is approved, the map imports no forecast loader and the weekly job is disabled. Node contract tests run under pytest. Next is web accessibility, translation and deployment.

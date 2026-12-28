@@ -23,3 +23,18 @@ test('fictional weather tests leap month, signs, aggregation, missing days',()=>
  sample.daily.temperature_2m_mean[0]=null;assert.equal(summarise(sample,avg).anomaly,null);
  sample.daily.precipitation_sum[35]=null;assert.throws(()=>summarise(sample,avg));
 });
+import {PUBLIC_FORECASTS_ENABLED,validateShape,verifyFile,loadForecast} from '../site/live/contract.mjs';
+test('schema and independent publication controls',async()=>{
+ const ids=new Set(areas.map(f=>f.properties.id));
+ // Structure-only sentinel, no observations or predictions. No file is approved.
+ const v={schema_version:'dca-map/1',issue_date:'2000-01-01',target_date:'2000-01-08',model_version:'v1',area_id:'MY-01',intervals:{lower90:0,lower50:0,median:0,upper50:0,upper90:0},data_status:'verified',protocol_tag:'protocol-v2.1'};
+ assert.equal(validateShape(v,ids),true);
+ assert.equal(PUBLIC_FORECASTS_ENABLED,false);
+ assert.throws(()=>loadForecast());
+ for(const key of Object.keys(v)){const m={...v};delete m[key];assert.equal(validateShape(m,ids),false)}
+ for(const key of Object.keys(v.intervals)){const m={...v.intervals};delete m[key];assert.equal(validateShape({...v,intervals:m},ids),false)}
+ for(const m of [{data_status:'synthetic'},{data_status:'unverified'},{model_version:'SYNTHETIC_ONLY'},{synthetic:true},{target_date:'2000-02-31'},{target_date:v.issue_date},{area_id:'UNKNOWN'},{protocol_tag:'protocol-v2'},{schema_version:'dca-map/2'},{intervals:{...v.intervals,upper50:2}},{intervals:{...v.intervals,median:NaN}},{intervals:{...v.intervals,lower90:-1}}]){
+   assert.equal(validateShape({...v,...m},ids),false);
+ }
+ for(const m of [v,{...v,data_status:'synthetic'},{}])assert.equal(await verifyFile(new TextEncoder().encode(JSON.stringify(m)),ids),false);
+});
