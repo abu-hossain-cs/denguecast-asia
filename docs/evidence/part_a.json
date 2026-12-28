@@ -1,7 +1,7 @@
 {
   "dataset": "SYNTHETIC_ONLY",
   "purpose": "Software checks only. No scientific results.",
-  "model_revision": "2994318a99eb1255edc719a55bf0c7c3d4ac363d",
+  "model_revision": "ac184fd4855801d249ed48a188b45c93f388c94a",
   "tasks": [
     "MY-week-1",
     "MY-week-2",
@@ -19,6 +19,12 @@
   ],
   "adjustment_date_checks_using_2025_vectors": 512,
   "validation_selections_rechecked": 8,
+  "reconstructed": {
+    "ensembles": 24,
+    "matched_ablations": 48,
+    "baselines": 72,
+    "family_selections": 40
+  },
   "joint_weekly_resamples": 2000,
   "candidate_matrices": 1056,
   "selected_and_reference_matrices": 264,

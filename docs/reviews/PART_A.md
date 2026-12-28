@@ -28,7 +28,7 @@ The project has tested the forecasting workflow on fictional observations throug
 - The stress runner completed 96 task-year checks. The diagnostics covered TreeSHAP for the median, accumulated local effects, lag rankings, cross-country and seasonal stability, block perturbations, shuffled labels and six fixed-threshold probability explanations. Additivity checks passed. Only missed events met the example selection rule in the two designated panels. True alerts and false alarms were not substituted.
 - The static dashboard export matched the independently checked JSON byte for byte. It uses twelve fictional areas and fixed September 2024 issue dates. Try changing country, time unit and lead, then choose an area and inspect Drivers and Track record. The site carries no surveillance feed.
 
-These are software verification counts. They provide no evidence of forecast skill or public health benefit.
+A clean rerun reproduced all eight task audit digests, the transfer, sensitivity and explanation digests and the website data digest from the [earlier verification record](https://github.com/abu-hossain-cs/denguecast-asia/blob/5baf44d96bbf449c8a254d76fa8c2b455079384a/docs/evidence/part_a.json). The new record updates the run revision and adds the reconstruction counts. These are software checks. They provide no evidence of forecast skill or public health benefit.
 
 ## Climate evidence and remaining limitations
 
@@ -61,7 +61,7 @@ Once the participating country gates and issue-time checks pass, proceed with re
 
 ## What the author needs to supply or do
 
-1. Use the [two prepared agency emails](../DATA_REQUESTS.md) to obtain aggregate Malaysian state-week records for 2014–25 if available, with the official week and territory keys, and DGHS division-month records for 2020–25, including 2019 and earlier comparable months if available. Request matching native monthly Malaysian counts or complete daily records for transfer. Keep 2026 and later counts entirely separate. Provide only private, dated extracts ending in 2025 or earlier.
+1. Use the [two prepared agency emails](../DATA_REQUESTS.md) to obtain aggregate Malaysian state-week records for 2014–25 if available, with the official week and territory keys, and DGHS division-month records for 2020–25 plus 2019 and earlier comparable months where available. Request matching native monthly Malaysian counts or complete daily records for transfer. Keep 2026 and later counts entirely separate. Provide only private, dated extracts ending in 2025 or earlier.
 2. Include each custodian’s written evidence of the source and version, case definition and geography, reporting delay and revisions, and reuse conditions. Include any institutional requirements. No raw delivery belongs in this public repository.
 3. Submit OSF personally using the [registration guide](../OSF_REGISTRATION.md). The manuscript marks unconfirmed declarations and pending author verification explicitly.
 

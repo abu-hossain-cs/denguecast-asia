@@ -1,3 +1,11 @@
+# Part A complete · Official data gate closed · 28 December 2026
+
+[Single review package](reviews/PART_A.md) · [Verification record](evidence/part_a.json) · [Official requests](DATA_REQUESTS.md) · [Registration guide](OSF_REGISTRATION.md)
+
+The fresh synthetic run reproduced all eight model audit checksums, both transfer directions, sensitivity and explanation outputs, and the demonstration export. All 157 tests passed locally. The full Open-Meteo weather rebuild matched both stored regional panels. The direct CDS credential was absent. The availability rule remains a proposal. No real forecasts, frozen research models, case access, OSF or manuscript submission.
+
+**Next on continuation.** Check for official, privately supplied development-only extracts through December 2025, plus dated source, definition, release-delay and reuse evidence. Both countries have zero of four verified fields. Never open mixed deliveries. Check the Bangladesh validation seasons and historical training errors separately. Request earlier records where possible. Record the authorised Malaysia-only fallback if Bangladesh fails. After participating countries and input vintages pass, perform cleaning, EDA, 2023–24 validation, selection, 2025 recalibration and the separate freeze. The protected 2026 test and any prospective issuance remain closed.
+
 # Part A verification · 28 December 2026
 
 The licensed climate archive rebuilt byte for byte from 237 objects and the stored weights. All eight synthetic task audits, the diagnostics, sensitivity checks and the website export matched the earlier run. Reconstructed 72 baselines, 40 family selections, 48 matched weather comparisons and 24 ensembles. Verified all 512 adjustment dates on 2025 vectors only. All 157 local tests and pre-commit checks passed. The registration guide now discloses the synthetic runs. The separate transfer reproduction remains to be compared. Neither country has real-data clearance.

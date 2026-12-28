@@ -51,6 +51,12 @@ def test_inventory_tracks_the_reviewed_export():
     record = json.loads((ROOT / "docs/evidence/part_a.json").read_text(encoding="utf8"))
     assert record["dataset"] == "SYNTHETIC_ONLY" and record["weekly_job"] is False
     assert record["years"] == [2023, 2024, 2025]
+    assert record["reconstructed"] == {
+        "baselines": 72,
+        "family_selections": 40,
+        "matched_ablations": 48,
+        "ensembles": 24,
+    }
     assert record["candidate_matrices"] == 8 * 3 * 44
     assert record["stress_task_year_checks"] == 8 * 2 * 6
     assert record["adjustment_date_checks_using_2025_vectors"] == 512
