@@ -1,0 +1,26 @@
+name: Preserve two-country archive
+on:
+  push:
+    branches: [archive-two-country]
+permissions:
+  contents: read
+jobs:
+  preserve:
+    if: >-
+      github.repository == 'abu-hossain-cs/denguecast-asia' &&
+      github.event.before == '75787adc1710ec2e985717816eab30eb7ddc79cb' &&
+      github.event.head_commit.message == 'Preserve the unfinished two-country workspace and mark the archive'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      contents: write
+    steps:
+      - name: Create the archive tag once without updating any ref
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          api="repos/$GITHUB_REPOSITORY/git"
+          test "$(gh api "$api/ref/heads/archive-two-country" --jq .object.sha)" = "$GITHUB_SHA"
+          gh api --method POST "$api/refs" -f ref=refs/tags/archive-two-country-snapshot -f sha="$GITHUB_SHA" --silent
+          test "$(gh api "$api/ref/tags/archive-two-country-snapshot" --jq .object.sha)" = "$GITHUB_SHA"
