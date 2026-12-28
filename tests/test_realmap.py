@@ -70,3 +70,12 @@ def test_translation_keys():
         ],
         check=True,
     )
+
+
+def test_demo_link_is_inside_published_project():
+    import re
+    from urllib.parse import urljoin
+
+    root = "https://abu-hossain-cs.github.io/denguecast-asia/"
+    link = re.search(r'href="([^"]*demo/)"', (WEB / "index.html").read_text())
+    assert link and urljoin(root, link[1]) == root + "demo/"

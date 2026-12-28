@@ -180,3 +180,7 @@ A publication check blocked an unrecognised font binary. Use the device’s Beng
 ### Part C · E · Private intake, synthetic runner and agency contingency · 29 December 2026
 
 Kept the clearance check ahead of all receipt access. The local screen quarantines unknown structures, personal fields and unclear or later dates. Passing it grants no fitting rights. The agency decoder remains disconnected until an approved mapping exists. Tested the automatic renderer with the prior synthetic grid and launched a fresh end-to-end timed grid in private temporary storage. Record its receipt at final review. Prepared the 31 January options note without selecting a source and drafted reminders without sending them. Continue with metadata-only literature review while that run finishes.
+
+### Part C · C2 · Fix the published Demo link · 29 December 2026
+
+The public project root sits one level higher than the source folder. A browser check found that the original relative link left the project. Use the assembled Pages root, bump the offline cache and assert the resolved destination in CI. Both dashboards stay isolated.
