@@ -1,4 +1,4 @@
-"""Protocol-v2 policy checks. This module never loads observations or fits an estimator."""
+"""Protocol-v2.1 policy checks. This module never loads observations or fits an estimator."""
 
 from collections.abc import Iterable
 from datetime import date
@@ -10,6 +10,7 @@ PROJECT = Path(__file__).resolve().parents[2] / "config" / "project.yaml"
 COUNTRIES = {"MY": "malaysia", "BD": "bangladesh"}
 FIELDS = ("source", "case_definition", "reporting_delay", "reuse_permission")
 MINIMUM_PRIOR_SEASONS = 3
+MINIMUM_BASELINE_ERRORS = 30
 
 
 class FittingBlocked(PermissionError):
@@ -54,11 +55,13 @@ def _country_ready(code: str, country: dict) -> None:
 
 def require_fitting_clearance() -> None:
     """Check the entire registered design. A caller cannot omit the other country."""
+    from .vintages import check_policy
+
     try:
         project = yaml.safe_load(PROJECT.read_text(encoding="utf-8"))
         plan, gate = project["protocol"], project["data_gate"]
         if (
-            plan["version"] != "protocol-v2"
+            not check_policy(plan)
             or plan["approval"] != "approved"
             or type(plan["stage"]) is not int
             or plan["stage"] <= 4
@@ -90,15 +93,25 @@ def meets_history_rule(target_year: int, eligible_slot_years: Iterable[int]) -> 
     return len(prior_seasons(target_year, eligible_slot_years)) >= MINIMUM_PRIOR_SEASONS
 
 
-def bangladesh_scope(eligible_validation_years: Iterable[int], *, usable: bool) -> str:
-    """Both folds must be independently evaluable. Never promote a later role to validation."""
+def bangladesh_scope(
+    eligible_validation_years: Iterable[int], *, usable: bool, training_errors=None
+) -> str:
+    """Require both season-eligible folds and baseline support at both monthly leads.
+
+    Each count is the number of eligible historical errors for one fold, lead and
+    baseline. Absence of counts never passes. Calendar maxima are not evidence.
+    """
     if not usable:
         return "malaysia_only"
-    return (
-        "conditional_transfer"
-        if {2023, 2024} <= set(eligible_validation_years)
-        else "exploratory"
-    )
+    if not {2023, 2024} <= set(eligible_validation_years) or training_errors is None:
+        return "exploratory"
+    for year in (2023, 2024):
+        for lead in (1, 2):
+            for model in ("seasonal", "persistence", "historical"):
+                n = training_errors.get((year, lead, model))
+                if type(n) is not int or n < MINIMUM_BASELINE_ERRORS:
+                    return "exploratory"
+    return "conditional_transfer"
 
 
 def supports_block_interval(

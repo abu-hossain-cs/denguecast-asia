@@ -34,31 +34,36 @@ jobs:
         run: uv run --locked pytest -q
 
   # One immutable review snapshot for this push only. The job never updates a ref.
-  protocol-v2-snapshot:
+  protocol-v2-1-snapshot:
     needs: checks
     if: >-
       github.event_name == 'push' &&
       github.repository == 'abu-hossain-cs/denguecast-asia' &&
       github.ref == 'refs/heads/main' &&
-      github.event.before == 'a31623165cec6c39c82fdaa0edb54c8bc440a18c' &&
-      github.event.head_commit.message == 'Prepare protocol-v2 for author review with 2026 retrospective outcomes locked'
+      github.event.before == 'bd9baabb67485fe02e2eab5857976d99882ec4af' &&
+      github.event.head_commit.message == 'Record the authorised protocol-v2.1 amendment before data access'
     permissions:
       contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
-      - name: Verify v1 and create the v2 review tag only if absent
+      - name: Verify both earlier tags and create only protocol-v2.1
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           api="repos/$GITHUB_REPOSITORY/git"
           expected_v1="a31623165cec6c39c82fdaa0edb54c8bc440a18c"
-          test "$(gh api "$api/ref/tags/protocol-v1" --jq '.object.sha')" = "$expected_v1"
-          if existing=$(gh api "$api/ref/tags/protocol-v2" --jq '.object.sha' 2>/dev/null); then
+          expected_v2="6b22315ba9a4fdd79d1dd6ddc2627ec884fe91a7"
+          verify_previous_protocol_tags() {
+            test "$(gh api "$api/ref/tags/protocol-v1" --jq '.object.sha')" = "$expected_v1"
+            test "$(gh api "$api/ref/tags/protocol-v2" --jq '.object.sha')" = "$expected_v2"
+          }
+          verify_previous_protocol_tags
+          if existing=$(gh api "$api/ref/tags/protocol-v2.1" --jq '.object.sha' 2>/dev/null); then
             test "$existing" = "$GITHUB_SHA"
           else
-            gh api --method POST "$api/refs" -f ref=refs/tags/protocol-v2 -f sha="$GITHUB_SHA" --silent
+            gh api --method POST "$api/refs" -f ref=refs/tags/protocol-v2.1 -f sha="$GITHUB_SHA" --silent
           fi
-          test "$(gh api "$api/ref/tags/protocol-v2" --jq '.object.sha')" = "$GITHUB_SHA"
-          test "$(gh api "$api/ref/tags/protocol-v1" --jq '.object.sha')" = "$expected_v1"
+          test "$(gh api "$api/ref/tags/protocol-v2.1" --jq '.object.sha')" = "$GITHUB_SHA"
+          verify_previous_protocol_tags

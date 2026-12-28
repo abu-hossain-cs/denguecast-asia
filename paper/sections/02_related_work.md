@@ -12,7 +12,7 @@ Ismail and colleagues reported weekly errors across leads and examined the effec
 
 Bangladeshi studies document seasonal peaks and associations with weather [@bhowmik2023-4afdfb; @hasan2024-c29056]. One national neural forecasting study used stochastic disaggregation to represent monthly data at daily frequency [@almobin2026-0628c8]. This introduces assumptions about when cases occurred. We will retain the verified reporting frequency.
 
-Shiddik and colleagues evaluated district risk classifiers on a later year and illustrated geographic alerts [@shiddik2026-e46e78]. A classifier can rank districts well while assigning probabilities that are too extreme. Assessing changing thresholds also requires a predictive distribution. The OpenDengue study describes how cumulative reports and gaps complicate harmonisation [@clarke2024-6b159d]. Historical replay additionally requires evidence of when each observation became available.
+Shiddik and colleagues evaluated district risk classifiers on a later year and illustrated geographic alerts [@shiddik2026-e46e78]. A classifier can rank districts well while assigning probabilities that are too extreme. Assessing changing thresholds also requires a predictive distribution. The OpenDengue study describes how cumulative reports and gaps complicate harmonisation [@clarke2024-6b159d]. A historical reconstruction must identify any simulated release dates.
 
 ## Operational and probabilistic benchmarks
 
@@ -24,4 +24,4 @@ In northern Peru, Mills and colleagues evaluated ensembles on a transformed coun
 
 A Bangladesh analysis used SHAP to examine predictors in tree models [@rahman2025-e06ec2]. An international study combined attribution and perturbation with a temporal holdout [@shiddik2026-3690f9]. A later year can still contain locations represented in training. Excluding the destination from training and tuning tests a different form of generalisation.
 
-The reviewed evidence leaves open how much weather known at issue improves forecasts in these settings and whether that gain survives transfer. Our comparisons will match forecast targets and information deadlines, vary the amount of local fitting and examine whether the importance of grouped lags persists across seasons. We follow EPIFORGE in documenting targets, uncertainty and availability assumptions [@pollett2021-feb98e].
+The reviewed evidence leaves open how much weather adds under specified information cutoffs in these settings and whether that gain survives transfer. Our comparisons will match forecast targets and information deadlines, vary the amount of local fitting and examine whether the importance of grouped lags persists across seasons. We follow EPIFORGE in documenting targets, uncertainty and availability assumptions [@pollett2021-feb98e].

@@ -1,8 +1,20 @@
+# Protocol v2.1 · 29 December 2026
+
+[Single review package](reviews/PROTOCOL_V2_1.md) · [Registration guide](OSF_REGISTRATION.md) · [Live synthetic demo](https://abu-hossain-cs.github.io/denguecast-asia/)
+
+The author authorised protocol-v2.1 on 28 December 2026 before OSF submission and case access. Historical analyses using either fallback must be labelled “retrospective hindcasts using final data with simulated information cutoffs”. The primary seasonal-naive comparison remains fixed. The matched no-weather ensemble, both extra case delays and the stricter Bangladesh support check have been exercised with fictional observations. The 1,280 design rows and two prior tags are unchanged. The weekly job remains disabled. All 177 local tests passed. The public demonstration passed all five view checks at four screen widths.
+
+**Next on continuation.** OSF submission belongs to the author. Check for separately supplied official development data ending by December 2025 with source, definition, reporting delay and reuse evidence. Both countries still have zero of four verified fields. Verify geography, population vintages and the application of any fallback. Preserve the 90-day wait. Do not open mixed or protected deliveries. Bangladesh requires both history tests in both validation folds. Keep unsupported analysis exploratory and document the authorised Malaysia-only fallback if unusable. The 2026 evaluation remains sealed. The separate 2027 stream remains closed and strictly dated. No backfill.
+
+---
+
+## Earlier checkpoints
+
 # Part A complete · Official data gate closed · 28 December 2026
 
 [Single review package](reviews/PART_A.md) · [Verification record](evidence/part_a.json) · [Official requests](DATA_REQUESTS.md) · [Registration guide](OSF_REGISTRATION.md)
 
-The fresh synthetic run reproduced all eight model audit checksums, both transfer directions, sensitivity and explanation outputs, and the demonstration export. All 157 tests passed locally. The full Open-Meteo weather rebuild matched both stored regional panels. The direct CDS credential was absent. The availability rule remains a proposal. No real forecasts, frozen research models, case access, OSF or manuscript submission.
+The fresh synthetic run reproduced all eight model audit checksums, both transfer directions, sensitivity and explanation outputs, and the demonstration export. All 157 tests passed locally. The full Open-Meteo weather rebuild matched both stored regional panels. The direct CDS credential was absent. At this earlier checkpoint the availability rule was a proposal. No real forecasts, frozen research models, case access, OSF or manuscript submission.
 
 **Next on continuation.** Check for official, privately supplied development-only extracts through December 2025, plus dated source, definition, release-delay and reuse evidence. Both countries have zero of four verified fields. Never open mixed deliveries. Check the Bangladesh validation seasons and historical training errors separately. Request earlier records where possible. Record the authorised Malaysia-only fallback if Bangladesh fails. After participating countries and input vintages pass, perform cleaning, EDA, 2023–24 validation, selection, 2025 recalibration and the separate freeze. The protected 2026 test and any prospective issuance remain closed.
 

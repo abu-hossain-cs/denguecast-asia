@@ -1,0 +1,56 @@
+@page {
+  size: A4;
+  margin: 21mm 19mm 20mm;
+  @top-left {content:"DENGUECAST  /  ASIA";color:#126963;
+    font: bold 8.5pt "Liberation Sans";letter-spacing:1.15pt}
+  @top-right {content:"STUDY PROTOCOL     /     V2.1";color:#405e6d;
+    font:bold 8pt "Liberation Sans";letter-spacing:.9pt}
+  @bottom-left {content:"AUTHORISED AMENDMENT     /     28 DEC 2026";
+    font:bold 7.6pt "Liberation Sans";color:#405e6d;letter-spacing:.55pt}
+  @bottom-right {content:counter(page) "    /    " counter(pages);
+    font:bold 8.5pt "Liberation Sans";color:#116962}
+}
+body {margin:0;font:11.6pt/1.33 "Liberation Serif";color:#183240}
+.chapter {break-before:page;border-top:2.7pt solid #16786e;padding-top:13pt}
+.page1 {break-before:auto}
+h1,h2,h3,table,.page1 h2+p {font-family:"Liberation Sans"}
+h1,h2,h3 {break-after:avoid;line-height:1.15;color:#0e394b}
+h1 {font-size:26pt;letter-spacing:-.75pt;margin:0 0 7pt}
+h2 {font-size:19pt;letter-spacing:-.42pt;margin:0 0 13pt}
+.page1 h2 {font-size:14pt;color:#176d64;margin-bottom:10pt}
+h3 {font-size:12.2pt;color:#12665d;margin:12pt 0 5pt}
+p,li {margin:0 0 8pt;widows:2;orphans:2}
+ul {padding:0 0 0 16pt;margin:0}
+li::marker {color:#137168}
+strong {color:#0a4750}
+a {color:#096960;text-decoration:none}
+.page1 h2+p {padding:8pt 10pt;background:#e4f3ef;border-left:2.5pt solid #14766b;font-size:10pt}
+table {width:100%;border-collapse:collapse;table-layout:fixed;
+  font-size:9.65pt;line-height:1.26;margin:10pt 0 12pt}
+tr {break-inside:avoid}
+td,th {padding:6pt 7pt;vertical-align:top;text-align:left}
+td {border-bottom:.6pt solid #cbd9dd}
+th {background:#163f50;color:white;font-size:9.4pt}
+td:first-child {font-weight:bold;color:#13544e}
+tbody tr:nth-child(even) {background:#f1f6f6}
+td p,th p {margin:0}
+th:first-child {width:25%}
+.page2 th:first-child {width:16%}
+.page2 th:last-child {width:10%}
+.page2 td:last-child {text-align:right}
+.page11 th:first-child {width:19%}
+.page11 th:last-child {width:47%}
+.page11 table {font-size:9.4pt}
+.page1,.page5,.page6,.page7,.page10 {font-size:11.1pt;line-height:1.29}
+.page1 table,.page6 table {font-size:9.4pt}
+.page4 th:first-child {width:26%}
+.page6 td,.page7 td {padding:5pt 6pt}
+.page1 h3,.page5 h3,.page6 h3,.page7 h3,.page10 h3 {margin-top:9pt}
+code {font:9pt "Liberation Mono"}
+.page1,.page4,.page5,.page6,.page7 {font-size:10.9pt;line-height:1.24}
+.page1 p,.page4 p,.page5 p,.page6 p,.page7 p {margin-bottom:6pt}
+.page1 h1 {font-size:23pt}
+.page4 td,.page1 td,.page6 td {padding:4.5pt 6pt}
+.page6 table {font-size:9.2pt;line-height:1.21}
+.page8 {font-size:11.2pt;line-height:1.28}
+.page3 {font-size:11.3pt;line-height:1.30}

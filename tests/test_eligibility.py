@@ -26,7 +26,7 @@ def test_actual_country_registers_are_closed():
 @pytest.fixture
 def synthetic_scope(tmp_path, monkeypatch):
     project = {
-        "protocol": {"version": "protocol-v2", "approval": "approved", "stage": 7},
+        "protocol": {**SETTINGS["protocol"], "stage": 7},
         "data_gate": {
             "modelling_authorised": True,
             "participating_countries": ["MY", "BD"],
@@ -106,9 +106,28 @@ def test_two_bangladesh_history_scenarios():
             n >= 3 for n in counts
         ]
     assert not gate.meets_history_rule(2024, [2022, 2022, 2023, 2024, 2025])
-    assert gate.bangladesh_scope([2023, 2024], usable=True) == "conditional_transfer"
+    errors = {
+        (y, h, b): 30
+        for y in (2023, 2024)
+        for h in (1, 2)
+        for b in ("seasonal", "persistence", "historical")
+    }
+    assert gate.bangladesh_scope([2023, 2024], usable=True) == "exploratory"
+    assert (
+        gate.bangladesh_scope([2023, 2024], usable=True, training_errors=errors)
+        == "conditional_transfer"
+    )
+    for key in errors:
+        partial = {**errors, key: 29}
+        assert (
+            gate.bangladesh_scope([2023, 2024], usable=True, training_errors=partial)
+            == "exploratory"
+        )
     for available in ([], [2024, 2025], [2023], [2025, 2026]):
-        assert gate.bangladesh_scope(available, usable=True) == "exploratory"
+        assert (
+            gate.bangladesh_scope(available, usable=True, training_errors=errors)
+            == "exploratory"
+        )
     assert gate.bangladesh_scope([], usable=False) == "malaysia_only"
 
 

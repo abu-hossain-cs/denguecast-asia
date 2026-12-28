@@ -60,10 +60,11 @@ validation:
     - lead_time
     - brier_score
 protocol:
-  version: protocol-v2
+  version: protocol-v2.1
   approval: approved
   approved_on: 2026-12-28
-  approved_revision: "6b22315ba9a4fdd79d1dd6ddc2627ec884fe91a7"
+  approved_revision: protocol-v2.1
+  parent_revision: "6b22315ba9a4fdd79d1dd6ddc2627ec884fe91a7"
   stage: 4
   validation_years: [2023, 2024]
   # Split by target END. A full year is eligible even when its first issue is earlier.
@@ -80,6 +81,25 @@ protocol:
     2025: {target_cap: 2024-07-31, label_cutoff: 2024-10-31}
   # The final candidate bank stays fixed through recalibration and both evaluations.
   minimum_prior_seasons: 3
+  minimum_baseline_errors: 30
+  availability:
+    prefer_dated: true
+    weather_min_local_days: 7
+    case_delay: agency_documented
+    fixed_delay_only_without_vintages: true
+    label_fallback: agency_final_only_without_day_90_version
+    prospective_dated_only: true
+    extra_case_periods: [1, 2]
+    report_as: retrospective hindcasts using final data with simulated information cutoffs
+  key_secondary:
+    metric: relative_wis
+    numerator: unadjusted_weather_ensemble
+    denominator: matched_no_weather_ensemble
+    members: [glm, gam_without_cross_bases, lightgbm]
+    member_weights: equal
+    support: common_malaysian_state_weeks
+    lead_weights: equal
+    interval: paired_circular_within_year
   weekly_end: Saturday
   issue_clock: "23:59:59"
   monthly_horizons: [1, 2]

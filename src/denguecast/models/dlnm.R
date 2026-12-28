@@ -1,4 +1,4 @@
-# Synthetic harness for the protocol-v2 negative binomial distributed lag GAM.
+# Synthetic harness for the protocol-v2.1 negative binomial distributed lag GAM.
 suppressPackageStartupMessages({library(dlnm); library(mgcv)})
 set.seed(42)
 args <- commandArgs(trailingOnly = TRUE)
@@ -18,19 +18,25 @@ makebasis <- function(name) {
      argvar=list(fun="ns",knots=cuts,Boundary.knots=range(support)),
      arglag=list(fun="ns",df=ldf))
 }
-temp <- makebasis("temp")
-rain <- makebasis("rain")
+stopifnot(args[5] %in% c("weather", "matched"))
+weather <- args[5] == "weather"
 x$area <- factor(x$area,levels=unique(x$area[tr]))
-fit <- gam(y ~ area + case1 + case2 + case3 + case4 + s(phase,bs="cc",k=8) +
-             temp + rain, family=nb(link="log"),method="REML",
+form <- y ~ area + case1 + case2 + case3 + case4 + s(phase,bs="cc",k=8)
+new <- as.list(x[te,c("area","case1","case2","case3","case4","phase")])
+if (weather) {
+  temp <- makebasis("temp")
+  rain <- makebasis("rain")
+  form <- update(form, . ~ . + temp + rain)
+  new$temp <- temp[te,,drop=FALSE]
+  new$rain <- rain[te,,drop=FALSE]
+}
+fit <- gam(form, family=nb(link="log"),method="REML",
            data=x,subset=tr,knots=list(phase=c(0,1)),na.action=na.fail)
 stopifnot(isTRUE(fit$converged))
-mu <- predict(fit,newdata=list(area=x$area[te],case1=x$case1[te],case2=x$case2[te],
-     case3=x$case3[te],case4=x$case4[te],phase=x$phase[te],
-     temp=temp[te,,drop=FALSE],rain=rain[te,,drop=FALSE]),type="response")
+mu <- predict(fit,newdata=new,type="response")
 write.csv(data.frame(mu=mu,size=fit$family$getTheta(TRUE)),file.path(args[1],"prediction.csv"),
           row.names=FALSE)
-for (v in c("temp","rain")) {
+if (weather) for (v in c("temp","rain")) {
   z <- as.numeric(as.matrix(x[tr,paste0(v,"_lag",0:L)]))
   grid <- unique(as.numeric(quantile(z,seq(0.05,0.95,length.out=11))))
   cp <- if (v=="temp") crosspred(temp,fit,at=grid,cen=median(z)) else

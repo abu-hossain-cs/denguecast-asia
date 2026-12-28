@@ -1,31 +1,35 @@
 # DengueCast Asia
 
-## 1. Approved study design
+## 1. Study design and comparisons
 
-**Protocol v2 · Author approval recorded on 28 December 2026**
+**Protocol v2.1 · Authorised amendment · 28 December 2026**
 
-The primary evaluation will replay Malaysian dengue forecasts for 2026. A separate 2027 evaluation will cover forecasts actually issued and archived in time. Both evaluations remain closed. The author approved the design and Stage 4 acquisition, checks and pipeline code only. There is no permission to fit models, open 2026 outcomes or issue forecasts.
+The 2026 evaluation will reconstruct Malaysian dengue predictions retrospectively. Only forecasts issued and archived on time can enter the separate 2027 evaluation. Both streams remain closed. The author authorised this amendment before OSF registration and before any case data were opened.
 
 ### Registration disclosure
 
 **2026 outcomes already existed at registration, but the project had neither assembled nor scored them.** Earlier feasibility work inspected source structures, reporting dates and geographic keys. No case outcomes were opened during this revision. The existence of reports does not establish complete or final annual coverage.
 
-Registration here refers to this dated repository record. No external OSF registration is claimed. The [original protocol](https://github.com/abu-hossain-cs/denguecast-asia/tree/protocol-v1) remains unchanged. The last page summarises the revisions.
+Registration here means the dated repository record. OSF submission by the author is pending. Both prior tags are preserved. The [change table](reviews/PROTOCOL_V2_1.md) and Section 11 document this amendment.
 
 ### What will be estimated?
 
-The primary comparison is the ratio of mean weighted interval score (WIS) for the fixed quantile ensemble to mean WIS for seasonal naive on the same Malaysian state-week targets. We report each lead separately and give the four leads equal weight in a single prespecified summary. Ratios below one favour the ensemble. No positive result is assumed.
+**Primary comparison.** Estimate the ratio of mean weighted interval score (WIS) for the fixed quantile ensemble to mean WIS for seasonal naive on the same Malaysian state-week targets. We report each lead separately and give the four leads equal weight in a single prespecified summary. Ratios below one favour the ensemble. Use the unadjusted ensemble.
+
+**Key secondary comparison.** Divide mean WIS of the same unadjusted weather ensemble by mean WIS of an equal-weight ensemble of matched no-weather models. Use the same Malaysian state-weeks at all four leads. Average the four ratios equally and use paired block intervals. Values below one favour weather. See Sections 6–8.
+
+**Required description.** Label every analysis using either historical fallback, including mixed sources, as “retrospective hindcasts using final data with simulated information cutoffs”. Include this wording in tables, figures, exports and summaries.
 
 | Question | Prespecified comparison |
 | --- | --- |
-| RQ1 · Forecast skill | How accurate and calibrated are the count forecasts at each lead? Compare the ensemble, individual models and simple baselines. Measure the additional value of weather against a matched case-history model. |
+| RQ1 · Forecast skill | How accurate and calibrated are the count forecasts at each lead? Compare the ensemble, individual models and simple baselines. Assess the incremental value of weather with the matched ensemble. |
 | RQ2 · Transfer | On compatible monthly observations, how much skill is retained in each direction without destination fitting, after local recalibration and after local retraining? |
 | RQ3 · Warnings | Do probabilities of exceeding a historical threshold agree with event frequencies? How many episodes are detected, missed or preceded by false alarms, and with what lead? |
 | RQ4 · Interpretation | Which groups of lagged weather features are associated with forecasts? How stable are these patterns across locations, seasons and alert outcomes? This analysis is secondary. |
 
-### Stage 4 scope
+### Data access
 
-Stage 4 covers data acquisition, verification checks and pipeline code only. It excludes fitting, tuning, recalibration, scoring and deployment. The [country review](DATA_FEASIBILITY.md) and [agency requests](DATA_REQUESTS.md) describe the outstanding evidence. No change in stage releases an outcome automatically.
+Stage 4 permits acquisition, verification and pipeline code. Model tests use only fictional inputs. The [agency requests](DATA_REQUESTS.md) remain unsent. Neither real-data gate is open. The public demonstration has no live forecasting job.
 
 ## 2. Target years and forecast calendar
 
@@ -56,7 +60,7 @@ Each year supplies 208 Malaysian weekly combinations and 24 monthly combinations
 
 ### Freeze the candidate models before their first issue
 
-For a target ending on day d, freeze the scoring label at the end of d + 90 calendar days. Use the last verified version publicly available by that instant, including a final release if available. If no eligible vintage exists, record a missing label. Later revisions stay separate. The 90-day convention is a maturity rule for outcomes, independent of the verified delay for predictors.
+For a period ending on day d, wait until the end of d + 90 local calendar days. Use the latest verified version available by that deadline. Freeze it even if later revisions exist. If no such version exists, a historical analysis may use the agency’s verified final extract. Record the absent history, extract identity and actual retrieval date. Retain d + 90 as the simulated maturity date. An unverified later revision does not qualify. Leave suppressed or unresolved labels missing. For the prospective stream require dated evidence within the window.
 
 | Forecast targets | Last eligible training target | Latest training label cutoff |
 | --- | --- | --- |
@@ -65,19 +69,19 @@ For a target ending on day d, freeze the scoring label at the end of d + 90 cale
 | 2025 recalibration | 31 July 2024 | 31 October 2024 |
 | 2026 and 2027 | Reuse the 2025 candidates | No base refit |
 
-Expand from the earliest eligible history to each cap. Use complete native periods ending on or before it. Apply the maturity and publication filters to every label. Reconstruct training predictors at each historical issue. Fit any preprocessing within that training window.
+Expand from the earliest eligible history to each cap. Use complete native periods ending on or before it. Apply both caps even to final labels. Keep the label rule separate from predictor eligibility. Reconstruct training predictors at each historical issue. Fit any preprocessing within that training window.
 
-### Full validation without hindsight
+### Selection after validation
 
 The first 2025 issue is 9 November 2024. Generate and seal predictions for every prespecified candidate at each 2025 origin independently of selection. The final 2024 validation labels mature by 31 March 2025. Only then select settings using the two validation folds. Retrieve the selected candidates’ stored predictions without recomputing earlier forecasts. Do not present the selected model as operational in early 2025.
 
 ### Recalibration available at a given issue
 
-The entire 2025 target year is reserved for recalibration. At each evaluation issue, use only 2025 target labels that matured and were available by the earlier of the preceding day and 31 March 2026. Subtract 90 days from that cutoff and round down to the last closed native period. This rule applies to both interval adjustment and the transfer intercept and slope. Freeze the sequence of adjustments before any 2026 evaluation. No 2026 or 2027 labels enter it.
+The entire 2025 target year is reserved for recalibration. At each evaluation issue, use only 2025 target labels eligible under the above rule by the earlier of the preceding day and 31 March 2026. Subtract 90 days from that cutoff and round down to the last closed native period. This rule applies to both interval adjustment and the transfer intercept and slope. Freeze the sequence of adjustments before any 2026 evaluation. No 2026 or 2027 labels enter it.
 
 **Example.** The eight-week forecast for 3 January 2026 was due 8 November 2025. Its cutoff is 7 November, so the last eligible 2025 target Saturday is 9 August. The two-month January forecast was due 30 November, with a last eligible target of 31 August. Never apply December labels retroactively.
 
-### Planned limitation · age of the training data
+### Age of the training data
 
 The base models for 2026 and 2027 will use only targets ending on or before **31 July 2024**. Seasonal patterns, care seeking or reporting practices may have changed since then. Recent predictors and the separate 2025 adjustments do not retrain the base models. Interpret performance as that of a fixed historical model, with a longer gap in 2027.
 
@@ -94,21 +98,25 @@ The [Malaysia](../config/malaysia.yaml) and [Bangladesh](../config/bangladesh.ya
 | Reporting delay | Time from period end to usable publication, with verified individual vintages or a documented delay rule. Specify revisions and time zones. |
 | Reuse permission | Explicit terms for analysis, attribution, derived results, public display, retention and redistribution. Respect every restriction. |
 
-No fitting, including tuning or fitting a recalibration map, may occur until all four checks pass in every participating country. The [fitting guard](../src/denguecast/eligibility.py) also requires verified country status, protocol approval, a stage beyond 4 and explicit modelling permission. A documented Malaysia-only decision must precede any removal of Bangladesh from the gate. Malaysia must still pass every check.
+No real-data fitting, including tuning or recalibration, may occur until all four checks pass in every participating country. The [fitting guard](../src/denguecast/eligibility.py) also requires verified country status, protocol approval, a stage beyond 4 and explicit modelling permission. A documented Malaysia-only decision must precede any removal of Bangladesh from the gate. Malaysia must still pass every check.
 
 ### Bangladesh and the three prior seasons
 
-For each division, calendar month and issue date, require three distinct earlier years with that same month and a verified, released observation. The table shows maximum support if history is continuous from the stated starting year. These are calendar scenarios, not verified coverage.
+For each division, calendar month and issue date, require three distinct earlier years with that same month and a verified observation eligible under Section 5. The table shows maximum support if history is continuous from the stated starting year. These are calendar scenarios, not verified coverage.
 
 | Target | Verified from 2020 | Only verified from 2022 |
 | --- | --- | --- |
-| 2023 validation | 2020–22 · 3 · eligible | 2022 · 1 · fails |
-| 2024 validation | 2020–23 · 4 · eligible | 2022–23 · 2 · fails |
-| 2025 recalibration | 2020–24 · 5 · eligible | 2022–24 · 3 · eligible |
-| 2026 retrospective | 2020–25 · 6 · eligible | 2022–25 · 4 · eligible |
+| 2023 validation | 2020–22 · 3 · slot only | 2022 · 1 · fails |
+| 2024 validation | 2020–23 · 4 · slot only | 2022–23 · 2 · fails |
+| 2025 recalibration | 2020–24 · 5 · slot only | 2022–24 · 3 · slot only |
+| 2026 retrospective | 2020–25 · 6 · slot only | 2022–25 · 4 · slot only |
 | 2027 prospective | 2020–26 · 7 · conditional | 2022–26 · 5 · conditional |
 
-While 2026 is sealed, the 2027 maxima fall to six and four. Missing or late releases reduce support further. Without both evaluable validation folds, Bangladesh stays exploratory. Later years cannot replace validation. If unusable, use the documented Malaysia-only fallback.
+While 2026 is sealed, the 2027 maxima fall to six and four. Missing or late releases reduce support. These counts assess seasonal slots only.
+
+**Separate error requirement.** Each baseline needs 30 eligible training errors per country, resolution and lead. Each historical origin also needs three prior matched seasons. With history starting in 2020, zero training months through July 2022 meet that rule. A complete 2019 start with eight divisions gives at most 56 errors for the first fold. Check observed support separately.
+
+If either rule fails in either validation fold, Bangladesh stays exploratory. Later years cannot replace validation. If unusable, document the Malaysia-only fallback.
 
 ## 5. Data and forecast-time inputs
 
@@ -122,13 +130,15 @@ Both reported counts and admissions can be affected by reporting practice. They 
 
 ### Reconstruct the issue snapshot
 
-Retain source URL, retrieval timestamp, checksum, licence, geographic crosswalk, period bounds, first publication and each subsequent revision. Use the latest version actually available by the issue instant. A case observation must also end by the issue time minus its documented delay. Enforce the stricter constraint. Do not infer first availability from a later download. Assumed delays may be explored only after the primary source and delay gate passes.
+Record source, retrieval date, checksum, licence, crosswalk, period, zone, actual publication, revisions and effective dates. Use the latest dated vintage eligible by issue. Enforce the later of release and the applicable delay. A late release is evidence of a delay. Never replace it with an earlier simulated release.
+
+Only for retrospective periods with **no dated vintage history**, record the reason, final source, delay evidence and simulated cutoff. Admit weather seven local calendar days after the complete period ends. Admit cases only after the agency’s documented delay. Never shorten either delay. Honour longer known delays. Withhold unsupported cells. Keep population and geography dated. The 2027 stream requires dated evidence even for issues scheduled in 2026.
 
 ### Constructing inputs
 
-- **Cases.** Use four consecutive lags ending at the latest eligible case period, their two- and four-period rolling means, the latest lag’s age and seasonal terms. Preserve missing periods. Do not compress the time axis or treat missing as zero. Use only covariates and labels available at their respective historical origins.
-- **Weather.** Temperature mean, minimum and maximum, rainfall totals and relative humidity derived from temperature and dewpoint. Aggregate hourly or daily observations to native periods with dated population weights. ERA5 is the planned primary source, conditional on access and availability histories. A final reanalysis cannot be assumed available in real time.
-- **Lag windows.** Lag zero denotes the just-completed period if released. Weekly groups span lags 1–4, 5–8 and 9–12. Monthly groups use months 1, 2 and 3 separately. Sum rainfall and average the other summaries. End each window at its specified lag. If lag zero is unavailable, align the distributed lag basis to the most recent released period and log its age. Apply this shift to all its lags. No future weather or case observations enter any feature.
+- **Cases.** Use the four consecutive counts ending at the latest eligible period, their two- and four-period means, the latest count’s age and seasonal terms. Preserve gaps. Never substitute zero or use the scoring label as a predictor.
+- **Weather.** Aggregate ERA5 mean, minimum and maximum temperature, total rain and relative humidity derived from temperature and dewpoint to native periods using dated population weights. Apply the rule above to every required hour.
+- **Lag windows.** Anchor lag zero at the latest eligible complete period. Shift all lags together and log age. Weekly groups cover lags 1–4, 5–8 and 9–12. Keep monthly lags 1, 2 and 3 separate. Sum rainfall and average other measures.
 - **Geography.** Within a country allow training-only area effects. For transfer remove area identifiers and encode season using sine and cosine. Use only variables defined consistently in both countries.
 
 ### Eligibility and quality control
@@ -145,8 +155,8 @@ All models predict 23 nonnegative count quantiles, separately by horizon. Use pr
 
 | Family | Specification and search grid |
 | --- | --- |
-| Seasonal naive | The most recent released observation for the same area and target week or month in a prior year. This is the WIS reference. |
-| Persistence and historical mean | Use the most recent released count, or the mean of all eligible prior values for that seasonal slot. |
+| Seasonal naive | The most recent eligible observation for the same area and target week or month in a prior year. This is the WIS reference. |
+| Persistence and historical mean | Use the most recent eligible count, or the mean of all eligible prior values for that seasonal slot. |
 | Negative binomial GLM | Log link, fitted overdispersion, area effects, log(1 + cases) lags and seasonal harmonics. Search 1 or 2 harmonic pairs and 2 or 4 case lags. Compare with and without climate summaries. |
 | Distributed lag nonlinear model | Negative binomial GAM with temperature and rain cross-bases. Weekly lags 0–12 or monthly lags 0–3, restricted to available values. Natural cubic exposure basis with 3 or 4 degrees of freedom and lag basis with 2 or 3. Fit smoothing by REML within training using dlnm and mgcv. |
 | Pooled LightGBM | Direct quantile loss for each horizon and level. Search leaves 7 or 15, learning rate 0.03 or 0.07, trees 150 or 300 and minimum leaf size 20 or 50. Full rows and columns. L2 penalty 1. Identical grid without weather. |
@@ -154,9 +164,13 @@ All models predict 23 nonnegative count quantiles, separately by horizon. Use pr
 
 For the simple baselines, add empirical training-only quantiles of signed errors to the point predictor. Generate these errors at historical pseudo-origins using the same availability rule, pooled by country, resolution, lead and baseline. Require 30 errors. Count models use the fitted negative binomial predictive distribution. Learn spline knots at evenly spaced empirical training quantiles.
 
-### Choosing settings and the deployment candidate
+### Matched no-weather ensemble
 
-Use only the 2023 and 2024 validation folds. Minimise their equally weighted mean relative WIS for each model and lead on shared targets. Break exact ties by the listed grid order. For weather ablation compare matched settings with and without weather from the prespecified grid. Also report the independently tuned version. If a model fails to fit or misses a required forecast, report the failure and withhold its deployment. If source data invalidate a date for all models, record the common gap.
+Refit on exactly the same rows and dates. Keep the weather-selected GLM and LightGBM settings and drop every weather field, including weather age. For the distributed lag member remove both temperature and rain cross-bases. Refit the log-link negative binomial GAM with area effects, four log(1 + count) lags and the same cyclic seasonal smooth (basis size 8). Re-estimate dispersion and smoothing by REML. No lag basis remains to tune. Average the three matched quantiles equally. Require all members.
+
+### Choosing settings
+
+Use only the 2023 and 2024 validation folds. Minimise their equally weighted mean relative WIS for each model and lead on shared targets. Break exact ties by the listed grid order. Separately report independently tuned GLM and tree ablations as exploratory checks. If a model fails to fit or misses a required forecast, report the failure and withhold its deployment. If source data invalidate a date for all models, record the common gap.
 
 Choose the lowest validation score per lead among the distributed lag model, LightGBM and ensemble. If LightGBM does not beat the distributed lag model, exclude it as a standalone choice. Break ties in favour of the distributed lag model, then the ensemble. If no candidate beats seasonal naive, retain it as the reference and withhold a superiority claim.
 
@@ -167,6 +181,8 @@ Choose the lowest validation score per lead among the distributed lag model, Lig
 For a central interval with lower and upper quantiles L and U and excluded probability a, interval score is its width plus 2/a times the distance of the observed count y outside the interval. This distance is zero inside. With median m and eleven central intervals, compute WIS as (0.5 × |y − m| + sum of a/2 times each interval score) / 11.5. Use the [scoring paper](https://doi.org/10.1371/journal.pcbi.1008618) and its [correction](https://doi.org/10.1371/journal.pcbi.1010592).
 
 For each task and lead divide the model’s mean WIS by the reference mean WIS on identical area-target pairs. Weight eligible pairs equally. Do not average pointwise ratios. If the denominator is zero, show raw scores and the paired difference, and leave the ratio undefined. Do not pool weekly and monthly scores. Show median MAE, dispersion, underprediction, overprediction, inclusive coverage and mean width at 50% and 90%.
+
+For the key secondary ratio, intersect paired state-weeks across leads 1, 2, 4 and 8. Record losses. Compute each ratio of means before averaging the four ratios. Apply the same weights inside every paired draw (Section 8). Give validation years equal weight. This contrast cannot change primary selection.
 
 ### When to recalibrate
 
@@ -234,37 +250,38 @@ The [guard](../src/denguecast/holdout.py) checks inclusive observation dates bef
 
 A single Stage 11 replay requires author approval, verified evidence, frozen code and models, passing leakage tests, a recorded release and the author’s explicit **UNLOCK TEST** instruction. The environment flag `UNLOCK_TEST=1` alone grants no access. The evaluation runner must reserve its one run before reading, log the release, and prevent repeat scoring. This revision supplies the access guard only.
 
-The last monthly 2026 label matures on 31 March 2027. Wait for complete, verified releases before running the full-year comparison. During the authorised replay, process issues in order. Earlier reports may update predictors only after their historical release. They cannot update fitted models, tune settings or change adjustments. Report every excluded pair and any deviation.
+The last monthly 2026 label matures on 31 March 2027. Wait for complete, verified releases before running the full-year comparison. During the authorised replay, process issues in order. Earlier periods may update predictors only when eligible under Section 5. They cannot update fitted models, tune settings or change adjustments. Report every excluded pair and any deviation.
 
 ### Prospective evaluation · 1 January–31 December 2027
 
-The retrospective release cannot open the 2027 stream. Separate prospective authorisation, an approved live pipeline and an immutable issue-time archive are required. Store the issue time, forecast quantiles and alert probabilities, inputs and version hashes before the target begins. Verify eligibility before outcome linkage. Do not replace a forecast after its deadline.
+The retrospective release cannot open the 2027 stream. Require separate prospective authorisation, a verified pipeline, dated input and label evidence and an immutable issue archive. Neither fallback applies. Store the issue time, forecast quantiles and alert probabilities, inputs and version hashes before the target begins. Verify eligibility before outcome linkage. Do not replace a forecast after its deadline.
 
 The earliest scheduled 2027 issues were 7 November 2026 weekly and 30 November 2026 monthly. Count expired or unissued origins as missed opportunities. Never backfill them. Skip any issue requiring access to still-sealed 2026 inputs. Report actual start date, scheduled and issued counts, missing reasons and the share eligible for prospective analysis. If no forecasts qualify, report the evaluation as unavailable.
+
+### Revision bias
+
+Final surveillance counts can include late reports, corrections or reclassifications. Simulating delays cannot reconstruct the earlier values. Final ERA5 can differ from [preliminary ERA5T](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=overview). Either revision can change apparent skill in either direction. Report the fractions of dated and simulated inputs and final labels by source and fold. The extra-delay checks address timing only.
 
 ### Reproducibility and permissions
 
 Log the source versions, code revision, environment, seeds, parameters and run identifiers. Retain all results, including null findings. Report according to [EPIFORGE](https://doi.org/10.1371/journal.pmed.1003793). Record any scientific amendment before outcome access. The author will submit the protocol and calendar with the registration disclosure. No OSF submission is claimed here.
 
-## 11. Changes from protocol v1
+## 11. Changes from v2 to v2.1
 
-**Approved on 28 December 2026.** This copy records approval and explains the July 2024 training limitation. The [tagged design](https://github.com/abu-hossain-cs/denguecast-asia/tree/protocol-v2) and forecast calendar are unchanged.
+The author authorised this amendment on 28 December 2026, before OSF submission and before any case outcomes were opened. The original [v1](https://github.com/abu-hossain-cs/denguecast-asia/tree/protocol-v1) and [v2](https://github.com/abu-hossain-cs/denguecast-asia/tree/protocol-v2) records remain fixed.
 
-| Decision | Protocol v1 | Approved protocol v2 |
+| Decision | Protocol v2 | Protocol v2.1 |
 | --- | --- | --- |
-| Validation | 2023, 2024 and Jan–Sep 2025 | Full 2023 and 2024 only. Equal fold weights. Selection closes 31 March 2025. |
-| Recalibration | Jan–Sep 2026 | Full 2025. Use only mature 2025 pairs at each issue. The last labels mature 31 March 2026. |
-| Primary test | 2027 | Full 2026, retrospective and locked. Outcomes already existed at registration but were never assembled or scored. |
-| Prospective tracking | No separate stream | 2027 is secondary. Count archived forecasts issued by their deadlines. No backfill. |
-| Base fits | September caps through 2025 | July 2022, 2023 and 2024 caps with October label cutoffs. The final candidates stay fixed. |
-| Timing | Gaps in two years | All target months retained. Wait 90 days for labels. Store predictions independently of selection. |
-| Calendar | 1,152 combinations | 1,280 combinations with issue, fit, selection, adjustment and maturity dates. |
-| Bangladesh | History rule stated | Both folds need three prior matching seasons. History starting in 2022 fails both. Keep exploratory or adopt Malaysia-only scope. |
-| Data clearance | Conditional country units | Require evidence of source, definition, delay and reuse for every participating country before fitting. No models in Stage 4. |
-| Uncertainty | Three-fold season bootstrap | Paired blocks within each year, eight weeks or two months. No season-level inference from two years. |
-| Access | 2027 locked | 2026 protected separately. Its release cannot open mixed files or the prospective stream. |
-| Agency requests | Drafts with blanks | Two unsent institutional emails request development records through 2025 and metadata only thereafter. |
+| Historical predictors | Require actual availability. Delay assumptions are sensitivity checks. | Prefer dated records. Only if absent, use documented final data with seven local days for weather or the agency delay for cases. Enforce longer known delays. |
+| Labels | Missing without a version available by day 90. | Use the agency’s final extract only if no in-window version exists. Keep day 90 and every fit and adjustment cutoff. |
+| Interpretation | Retrospective replay. | Use “retrospective hindcasts using final data with simulated information cutoffs” wherever a fallback contributes. |
+| Limitations | Model age and eligibility. | Also discuss revision bias and final ERA5 versus preliminary ERA5T. Retain one and two extra periods of case delay. |
+| Primary comparison | Unadjusted ensemble versus seasonal naive. | Unchanged, with equal weights on the four Malaysian weekly leads. |
+| Key secondary | Matched weather checks by model. | Compare the weather and matched no-weather ensembles by relative WIS on common state-weeks. Equal thirds within ensembles, equal leads and paired date blocks. |
+| Distributed lag comparator | No explicit matched member. | Refit the same negative binomial GAM without either weather cross-basis. Keep area, case lags and cyclic seasonality. |
+| History | Three earlier matched seasons and 30 training errors. | Both remain binding. Check both folds. Bangladesh stays exploratory if either fails. |
+| Evaluation | 2026 locked, 2027 prospective. | Same dates and locks. Dated evidence remains mandatory for 2027. No backfill. |
 
-### Approved scope
+### What remains fixed
 
-The approved design is a Malaysian state-week analysis, with international comparisons conditional on compatible outcomes and both eligible validation folds. If Bangladesh lacks the required history, retain its exploratory status and make no confirmatory transfer claim. See the [decision log](DECISIONS.md) and [historical review](reviews/STAGE_3_V2.md).
+The calendar still contains 1,280 design rows. Validation uses 2023 and 2024, recalibration uses 2025 and the base training cap remains 31 July 2024. Nothing in this amendment releases case data or authorises a live issue. See the [decision record](DECISIONS.md) and the [previous change table](reviews/STAGE_3_V2.md).

@@ -12,6 +12,7 @@ import pandas as pd
 from denguecast.origins import DAY, month_end
 from denguecast.process.climate import periods
 from denguecast.process.synthetic import LABEL
+from denguecast.vintages import Final, label, predictor
 
 VARIABLES = ("temp", "minimum", "maximum", "rain", "humidity")
 LIMIT = date(2025, 12, 31)
@@ -46,6 +47,33 @@ class Entry:
     population: int
     pop_date: date
 
+    final_cases: Final | None = None
+    final_weather: Final | None = None
+    weather_versions: tuple = ()
+
+    def version(self, kind, issue, target, delay):
+        if kind == "cases":
+            return predictor(
+                kind,
+                self.end,
+                self.versions,
+                issue,
+                target=target,
+                agency_days=delay,
+                final=self.final_cases,
+            )
+        versions = self.weather_versions or (
+            ((self.published, self.weather),) if self.published else ()
+        )
+        return predictor(
+            kind, self.end, versions, issue, target=target, final=self.final_weather
+        )
+
+    def outcome(self, cutoff, *, target):
+        return label(
+            self.end, self.versions, cutoff, target=target, agency_final=self.final_cases
+        )
+
     def count(self, asof):
         return next((value for d, value in reversed(self.versions) if d <= asof), None)
 
@@ -59,7 +87,7 @@ def issue_for(end, unit, lead):
 
 
 def eligible_weather(end, first_release, *, proof: bool):
-    """Proposed conservative rule. Inputs are local dates for a verified version."""
+    """Dated weather rule. Inputs are local dates for a verified version."""
     if not proof or type(first_release) is not date or first_release < end:
         return None
     return max(end + 7 * DAY, first_release + DAY)
@@ -103,9 +131,20 @@ class Panel:
                 or (e.published and e.published < e.end)
             ):
                 raise Gap("Invalid weather, release or population")
+            if e.final_cases is not None:
+                v = e.final_cases.value
+                if type(v) is not int or v < 0:
+                    raise Gap("Invalid final count")
+            if e.weather_versions and e.published:
+                raise Gap("Supply either a dated series or a single weather release")
+            for _, w in e.weather_versions:
+                if len(w) != 5:
+                    raise Gap("Invalid weather version")
+            if e.final_weather and len(e.final_weather.value) != 5:
+                raise Gap("Invalid final weather")
             self.history[e.slot].append(e)
 
-    def snapshot(self, index, lead, *, extra=0, exclude=(), sigma=2.0):
+    def snapshot(self, index, lead, *, extra=0, exclude=(), sigma=2.0, audit=None):
         target = self.entries[index]
         end = target.end
         issue = issue_for(end, self.unit, lead)
@@ -113,13 +152,25 @@ class Panel:
             raise ValueError("Invalid sensitivity or protected observation")
         if target.pop_date > issue:
             raise Gap("Population unavailable")
-        last = bisect_right(self.ends, issue - self.delay * DAY) - 1 - extra
+
+        def choose(r, kind):
+            return r.version(kind, issue, end, self.delay)
+
+        def resolve(r, kind):
+            record = choose(r, kind)
+            if record is None:
+                return None
+            if audit is not None:
+                audit[(self.area, end, lead, kind, r.end)] = record
+            return record.value
+
+        last = bisect_right(self.ends, issue - self.delay * DAY) - 1
         wlast = bisect_right(self.ends, issue) - 1
-        while last >= 0 and not any(d <= issue for d, _ in self.entries[last].versions):
+        while last >= 0 and choose(self.entries[last], "cases") is None:
             last -= 1
-        while wlast >= 0 and (
-            not self.entries[wlast].published or self.entries[wlast].published > issue
-        ):
+        # Stress from the observed eligible endpoint, including late publications.
+        last -= extra
+        while wlast >= 0 and choose(self.entries[wlast], "weather") is None:
             wlast -= 1
         span = 12 if self.unit == "week" else 3
         if last < 3 or wlast < span:
@@ -131,16 +182,15 @@ class Panel:
             for r in recent + window
         ):
             raise Gap("Excluded lag window")
-        if any(r.pop_date > issue for r in recent) or any(
-            not r.published or r.published > issue for r in window
-        ):
+        if any(r.pop_date > issue for r in recent + window):
             raise Gap("Unreleased window")
-        counts = [r.count(issue) for r in recent]
-        weather = np.array([r.weather for r in window], dtype=float)
-        if None in counts or not np.isfinite(weather).all():
+        counts = [resolve(r, "cases") for r in recent]
+        weather = [resolve(r, "weather") for r in window]
+        if None in counts or any(v is None for v in weather) or not np.isfinite(weather).all():
             raise Gap("Missing interior value")
+        weather = np.asarray(weather, dtype=float)
         prior = {
-            r.end.year: r.count(issue)
+            r.end.year: resolve(r, "cases")
             for r in self.history[target.slot]
             if r.end.year < end.year and r.end.year not in exclude and r.end <= recent[0].end
         }
@@ -244,10 +294,12 @@ def assemble(country, unit, lead, *, areas=6, land=False, **options):
                     raise Gap("Excluded season")
                 row = panel.snapshot(index, lead, **options)
                 maturity = e.end + 90 * DAY
-                y = e.count(maturity)
-                if y is None:
+                outcome = e.outcome(maturity, target=e.end)
+                if outcome is None or outcome.value is None:
                     raise Gap("No mature vintage")
-                rows.append(dict(row, y=y, mature=maturity))
+                if options.get("audit") is not None:
+                    options["audit"][(panel.area, e.end, lead, "label", e.end)] = outcome
+                rows.append(dict(row, y=outcome.value, mature=maturity))
             except Gap as exc:
                 loss.append((country, unit, lead, panel.area, e.end, str(exc)))
     df = pd.DataFrame(rows)

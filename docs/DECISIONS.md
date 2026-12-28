@@ -1,7 +1,6 @@
 # Decisions
 
-All dates use Malaysia time. Entries describe software setup and the existing
-research plan. The researcher has not approved a study protocol or a data source.
+All dates use Malaysia time. Entries preserve the decision at the time it was made. The current design is the [authorised protocol-v2.1 amendment](PROTOCOL.md). Both surveillance gates remain closed. See the [amendment review](reviews/PROTOCOL_V2_1.md).
 
 | Date | Decision | Reason | Evidence |
 | --- | --- | --- | --- |
@@ -142,3 +141,24 @@ Use an independent archive check to detect incorrect selections that still have 
 ### Part A verification complete · 28 December 2026
 
 Retain the earlier receipt at Git revision 5baf44d and update the current receipt with the rerun revision and reconstruction counts. The previous and new receipts agree on every recorded checksum, including the full bidirectional transfer exercise. The registered design, both tags, approval flags, issued forecast count and release status remain unchanged. Stop at the official data gate because the required evidence has not been supplied. Missing data do not establish that a country failed its verified checks.
+
+### Authorised protocol-v2.1 amendment · 28 December 2026
+
+The author explicitly authorised the seven-part amendment before OSF registration and before opening case data. Preserve protocol-v1 at `a31623165cec6c39c82fdaa0edb54c8bc440a18c` and protocol-v2 at `6b22315ba9a4fdd79d1dd6ddc2627ec884fe91a7`. The amendment replaces the proposed availability rule for historical work. It grants no case access, test release or prospective issuance.
+
+| Decision | Reason and safeguard |
+| --- | --- |
+| Prefer each eligible dated vintage and enforce both release and delay. Permit documented fixed delays only if there is no dated history. | Some final archives lack earlier snapshots. Preserve known late releases, date-only next-day treatment and missing or suppressed records. Use seven local days for weather and the agency’s documented delay for cases. Never shorten either or substitute one for the other. Keep population and boundaries dated. |
+| Freeze the latest available day-90 version. Otherwise allow only a verified agency final label in historical work. | Distinguish label maturity from input availability. Keep the 90-day wait, fit caps, label cutoffs and recalibration sequence. A final label never licenses a feature. Retain the source evidence separately from the simulated date. |
+| Use “retrospective hindcasts using final data with simulated information cutoffs” for affected analyses, including mixed histories. | Final case revisions and changes between preliminary ERA5T and final ERA5 can bias apparent skill in either direction. Count fallback use and repeat checks with one and two extra native reporting periods. No fallback is permitted for 2027, even at an issue dated 2026. |
+| Retain the primary relative WIS against seasonal naive. Add one key secondary relative WIS against the equal-weight ensemble of matched no-weather models. | Test incremental weather information while keeping the non-weather model structure fixed. Use the intersection of Malaysian state-weeks across all four leads. Form ratios of means for each lead before equal averaging. Recompute the statistic within paired eight-week block draws. Preserve zero-denominator suppression and the original primary comparison. |
+| Refit without weather on the same rows and settings. | Remove temperature and rain cross-bases entirely from the distributed lag model. Retain area effects, four transformed case lags, cyclic seasonality, log link and negative binomial family. Re-estimate smoothing and dispersion by REML. Match GLM and tree settings and remove weather age. Independently tuned alternatives stay exploratory. |
+| Require both earlier-season support and 30 training errors for each baseline, lead and validation fold. | Passing a target slot alone cannot establish historical error support. Bangladesh remains exploratory when either requirement fails. Only a documented finding of unusable data triggers the Malaysia-only fallback. |
+
+### Implementation and release checks · 29 December 2026
+
+- Keep the calendar byte-identical. No issue, fitting, label maturity, adjustment or evaluation dates changed. Rebuild the [registration PDF](PROTOCOL.pdf) and [draft manuscript](../paper/Manuscript.pdf), update the [OSF text](OSF_REGISTRATION.md) and record [SHA-256 fingerprints](FINGERPRINTS.sha256). Keep earlier log entries as history.
+- Keep release metadata outside model features so availability methods and label provenance cannot leak into the design matrix. Verify existing synthetic inputs and selected weather predictions against the earlier bank. Fit the matched GAM separately, keep 2025 predictions unscored and repeat both longer-delay checks without retuning. Record only software checks in the review.
+- Publish the [fictional dashboard](https://abu-hossain-cs.github.io/denguecast-asia/) from a separate five-file GitHub Pages branch. The four public assets match the demo directory byte for byte. The fifth file disables Jekyll. The permanent banner and disabled weekly job prevent a simulated display from being mistaken for a live service.
+- Restrict creation of the new tag to the tested amendment push on main. Verify the two fixed tag IDs before and after creating the new reference and refuse replacement. No OSF, DOI, paper or real forecast submission is authorised here.
+- The phone-width check exposed a partially visible navigation tab and an unsupported arrow glyph. Fit all five navigation labels at 320 pixels and use an inline vector icon. Recheck the published files at four widths. The fictional JSON remains unchanged.

@@ -1,6 +1,6 @@
 # Manuscript for author review
 
-[Manuscript.pdf](Manuscript.pdf) contains the approved study design expressed as planned methods. The public-facing demonstration has no role in scientific inference. Four sections are intentionally blank. The [reporting checklist](EPIFORGE.md) distinguishes drafted items from items that still require evidence.
+[Manuscript.pdf](Manuscript.pdf) contains the protocol-v2.1 study design expressed as planned methods. The public-facing demonstration has no role in scientific inference. Four sections are intentionally blank. The [reporting checklist](EPIFORGE.md) distinguishes drafted items from items that still require evidence.
 
 | Pages | Material |
 | --- | --- |

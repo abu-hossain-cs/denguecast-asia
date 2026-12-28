@@ -1,15 +1,17 @@
 # denguecast-asia
 Probabilistic climate-informed dengue early warning for Malaysia and Bangladesh
 
-**Part A · 28 December 2026 · Synthetic checks passed · Official data pending**
+**Protocol v2.1 · 29 December 2026 · Official data pending**
 
-[Review package](docs/reviews/PART_A.md) · [Manuscript.pdf](paper/Manuscript.pdf) · [Reproduce the synthetic run](docs/SYNTHETIC_RUN.md) · [Weather archive](data/geography/README.md) · [OSF guide](docs/OSF_REGISTRATION.md)
+[Amendment and review package](docs/reviews/PROTOCOL_V2_1.md) · [Part A](docs/reviews/PART_A.md) · [Manuscript.pdf](paper/Manuscript.pdf) · [Reproduce the synthetic run](docs/SYNTHETIC_RUN.md) · [Weather archive](data/geography/README.md) · [OSF guide](docs/OSF_REGISTRATION.md)
 
-The [protocol-v2 tag](https://github.com/abu-hossain-cs/denguecast-asia/tree/protocol-v2) preserves the design approved by the author. The standing authorisation covers synthetic model tests. The [demonstration](site/demo/) uses only fictional areas and observations. No operational job runs. Both real surveillance gates are closed.
+The author authorised [protocol-v2.1](https://github.com/abu-hossain-cs/denguecast-asia/tree/protocol-v2.1) before OSF registration and case access. [Protocol v2](https://github.com/abu-hossain-cs/denguecast-asia/tree/protocol-v2) is preserved. The standing authorisation covers synthetic model tests. The [GitHub Pages demonstration](https://abu-hossain-cs.github.io/denguecast-asia/) uses only fictional areas and observations. No operational job runs. Both real surveillance gates are closed.
 
 [Historical change table](docs/reviews/STAGE_3_V2.md) · [Protocol](docs/PROTOCOL.md) · [PDF](docs/PROTOCOL.pdf) · [Forecast dates](docs/forecast_origins.csv) · [Preserved v1](https://github.com/abu-hossain-cs/denguecast-asia/tree/protocol-v1)
 
 Full 2023 and 2024 are for validation. Full 2025 is reserved for recalibration. The 2026 retrospective test is locked. The 2027 prospective evaluation will accept only forecasts archived by their issue dates. Neither country is cleared for modelling.
+
+When a historical fallback contributes, label the work “retrospective hindcasts using final data with simulated information cutoffs”. Prefer dated evidence. Keep the seven-local-day weather minimum and the agency case delay. The 2027 stream requires dated evidence throughout. The primary WIS reference remains seasonal naive. The key secondary reference is the matched no-weather ensemble.
 
 **Stage 2 · PASS (AI) — awaiting author review**
 

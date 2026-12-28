@@ -5,6 +5,7 @@ from datetime import date
 
 import numpy as np
 
+from denguecast.eligibility import MINIMUM_BASELINE_ERRORS, MINIMUM_PRIOR_SEASONS
 from denguecast.evaluate.scores import Q, repair, wis
 from denguecast.features.asof import fictional, issue_for
 from denguecast.origins import DAY
@@ -29,7 +30,9 @@ def folds(df):
     if any(
         r.issue != issue_for(r.end, r.unit, r.lead)
         or r.mature != r.end + 90 * DAY
-        or max(r.case_end, r.weather_end) > r.issue
+        or r.history_n < MINIMUM_PRIOR_SEASONS
+        or r.weather_end + 7 * DAY > r.issue
+        or r.case_end > r.issue
         for r in df.itertuples()
     ):
         raise ValueError("Inconsistent snapshot clocks")
@@ -49,7 +52,7 @@ def reference(train, held, model):
     if model not in BASE or train.mature.max() >= held.issue.min():
         raise ValueError("Unsafe split")
     err = train.y.to_numpy() - train[model].to_numpy()
-    if len(err) < 30:
+    if len(err) < MINIMUM_BASELINE_ERRORS:
         raise ValueError("Need 30 training errors")
     return repair(held[model].to_numpy()[:, None] + np.quantile(err, Q)[None, :])[0]
 

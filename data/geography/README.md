@@ -52,9 +52,11 @@ We verified the 27 sampled Open-Meteo objects against the archived versions and 
 
 The 95,760 grid comparisons and 864 area comparisons describe the same weather observations at different spatial scales. These checks cannot support an inference about performance at extreme rainfall, live release timing, a direct authenticated CDS download or any association with dengue. The [reproduction script](../../src/denguecast/ingest/bulk_check.py) checks source identities before writing statistics. It does not access surveillance data.
 
-## Proposed issue-time rule, pending scientific review
+## Protocol v2.1 availability
 
-[ERA5T can arrive after about five days and change at final release](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=overview). For each complete native period require a timestamped immutable snapshot of every input, including population and boundaries. For weather, admit the period at the later of seven calendar days after its end and the day after the latest verified publication of its required hours, in local time. Preserve all revisions. Use the most recent eligible vintage, shift the entire distributed lag window together and record age. If there is no dated evidence, withhold the window. Never assign a seven-day release retrospectively to a final reanalysis. This is a proposed rule, exercised only on fictional data.
+[ERA5T can change before final release](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=overview). Preserve all revisions. Require dated population and geography. Prefer the latest verified weather vintage available at issue, subject to a minimum of seven local calendar days after the complete period ends. A date-only publication is usable the next local day. Honour later dates. Shift the full distributed lag window together and log age.
+
+Where historical weather vintages do not exist, retain the source, evidence of absence and the seven-day simulation record separately from the original release fields. Never fabricate publication dates in the archive. Describe affected analyses as “retrospective hindcasts using final data with simulated information cutoffs”. Final ERA5 may differ from preliminary ERA5T. For 2027 withhold any input lacking dated evidence. The current archived weights and boundaries still require independent eligibility checks.
 
 ## Rebuild from the repository root
 

@@ -2,7 +2,7 @@
 
 ## Study status and registration
 
-The author approved [protocol v2](https://github.com/abu-hossain-cs/denguecast-asia/tree/protocol-v2) on 28 December 2026. Registration in this draft refers to the dated repository record. OSF submission by the author remains pending. We have used synthetic observations to exercise the software. No real surveillance series has been fitted or evaluated.
+The author authorised [protocol v2.1](https://github.com/abu-hossain-cs/denguecast-asia/tree/protocol-v2.1) on 28 December 2026 before external registration or case access. Registration in this draft refers to the dated repository record. OSF submission by the author remains pending. We have used synthetic observations to exercise the software. No real surveillance series has been fitted or evaluated.
 
 The retrospective evaluation requires a frozen analysis, complete mature labels and separate release authority. The final monthly 2026 label cannot mature before 31 March 2027 under the 90-day rule. Prospective eligibility requires a separate authorisation and an immutable archive with issue timestamp, data versions, code revision and forecasts before target onset. Expired 2027 origins will count as missed. We will never reconstruct them as issued forecasts. If no eligible forecasts exist, we will report the prospective analysis as unavailable.
 

@@ -83,13 +83,18 @@ def glm(train, test, spec=GLM[0], weather=True):
     return nb_quantiles(fit.predict(z), 1 / alpha)
 
 
-def dlnm(train, test, out, spec=DLNM[0]):
+def dlnm(train, test, out, spec=DLNM[0], *, weather=True):
     safe(train, test)
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
     panel = pd.concat(
         [train.assign(training=1), test.assign(training=0, y=np.nan)], ignore_index=True
     )
+    if not weather:
+        # Never send weather, weather age or a weather-derived basis to the ablation.
+        panel = panel[
+            ["dataset", "training", "area", "case1", "case2", "case3", "case4", "phase", "y"]
+        ]
     panel.to_csv(out / "panel.csv", index=False)
     last = 12 if train.unit.iloc[0] == "week" else 3
     subprocess.run(
@@ -101,6 +106,7 @@ def dlnm(train, test, out, spec=DLNM[0]):
             str(spec[0]),
             str(spec[1]),
             str(last),
+            "weather" if weather else "matched",
         ],
         check=True,
         env={**os.environ, "OPENBLAS_NUM_THREADS": "1", "OMP_NUM_THREADS": "1"},

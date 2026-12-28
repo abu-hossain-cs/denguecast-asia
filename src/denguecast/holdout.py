@@ -7,6 +7,7 @@ from datetime import date
 import yaml
 
 from .eligibility import PROJECT, FittingBlocked, documented, require_fitting_clearance
+from .vintages import check_policy
 
 
 class TestPeriodLocked(PermissionError):
@@ -18,7 +19,7 @@ def _policy() -> dict:
         config = yaml.safe_load(PROJECT.read_text(encoding="utf-8"))
         lock, future = config["locked_test"], config["prospective"]
         valid = (
-            config["protocol"]["version"] == "protocol-v2"
+            check_policy(config["protocol"])
             and lock["design"] == "retrospective"
             and (lock["start_date"], lock["end_date"]) == (date(2026, 1, 1), date(2026, 12, 31))
             and lock["allowed_evaluations"] == 1

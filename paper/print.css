@@ -8,13 +8,13 @@
     color: #106963;
   }
   @top-right {
-    content: "RESEARCH DRAFT     /     28 DEC 2026";
+    content: "RESEARCH DRAFT     /     29 DEC 2026";
     font: bold 8pt "Liberation Sans", sans-serif;
     color: #506678;
     letter-spacing: .7pt;
   }
   @bottom-left {
-    content: "PROTOCOL V2     /     AWAITING OFFICIAL DATA";
+    content: "PROTOCOL V2.1     /     AWAITING OFFICIAL DATA";
     font: bold 7.6pt "Liberation Sans", sans-serif;
     color: #536777;
     letter-spacing: .55pt;
@@ -89,3 +89,8 @@ table {table-layout:fixed}
 .method3 {line-height:1.365}
 .declarations {font-size:11.9pt;line-height:1.38}
 .references {font-size:10.6pt;line-height:1.225}
+.start {font-size:11.1pt;line-height:1.27}
+.method0,.method1,.method2,.method3,.limits {font-size:11pt;line-height:1.28}
+.method2 table {font-size:9.55pt;line-height:1.22}
+.method2 td {padding:5pt 6pt}
+.method3 h3,.method2 h3 {margin-top:8pt}

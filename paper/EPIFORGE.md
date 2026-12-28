@@ -6,8 +6,8 @@ This crosswalk paraphrases the 19 reporting items in [Pollett and colleagues, 20
 | --- | --- | --- |
 | 1 | Identify forecasting research | Partial. The title refers to early warning. Name the forecast design explicitly in the final abstract. |
 | 2 | Purpose and targets | Draft. Introduction and Design identify the endpoint, settings, units and primary question. |
-| 3 | Reproducible methods | Partial. Methods and protocol v2 specify the plan. Add the final software versions and deviations. |
-| 4 | Timing of predictions | Draft. Design and Declarations distinguish retrospective replay from timely prospective issues. |
+| 3 | Reproducible methods | Partial. Methods and protocol v2.1 specify the plan. Add the final software versions and deviations. |
+| 4 | Timing of predictions | Draft. Methods identify retrospective hindcasts using final data with simulated information cutoffs. Require archived prospective issues. |
 | 5 | Origin of inputs | Partial. Surveillance eligibility and Inputs identify the requested agencies and licensed weather sources. Verify extracts and releases. |
 | 6 | Access to source data | Partial. Declarations link the archive. Record custodian terms or the reason for any restriction. |
 | 7 | Input preparation | Partial. Eligibility and Inputs describe time, geography, vintages and missing values. Add actual exclusions. |

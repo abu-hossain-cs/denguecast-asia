@@ -10,6 +10,7 @@ from typing import NamedTuple
 import yaml
 
 from .holdout import PROJECT
+from .vintages import check_policy
 
 DAY = timedelta(days=1)
 
@@ -69,7 +70,7 @@ def origins(settings: dict) -> Iterator[Origin]:
     years = plan["validation_years"]
     cal_start, cal_end = plan["calibration_start"], plan["calibration_end"]
     if not (
-        plan["version"] == "protocol-v2"
+        check_policy(plan)
         and plan["weekly_end"] == "Saturday"
         and years == [2023, 2024]
         and plan["tuning_end"] == date(2024, 12, 31)
@@ -79,13 +80,13 @@ def origins(settings: dict) -> Iterator[Origin]:
         and plan["calibration_cutoff"] == "prior_day"
         and maturity == 90 * DAY
     ):
-        raise ValueError("Calendar inconsistent with protocol-v2")
+        raise ValueError("Calendar inconsistent with protocol-v2.1")
     folds = [("validation", date(y, 1, 1), date(y, 12, 31)) for y in years]
     folds.append(("recalibration", cal_start, cal_end))
     for split, year in (("locked_test", 2026), ("prospective", 2027)):
         window = settings[split]
         if (window["start_date"], window["end_date"]) != (date(year, 1, 1), date(year, 12, 31)):
-            raise ValueError("Evaluation window inconsistent with protocol-v2")
+            raise ValueError("Evaluation window inconsistent with protocol-v2.1")
         folds.append((split, window["start_date"], window["end_date"]))
     for split, first, last in folds:
         bank = plan["training_windows"][min(first.year, cal_start.year)]

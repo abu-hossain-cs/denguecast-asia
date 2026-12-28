@@ -15,13 +15,15 @@ See the [Stage 1 review](DATA_FEASIBILITY.md) for the current evidence.
 | 90% interval coverage below 80% on validation | Add conformal recalibration before the locked test. |
 | A study already does the same transfer with WIS | Narrow the novelty to what remains (for example the deployed, explainable platform) and rewrite the gap. |
 
-## Protocol v2 conditions for this project
+## Protocol v2.1 conditions for this project
 
-The table preserves the original guide. The [protocol approved on 28 December 2026](PROTOCOL.md) takes precedence. The author subsequently authorised the [Part A synthetic work](reviews/PART_A.md) and conditional development work after official evidence arrives. The separate real-data controls still apply.
+The table preserves the original guide. The [amendment authorised on 28 December 2026](PROTOCOL.md) takes precedence. Standing authorisation covers the [Part A synthetic work](reviews/PART_A.md) and conditional development work after official evidence arrives. The separate real-data controls still apply.
 
 - For official surveillance, Stage 4 is limited to acquisition, checks and pipeline code. Verify the supplied source, case definition, reporting delay and reuse permission separately for each country. Only verified participants may enter the approved development workflow. Synthetic model checks give no country clearance.
 - Require three distinct earlier years for the same area and seasonal slot at issue. Bangladesh is exploratory unless 2023 and 2024 both support validation. Check the [30 historical baseline errors per lead](DATA_FEASIBILITY.md#calendar-feasibility-update--28-december-2026) separately at each training cutoff. No borrowing from 2025 or 2026. If Bangladesh cannot be used, record the Malaysia-only decision before changing the participating-country list.
 - A matched monthly outcome and an eligible validation design are both necessary for the transfer claim. Preserve the title pending author approval.
+- Use dated records first and enforce the later of actual release and the delay floor. Only absent vintage histories qualify for documented simulation at seven local days for weather and the agency delay for cases. Only an absent day-90 version allows the verified agency final label after 90 days. Preserve all cutoffs. Describe affected analyses as “retrospective hindcasts using final data with simulated information cutoffs”. No fallback applies to the 2027 stream.
+- Keep the unadjusted ensemble versus seasonal naive primary. Use the matched no-weather ensemble as the key secondary WIS reference with paired state-weeks, equal lead weights and paired date blocks.
 - The 2026 retrospective test remains sealed until a single authorised Stage 11 evaluation. Never backfill the separate 2027 prospective archive. A retrospective release does not open that archive.
 
 ## Applying the table

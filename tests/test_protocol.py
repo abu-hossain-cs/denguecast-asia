@@ -176,7 +176,8 @@ def test_calendar_matches_plan_and_has_only_design_fields():
     p = CONFIG["protocol"]
     assert p["approval"] == "approved" and CONFIG["locked_test"]["protocol_approved"] is True
     assert p["approved_on"] == date(2026, 12, 28) and p["stage"] == 4
-    assert p["approved_revision"] == "6b22315ba9a4fdd79d1dd6ddc2627ec884fe91a7"
+    assert p["approved_revision"] == p["version"] == "protocol-v2.1"
+    assert p["parent_revision"] == "6b22315ba9a4fdd79d1dd6ddc2627ec884fe91a7"
     assert CONFIG["locked_test"]["release_record"] is None
     assert CONFIG["prospective"]["release_record"] is None
     assert CONFIG["data_gate"]["modelling_authorised"] is False
