@@ -1,6 +1,10 @@
+# Current status · 30 December 2026
+
+The [Bangladesh v3.4 development run](bd34/PROGRESS.md) is complete. Resume with the private checkpoint and [run guide](bd34/run/README.md). The following entries are a historical log. No release of reserved outcomes, live forecasts, registration or publication.
+
 # Bangladesh v3 · 29 December 2026
 
-Start here on resumption. The former project history is in docs/PROGRESS.md. The two-country archive branch and its GitHub snapshot tag point to 17649ea. All protocol tags remain unchanged. Working branch bangladesh-v3. No approval for real fitting or medical publication. Step 0 complete. Next check public evidence before modelling decisions.
+The former project history is in docs/PROGRESS.md. The two-country archive branch and its GitHub snapshot tag point to 17649ea. All protocol tags remain unchanged. Working branch bangladesh-v3. No approval for real fitting or medical publication. Step 0 complete. Next check public evidence before modelling decisions.
 
 Part 1 complete · CHANGE. See bd3/audit/REPORT.md and bd3/research/GAP.md. Full article access for Haque remains unresolved. The private 100-row review sheet needs independent human checks. The initial volume rule retains 62 districts for grade assessment. No statistical findings. Next prepare protocol-v3 as a draft.
 
@@ -12,4 +16,4 @@ Part 4 complete for review. Start at bd3/README.md. The draft and shells are sep
 
 ## 30 December 2026 · Bangladesh v3.4
 
-[Current progress](bd34/PROGRESS.md). The author approved changing only the review gate. Claude checked the 100 sampled district-days. After that review the author personally checked a purposive subset of 20. No disagreements were found. The 2026 outcomes remain sealed.
+[Current progress](bd34/PROGRESS.md). The author approved changing only the review gate. Claude checked the 100 sampled district-days. After that review Claude listed a purposive subset of 20 and the author personally checked those rows. No disagreements were found. The 2026 outcomes remain sealed.

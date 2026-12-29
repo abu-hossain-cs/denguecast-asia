@@ -1,7 +1,13 @@
-# Bangladesh • 30 December 2026
+# Bangladesh · 30 December 2026 · development complete
 
-The author approved [v3.4](PROTOCOL-v3.4.md). The AI check covered 100 district-days. The separate personal check covered a purposive subset of 20 after the AI check. Both records passed with no disagreements. See the [decision record](DECISIONS.md).
+Read [decisions and erratum](DECISIONS.md), [protocol](PROTOCOL-v3.4.md), [OSF draft](OSF.md) and the [reproduction guide](run/README.md) together. No tag has moved.
 
-**Resume at data availability.** The v1 development extract is unavailable after workspace cleanup. Keep the protected partition sealed. Use only an independently bounded 2022–25 district series and the same deposit's weather. Validate the source files and run the checks before any fit. No additional approval is needed for 2024–25 development. Do not use the audit sample as a training set.
+* Claude checked the 100 sampled district-days and then listed a purposive subset of 20. The author personally checked those 20. The two separate files passed with zero confirmed disagreements.
+* The user supplied a bounded 2022–25 archive. All 10 original fingerprints matched the audit registry and the extracts passed the hash, row and leading-date checks. The independent district-series digest matched too. Keep the read-only source and checkpoints outside Git.
+* The 2024 development comparison retained the history-only models. The fixed 2025 development analysis and prespecified sensitivities are complete. This includes three reference forecasts, all model components, paired uncertainty, reliability, abstention, subgroup checks, explanation diagnostics and the paired warning fits. Eligibility and event counts agree with the earlier support table. No later performance of the warning models is available.
 
-Preserve the 2024 weather rule. Generate out-of-time 2025 predictions, baselines, reliability, abstention, explanation stability and warning fits. Report paired intervals, losses, exclusions and block-by-lead counts. Never report an in-sample error-model fit as future performance. No registration, website publication or submission. Do not open 2026 outcomes.
+## Resume safely
+
+Restore the protected development source and the full private analysis checkpoint. Run the verification command in the guide. Reuse the completed outputs. Keep any changed run in a new private directory with a separate record. The author review package contains the disclosure and all development tables.
+
+No remaining development permission is needed. Registration, independent review, a code freeze and the author’s subsequent exact release instruction are still required for the reserved stage. Do not open any 2026 outcomes, register, submit, issue a forecast or publish the site.

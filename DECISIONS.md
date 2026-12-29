@@ -35,4 +35,8 @@ A visual audit showed that a neighbouring column was visible beside some highlig
 
 ## 30 December 2026 · Bangladesh v3.4
 
-[Current decisions](bd34/DECISIONS.md). The author approved changing only the review gate. Claude checked the 100 sampled district-days. After that review the author personally checked a purposive subset of 20. No disagreements were found. The 2026 outcomes remain sealed.
+[Current decisions](bd34/DECISIONS.md). The author approved changing only the review gate. Claude checked the 100 sampled district-days. After that review Claude listed a purposive subset of 20 and the author personally checked those rows. No disagreements were found. The 2026 outcomes remain sealed.
+
+## 30 December 2026 · attribution erratum and completed development
+
+Claude listed the 20 rows after the AI check. The author personally checked those rows. The tag and analysis design are unchanged. The [dated record](bd34/DECISIONS.md) documents the restored bounded source, solver correction, calendar implementation and private checkpoints. Development is complete for 2024–25. The only main-branch edit is the Bangladesh study README. No merge or site deployment.
