@@ -6,7 +6,7 @@ The author wrote in the current project conversation on 30 December 2026, Singap
 
 > I approve protocol-v3.2 ON CONDITION that you first make the single design change below as protocol-v3.3, all tests pass, and nothing else in the design changes. Keep all earlier tags and files.
 
-Record this as conditional approval of the v3.3 amendment. The author's report of a completed independent check and the validation of its export are separate events. The export was unavailable at the time of this record. No independent decision, source value or personal annotation has been inferred.
+The v3.3 amendment was conditionally approved. Correction recorded 30 December 2026 in [v3.4](../bd34/DECISIONS.md). Claude reviewed all 100 rows. The author personally checked 20 purposively selected rows after the AI check.
 
 ## Decisions and reasons
 

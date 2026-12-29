@@ -2,7 +2,7 @@
 
 **Research status** — Conditional amendment recorded. The [seasonal controls](SIMULATION.md) passed in all 12 scenarios. Two runs with different worker counts produced identical CSV bytes. For release status, verify the Tests workflow and protocol-v3.3 tag for this revision.
 
-**Source gate** — HOLD. The author reports completing the worksheet. The completed District-review.csv was unavailable to the validator. The existing gate returned “Author check required before development”. The number of disagreements and any affected IDs are unknown. The source manifest, earlier automated comparisons and a pending worksheet do not establish the author's decisions.
+**Source gate** — Historical v3.3 status superseded by [v3.4](../bd34/PROGRESS.md). Claude reviewed all 100 rows. The author checked a purposive subset of 20 after that review.
 
 **Development** — No observed-data model fit. The 2024 weather comparison and the entire 2025 development analysis, estimates and intervals are pending. The [calendar](evidence/block_calendar.csv) contains upper bounds only. Entering rows and wrong decisions are unobserved. No in-sample warning score has been used to estimate later performance.
 

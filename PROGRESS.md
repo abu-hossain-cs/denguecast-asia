@@ -9,3 +9,7 @@ Part 2 complete as a proposal. Read bd3/PROTOCOL-v3.md, bd3/REGISTRATION.md and 
 Part 3 complete for private technical review. Desktop and emulated mobile Chromium passed the offline, map, denial, symptom routing, synthetic isolation and one-page export checks. The private archive holds site assets, code, screenshots, clinical forms and the test script. SITE_SHA256SUMS digest 4250f6c879dea30c2e06bfa1c86750e649b87adf0d17ad10b90444f605d57b55. No publication. Clinical and language checks remain outstanding. Next prepare the paper and venue comparison.
 
 Part 4 complete for review. Start at bd3/README.md. The draft and shells are separate, with the four reserved sections blank. Five dated journal options are recorded. Pending author approval of protocol-v3, source adjudication and the missing full-text comparison. Stop at the approval point. No model fitting on observations, post-date decoding, clinical publication, registration, submission or email. On resumption read DECISIONS.md and the latest author instructions before any action.
+
+## 30 December 2026 · Bangladesh v3.4
+
+[Current progress](bd34/PROGRESS.md). The author approved changing only the review gate. Claude checked the 100 sampled district-days. After that review the author personally checked a purposive subset of 20. No disagreements were found. The 2026 outcomes remain sealed.

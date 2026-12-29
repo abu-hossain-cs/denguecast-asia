@@ -32,3 +32,7 @@ Deliver the health pages, review forms, images and fictional demonstration only 
 Revise the manuscript around later error, explanation reproducibility and lost service. Leave the four reserved sections blank and keep empty reporting templates separate. Use dated, category-specific SJR 2024 rankings and verify publisher charges and disclosure requirements. Treat 2025 as development and withhold priority claims. A further check returned publisher errors for Haque and no repository full text through OpenAlex. Record abstract-only access.
 
 A visual audit showed that a neighbouring column was visible beside some highlighted totals. Crop each strip immediately after its blue box and add a hide-comparison option. Re-extraction gave identical worksheet values and selection. Run the gap-only calendar ceiling check. Do not lower the proposed grade support if sample size is limited. Keep one private package separate from the public research branch.
+
+## 30 December 2026 · Bangladesh v3.4
+
+[Current decisions](bd34/DECISIONS.md). The author approved changing only the review gate. Claude checked the 100 sampled district-days. After that review the author personally checked a purposive subset of 20. No disagreements were found. The 2026 outcomes remain sealed.

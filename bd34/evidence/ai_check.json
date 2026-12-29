@@ -1,0 +1,17 @@
+{
+  "review": "Claude",
+  "source": "AI-assisted visual comparison by Claude, supplied by the author",
+  "recorded": "2026-12-30",
+  "private_filename": "District-review-AI-check.csv",
+  "private_sha256": "146076b36b4bd299d21c2e27f5bd5ee3c8e9357dc1ed953c8950945a38bbec6a",
+  "rows": 100,
+  "confirmed_disagreements": 0,
+  "sample": "bd3/audit/selection.csv",
+  "row_ids": "All fixed IDs 1–100",
+  "years": {
+    "2022": 25,
+    "2023": 25,
+    "2024": 25,
+    "2025": 25
+  }
+}
