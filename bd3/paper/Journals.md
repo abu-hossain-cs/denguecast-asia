@@ -1,0 +1,25 @@
+# Five journal options • 29 December 2026
+
+**Start with PLOS Neglected Tropical Diseases** if district evidence and implications for hospital services are strong. For a study whose main result concerns abstention and trustworthy software, consider PLOS Digital Health. PLOS ONE is the practical broad-scope backup. Each venue is fully open access. The five titles share a publisher, which allows comparison under the same funding and AI rules. They do not represent a survey of every publisher.
+
+| Priority and scope | SCImago 2024 category | Standard research article, USD | Assistance and AI rules |
+|---|---|---:|---|
+| 1. [PLOS Neglected Tropical Diseases](https://journals.plos.org/plosntds/s/journal-information). Disease-specific epidemiology and district service relevance. Explain the implications for dengue planning. | [Infectious Diseases Q1](https://www.scimagojr.com/journalsearch.php?q=11900154404&tip=sid) | $2,670 | R4L or PFA subject to review. [Disclosure policy](https://journals.plos.org/plosntds/s/ethical-publishing-practice) |
+| 2. [PLOS Digital Health](https://journals.plos.org/digitalhealth/s/journal-information). Lead with measured reliability and unsafe failure modes. A prototype alone is insufficient. | [Health Informatics Q1](https://www.scimagojr.com/journalsearch.php?q=21101242952&tip=sid) | $3,165 | R4L or PFA. [Disclosure policy](https://journals.plos.org/digitalhealth/s/ethical-publishing-practice) |
+| 3. [PLOS ONE](https://journals.plos.org/plosone/s/journal-information). Broad scope for rigorous negative as well as positive comparisons. | [Multidisciplinary Q1](https://www.scimagojr.com/journalsearch.php?q=10600153309&tip=sid) | $2,477 | R4L or PFA. [Disclosure policy](https://journals.plos.org/plosone/s/ethical-publishing-practice) |
+| 4. [PLOS Computational Biology](https://journals.plos.org/ploscompbiol/s/journal-information). A stretch unless the method provides generalisable computational or biological insight beyond an applied benchmark. | [Modeling and Simulation Q1](https://www.scimagojr.com/journalsearch.php?q=4000151810&tip=sid) | $3,165 | R4L or PFA. [Disclosure policy](https://journals.plos.org/ploscompbiol/s/ethical-publishing-practice) |
+| 5. [PLOS Global Public Health](https://journals.plos.org/globalpublichealth/s/journal-information). Strong backup if unequal service coverage, low counts and referral patterns drive the interpretation. | [Public Health, Environmental and Occupational Health Q2](https://www.scimagojr.com/journalsearch.php?q=21101226473&tip=sid) | $2,596 | R4L or PFA. [Disclosure policy](https://journals.plos.org/globalpublichealth/s/ethical-publishing-practice) |
+
+## Fees and funding
+
+The [publisher fee schedule](https://plos.org/fees/) and the journal records at [DOAJ](https://doaj.org/) were checked against the standard research article category. Budget for the full amount until written confirmation. Research4Life (R4L) depends on the authors’ institutions and funding. For eligible research without external funding, Group A can receive a full waiver and the Group B rate for these five titles is $940. Indicate the request at submission. If that route is insufficient, use need-based PLOS Publication Fee Assistance (PFA) at submission instead. Check institutional agreements first. The location of the studied population alone does not establish eligibility. No fee reduction or publication is assured.
+
+## Responsible AI use
+
+The five linked ethical publishing pages permit assistance with development or revision under author accountability. AI tools cannot be authors. Disclose the tools used, where and how they contributed, and how their output was verified. Put substantive use in Methods or Acknowledgements, with figure-specific disclosure where relevant. Distinguish the methods being studied from generative assistance in this project. Here the latter includes literature screening, transcription checks, software, interface messages and manuscript drafting. Do not describe it as proofreading alone. Authors must verify sources, analyses, text and rights before submission. Record any further journal-specific requirement on the submission date.
+
+## Quartile evidence and limits
+
+All quartiles use the same named [2024 SCImago edition](https://www.scimagojr.com/journalrank.php?year=2024). These are category ranks. They should not be reported as 2026 rankings or Clarivate JCR quartiles. PLOS Global Public Health also had Q1 in Critical Care and Intensive Care Medicine. The public health category is the relevant one for this project.
+
+We matched titles, ISSNs, source identifiers and categories in the archived export. The direct bulk endpoint required verification. Two public mirrors, [A](https://github.com/reypapin/scimago-journal-finder/blob/main/data/scimagojr%202024.csv) and [B](https://github.com/saramabrouk173/zotero-sjr-ranker/blob/main/scimagojr%202024.csv), yielded identical bytes. The export SHA-256 is ec1d6d1b29f0298f1ff40b87bbe17b652514167c6fbad48eb475891409364148. Recheck edition, article category, fees, funding and AI policies before submitting.

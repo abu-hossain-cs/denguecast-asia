@@ -124,11 +124,8 @@ def audit(w, images=False):
                     cells.append(int(v[4].translate(BN)))
                     positions.append(f"p{rr.page} y{rr.y}")
                     if images:
-                        clip = fitz.Rect(87, v[1] - 0.65, 553, v[3] + 0.65)
+                        clip = fitz.Rect(87, v[1] - 1.6, v[2] + 5, v[3] + 1.6)
                         stem = f"{row['id']}-{k}"
-                        pg.get_pixmap(matrix=fitz.Matrix(3.4, 3.4), clip=clip).save(
-                            w / "work" / (stem + ".png")
-                        )
                         thumbs.append(stem)
                         pg.draw_rect(
                             fitz.Rect(87, v[1] - 1, 553, v[3] + 1),
@@ -139,6 +136,9 @@ def audit(w, images=False):
                             fitz.Rect(v[0] - 3, v[1] - 1, v[2] + 3, v[3] + 1),
                             color=(0, 0.30, 0.6),
                             width=1,
+                        )
+                        pg.get_pixmap(matrix=fitz.Matrix(3.4, 3.4), clip=clip).save(
+                            w / "work" / (stem + ".png")
                         )
                         pg.get_pixmap(matrix=fitz.Matrix(1.35, 1.35)).save(
                             w / "work" / (stem + "-page.png")

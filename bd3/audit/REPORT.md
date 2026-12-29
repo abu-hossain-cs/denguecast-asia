@@ -64,3 +64,7 @@ python read_pdf.py "$root" images
 ```
 
 Compare the generated audit tables to the committed versions in a disposable checkout. A failed URL is missing evidence. Keep the pinned selection and retry later. The private package contains the annotated review images for this run. Keep original archives and later-year partitions out of version control. Local permissions are an operational guard, not encryption.
+
+## Calendar feasibility under the draft
+
+The [calendar-only check](calendar_support.csv) reads just the list of absent district reporting days. It does not inspect any outcomes or train a model. With a complete target and four consecutive history weeks, the 2024 window permits at most 35, 34, 34 and 34 matched observations per district for leads one through four. The 2025 grading window permits at most 34, 33, 33 and 33 respectively. Also requiring the seasonal lag lowers those 2025 ceilings to 31, 30, 30 and 31. Receipt delays and additional exclusions may reduce them further. A grade requires 25 observations and adequate events and decisions. The 62-district historical screen is therefore an upper bound, never a promise of service. If fewer observations remain, withhold the grade without changing the rule.

@@ -26,3 +26,9 @@ Build a small synthetic adapter to reuse scoring, NB quantiles, the tree contain
 ## 29 December 2026 · Private interface
 
 Deliver the health pages, review forms, images and fictional demonstration only in the author's private review archive. The GitHub repository is public. Do not put the medical prototype or source images there or connect it to Pages. Reuse Leaflet and the local area lookup. Use one grey status layer for all 64 districts. Keep clinical messages and fictional model templates deterministic. No tracking, geolocation before click, remote voice synthesis or outcome feed. A registered doctor must assess the exact build. A separate release decision is required.
+
+## 29 December 2026 · Reporting and release checks
+
+Revise the manuscript around later error, explanation reproducibility and lost service. Leave the four reserved sections blank and keep empty reporting templates separate. Use dated, category-specific SJR 2024 rankings and verify publisher charges and disclosure requirements. Treat 2025 as development and withhold priority claims. A further check returned publisher errors for Haque and no repository full text through OpenAlex. Record abstract-only access.
+
+A visual audit showed that a neighbouring column was visible beside some highlighted totals. Crop each strip immediately after its blue box and add a hide-comparison option. Re-extraction gave identical worksheet values and selection. Run the gap-only calendar ceiling check. Do not lower the proposed grade support if sample size is limited. Keep one private package separate from the public research branch.
