@@ -1,0 +1,10 @@
+analysis,definition,leads_0,leads_1,leads_2,leads_3,leads_4,any_lead,all_leads
+base,P75,38,5,0,2,19,26,19
+base,P90,62,1,0,0,1,2,1
+base,Surge,36,8,4,7,9,28,9
+mature_anchor,P75,36,5,0,2,21,28,21
+mature_anchor,P90,63,0,0,0,1,1,1
+mature_anchor,Surge,36,8,4,7,9,28,9
+exclude_flagged,P75,54,0,2,0,8,10,8
+exclude_flagged,P90,63,0,0,0,1,1,1
+exclude_flagged,Surge,54,1,4,1,4,10,4

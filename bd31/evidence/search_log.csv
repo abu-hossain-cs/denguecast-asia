@@ -1,0 +1,27 @@
+checked,platform,query,method,records_returned,note
+2026-12-29,GitHub,dengue Bangladesh forecast,public metadata,32,ok
+2026-12-29,GitHub,dengue district Bangladesh weekly in:readme,public metadata,48,ok
+2026-12-29,Kaggle,dengue Bangladesh,public metadata,18,ok
+2026-12-29,Kaggle,dengue district,public metadata,18,ok
+2026-12-29,Figshare,"""dengue"" AND ""Bangladesh"" AND ""forecasting""",public metadata,0,ok
+2026-12-29,Figshare,"""Bangladesh"" AND ""dengue""",public metadata,1,ok
+2026-12-29,Zenodo,title:dengue AND (title:Bangladesh OR title:conformal),public metadata,,HTTP Error 403: Forbidden
+2026-12-29,Zenodo,dengue Bangladesh forecasting,public metadata,,HTTP Error 403: Forbidden
+2026-12-29,Figshare via DataCite,dengue AND Bangladesh AND (forecast* OR predict* OR alert*),public metadata,28,ok
+2026-12-29,Figshare via DataCite,titles.title:(dengue AND Bangladesh),public metadata,72,ok
+2026-12-29,Zenodo via DataCite,dengue AND Bangladesh AND (forecast* OR predict* OR alert*),public metadata,49,ok
+2026-12-29,Zenodo via DataCite,titles.title:(dengue AND Bangladesh),public metadata,82,ok
+2026-12-29,github.com,Bangladesh district weekly dengue prediction forecasting conformal calibration explainability GitHub district alert,"web, links retained for named domain",10,Discovery only. No inference of absence.
+2026-12-29,kaggle.com,Bangladesh 64 district dengue forecasting weekly prediction SHAP weather,"web, links retained for named domain",8,Discovery only. No inference of absence.
+2026-12-29,figshare.com,weekly dengue forecasting Bangladesh district alerts prediction explainability dataset,"web, links retained for named domain",10,Discovery only. No inference of absence.
+2026-12-29,zenodo.org,Bangladesh district weekly dengue forecast prediction intervals reliability SHAP dengue forecast alerts,"web, links retained for named domain",9,Discovery only. No inference of absence.
+2026-12-29,github.com,"site:github.com ""research_on_dengu"" ""Raf1-alam"" conformal dengue Bangladesh","web, links retained for named domain",0,Discovery only. No inference of absence.
+2026-12-29,kaggle.com,"site:kaggle.com/datasets ""dengue"" ""Bangladesh"" district Bangladesh","web, links retained for named domain",4,Discovery only. No inference of absence.
+2026-12-29,kaggle.com,"site:kaggle.com/code ""dengue"" ""Bangladesh"" forecasting","web, links retained for named domain",4,Discovery only. No inference of absence.
+2026-12-29,figshare.com,"site:figshare.com/articles ""dengue"" ""Bangladesh"" climate prediction","web, links retained for named domain",0,Discovery only. No inference of absence.
+2026-12-29,figshare.com,"site:figshare.com ""Bangladesh"" ""dengue"" forecasting district weekly model","web, links retained for named domain",0,Discovery only. No inference of absence.
+2026-12-29,zenodo.org,"site:zenodo.org/records/ ""dengue"" ""Bangladesh"" weekly 64 district data","web, links retained for named domain",12,Discovery only. No inference of absence.
+2026-12-29,github.com,"site:github.com ""Bangladesh"" ""dengue"" district weekly forecasting SHAP Bangladesh alert","web, links retained for named domain",12,Discovery only. No inference of absence.
+2026-12-29,zenodo.org,site:zenodo.org/records dengue conformal calibration warnings weekly forecast Bangladesh uncertainty,"web, links retained for named domain",12,Discovery only. No inference of absence.
+2026-12-29,Web,dengue epidemic forecasting explanation instability attribution reliability predict forecast errors SHAP abstention calibrated alerts uncertainty,"web, links retained for named domain",10,Discovery only. No inference of absence.
+2026-12-29,Web,selective warning predictive uncertainty withholding forecasts dengue forecasting public health abstention explanation stability SHAP Bangladesh error prediction,"web, links retained for named domain",9,Discovery only. No inference of absence.

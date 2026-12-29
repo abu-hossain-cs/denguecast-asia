@@ -1,0 +1,6 @@
+year,complete,zero,all_deltas,some_deltas,any_daily_rise,comparable_endpoints,net_rise,any_current,end_current,all_days_current,unchanged_current,rise_and_current,incomplete_other,broad_flag
+2022,3328,2354,2299,2354,0,2299,0,129,44,44,34,0,0,129
+2023,3136,1225,1188,1225,0,1188,0,109,58,55,40,0,0,109
+2024,3136,1381,1370,1381,0,1370,0,181,73,72,55,0,0,181
+2025,2944,1069,1035,1069,0,1035,0,277,158,158,120,0,0,277
+All,12544,6029,5892,6029,0,5892,0,696,333,329,249,0,0,696
