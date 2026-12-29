@@ -2,14 +2,14 @@ name: Protocol v3.4 snapshot
 "on":
   push:
     branches: [bangladesh-v3]
-    paths: [bd34/PROTOCOL-v3.4.md]
+    paths: [.github/workflows/bd34-snapshot.yml]
 permissions: {}
 jobs:
   verify:
     if: >-
       github.repository == 'abu-hossain-cs/denguecast-asia' &&
-      github.event.before == '25683a00377aa40a0c9f194265f3ab9ba7aa5203' &&
-      github.event.head_commit.message == 'Record approved Bangladesh protocol-v3.4 source review correction'
+      github.event.before == '2a15f3db15e15b55ed4368914e8b5c856b2d616c' &&
+      github.event.head_commit.message == 'Correct the protocol-v3.2 reference in the v3.4 tag check'
     permissions:
       actions: read
     runs-on: ubuntu-latest
@@ -50,12 +50,12 @@ jobs:
           verify_tag protocol-v1 a31623165cec6c39c82fdaa0edb54c8bc440a18c
           verify_tag protocol-v2 6b22315ba9a4fdd79d1dd6ddc2627ec884fe91a7
           verify_tag protocol-v2.1 14fc87c915933754531d5094fda0bea8515ecb7b
-          verify_tag protocol-v3.2 25683a00377aa40a0c9f194265f3ab9ba7aa5203
+          verify_tag protocol-v3.2 bce0a3bdfead5b119fbfaf5d71d805f91689a49c
           verify_tag protocol-v3.3 25683a00377aa40a0c9f194265f3ab9ba7aa5203
           verify_tag archive-two-country-snapshot 17649ea7354b57c6c523653834a1ac2f2ea09f98
           test "$(gh api "$api/ref/heads/bangladesh-v3" --jq '.object.sha')" = "$GITHUB_SHA"
           test "$(gh api "$api/commits/$GITHUB_SHA" --jq '.parents[0].sha')" = \
-            25683a00377aa40a0c9f194265f3ab9ba7aa5203
+            2a15f3db15e15b55ed4368914e8b5c856b2d616c
           if ! gh api "$api/ref/tags/protocol-v3.4" --silent 2>/dev/null; then
             gh api --method POST "$api/refs" -f ref=refs/tags/protocol-v3.4 \
               -f sha="$GITHUB_SHA" --silent
