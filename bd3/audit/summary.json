@@ -1,0 +1,52 @@
+{
+  "first": "2022-01-01",
+  "last": "2025-12-31",
+  "rows": 94965,
+  "missing_cells": 1365,
+  "negative": {
+    "new_gov_24h": 0,
+    "new_pvt_24h": 0,
+    "new_total_24h": 0,
+    "cum_admitted": 0,
+    "cum_deaths": 0,
+    "cum_discharged": 507,
+    "currently_admitted": 1
+  },
+  "status": {
+    "parsed": 1440,
+    "missing": 18,
+    "summary_only": 3
+  },
+  "row_identity_failures": 0,
+  "cumulative_admitted_declines": 4,
+  "division_sum_diff": 0,
+  "city_double_check_diff": 0,
+  "matched_city_days": 1440,
+  "weeks_by_year": {
+    "2022": 52,
+    "2023": 49,
+    "2024": 49,
+    "2025": 46
+  },
+  "calendar_weeks": 156,
+  "initial": 62,
+  "stricter": 62,
+  "flags": {
+    "jump": 636,
+    "return_after_zeros": 459,
+    "repeat_end": 36
+  },
+  "repeated_positive_pairs": 2340,
+  "same_all_districts": 51,
+  "repeated_zero_vector": 44,
+  "clustered_returns": 7,
+  "clustered_peak": 13,
+  "qc_dates": 47,
+  "qc_target_dates": [
+    "2023-01-01",
+    "2023-01-02"
+  ],
+  "weather_gaps": 0,
+  "weather_rows": 94965,
+  "grid_points": 59
+}

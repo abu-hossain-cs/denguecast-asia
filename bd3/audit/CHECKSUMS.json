@@ -1,0 +1,47 @@
+{
+  "dengue_national_daily.csv": {
+    "sha256": "7abccaf69bcd82f133f816cb07b1a9ee32fb2effb7d63a370860bffbe0851b6a",
+    "first": "2022-01-01",
+    "last": "2026-12-03"
+  },
+  "dengue_division_daily.csv": {
+    "sha256": "bd32efa4d29586cf9baf17545328f00c5ee069573ccb661469eda8c8841a45e6",
+    "first": "2022-01-01",
+    "last": "2026-12-03"
+  },
+  "dengue_district_daily.csv": {
+    "sha256": "7f6e11237b71ea7d2cb66f73fb6acf38dbff51ed12819451048196003da69841",
+    "first": "2022-01-01",
+    "last": "2026-12-03"
+  },
+  "weather_district_daily.csv": {
+    "sha256": "5c5c532149213c493c3aa44f9307ed982c7487855aac1398fec2a01d043f18d6",
+    "first": "2022-01-01",
+    "last": "2026-12-01"
+  },
+  "dengue_weather_district_daily.csv": {
+    "sha256": "b544c1c6a87b23aa1e1bbfa0ed02160d1ca112b5bee12bd7e8062dcd5a21872a",
+    "first": "2022-01-01",
+    "last": "2026-12-03"
+  },
+  "summary_division_counts.csv": {
+    "sha256": "3d48bfc5e1cf5d5e1136b770c0111872454ac51f88c5863d37d534aa30a8a90a",
+    "first": "2024-07-29",
+    "last": "2026-05-27"
+  },
+  "qc_checks.csv": {
+    "sha256": "5b27ecc5157ef4557e200b8d45fd119b2a741e1361f6751c6db2de7834f801aa",
+    "first": "2022-10-24",
+    "last": "2024-11-04"
+  },
+  "source_manifest.csv": {
+    "sha256": "6775cbbf1223cad4add06ee8e4dd35c528697888472a864b0f1fd46e3af6e08f",
+    "first": "2022-01-01",
+    "last": "2026-12-03"
+  },
+  "source_rows.csv": {
+    "sha256": "d22a91c4e2b27f06d82b3e6f98feb3e4421c5f0b96c36d316d989cdfafbe78ec",
+    "first": "2022-01-01",
+    "last": "2026-12-03"
+  }
+}
