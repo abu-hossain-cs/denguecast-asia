@@ -1,0 +1,11 @@
+notebook,sha256,code_cells,review_locators_1_based,search_hits
+00_Initial_submission_analysis.ipynb,57dfc366ca5fcdae4c327d339be8ecd55a07b764d701730891f797e726a1350e,15,"5,7,8,11,14",0
+01_Stage1_DataAudit_NBGAM.ipynb,81bfbd14610b706d76b3737cd2d83308d6ef048af0bd11f67d19b05e6956fadd,10,"4,5,7,8,9",0
+02_Stage2_LightGBM_Tuning_CompactFeatures.ipynb,89483fb9916558bf51998c9af6b4add6ccda23fd8d85dd9175a0ba7f05f0e6ec,15,"6,8,9,10,11,12",0
+03A_Stage3A_NBGAM_Protocol_StatisticalComparison.ipynb,6707484980158ea9b1a39e279eb4c26c7fe77f6adb5727983cf2c52871d3f856,12,"5,8,9",0
+03B_Stage3B_CountComparator_LagAudit_BurdenStrata.ipynb,7e07eaa528744d16b006ebf4ccd0942d9190e188f37410da4a99091626cf45bb,6,"4,5,6",0
+04A_Stage4A_Canonical_Uncertainty_SHAP.ipynb,d220215bd1e039ee750640c51abbaba235cae3a98b32a7067dfd9ba1db0b55c5,15,"7,8,11,12,13,14,15",0
+04B_Stage4B_Canonical_AllModel_Inference.ipynb,226e901cbe07818507e584780f47453a772031e538ff4d983fff220ed1198dfd,15,"7,8,9,10,11,13,14",0
+05_Stage5_Spatial_MoransI.ipynb,3ffce65fa81a713a89cc6efbe09fb2ce906d19fc6001011bbc1bf804af003e37,14,"6,7,8,9,10",0
+06_Stage6_Hierarchical_MinT_TopDown.ipynb,86109ba9003505ad0819f2609b37bb39df859afde5f7375e3b1fb24dc6837553,14,"6,7,8,9,10,12",0
+07_Stage7_Population_Sensitivity.ipynb,e0c6484a7d3a16480e4f64be809e482722ca31ca71263a3515baa29519f1e918,12,"5,6,7,8,9",0

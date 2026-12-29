@@ -1,0 +1,61 @@
+name: Protocol v3.2 snapshot
+"on":
+  push:
+    branches: [bangladesh-v3]
+    paths: [bd32/PROTOCOL-v3.2.md]
+permissions: {}
+jobs:
+  verify:
+    if: >-
+      github.repository == 'abu-hossain-cs/denguecast-asia' &&
+      github.event.before == 'f51b1a05c8f28a592e6cdca515a0bc8f259c9b79' &&
+      github.event.head_commit.message == 'Record the conditional Bangladesh protocol-v3.2 amendment before development'
+    permissions:
+      actions: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - name: Require the existing Tests workflow to succeed on this exact push
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          runs="repos/$GITHUB_REPOSITORY/actions/workflows/tests.yml/runs"
+          for try in {1..75}; do
+            state=$(gh api "$runs?branch=bangladesh-v3&event=push&head_sha=$GITHUB_SHA" \
+              --jq '.workflow_runs[0].conclusion // "waiting"')
+            case "$state" in
+              success) exit 0 ;;
+              waiting) sleep 10 ;;
+              *) echo "Tests: $state"; exit 1 ;;
+            esac
+          done
+          exit 1
+  snapshot:
+    needs: verify
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Verify earlier tags and create only the authorised new tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          api="repos/$GITHUB_REPOSITORY/git"
+          verify_tag() {
+            test "$(gh api "$api/ref/tags/$1" --jq '.object.sha')" = "$2"
+          }
+          verify_tag protocol-v1 a31623165cec6c39c82fdaa0edb54c8bc440a18c
+          verify_tag protocol-v2 6b22315ba9a4fdd79d1dd6ddc2627ec884fe91a7
+          verify_tag protocol-v2.1 14fc87c915933754531d5094fda0bea8515ecb7b
+          verify_tag archive-two-country-snapshot 17649ea7354b57c6c523653834a1ac2f2ea09f98
+          test "$(gh api "$api/ref/heads/bangladesh-v3" --jq '.object.sha')" = "$GITHUB_SHA"
+          test "$(gh api "$api/commits/$GITHUB_SHA" --jq '.parents[0].sha')" = \
+            f51b1a05c8f28a592e6cdca515a0bc8f259c9b79
+          if ! gh api "$api/ref/tags/protocol-v3.2" --silent 2>/dev/null; then
+            gh api --method POST "$api/refs" -f ref=refs/tags/protocol-v3.2 \
+              -f sha="$GITHUB_SHA" --silent
+          fi
+          verify_tag protocol-v3.2 "$GITHUB_SHA"
