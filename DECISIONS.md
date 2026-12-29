@@ -16,3 +16,9 @@ The new brief supersedes the two-country plan. Preserve main, its three protocol
 CHANGE. Keep district workload as the prediction target, narrow the novelty claim to out-of-time testing of reliability and abstention, and label historical timing assumptions. Prior 2025 results have circulated. Haque's full text is still missing. No priority claim is justified. See bd3/research/GAP.md.
 
 Freeze the hundred dates in bd3/audit/selection.csv. Five primary dates could not be retrieved at selection. All replacements came from the preassigned same-stratum list. Independently read the raster-only Jamalpur cell visually and retain its failed automatic date flag. All original PDF copies matched their deposited digests. No PDF or review image will be posted. Zero sample differences met the observed target. Source error below 2% remains unproven. Use only complete weekly observations and retain flags as specified in bd3/audit/REPORT.md. No real fit, no unseen-year values decoded.
+
+## 29 December 2026 · Protocol-v3 proposal
+
+Issue at 07:00 Friday to precede the first target window. Use three local calendar days and seven complete local weather days as explicit fallbacks only for retrospective reconstruction without dated evidence. Propose four direct leads, three simple references, a pooled count GLM, a spline GAM, quantile LightGBM and a fixed ensemble. Require matched weather gains, keep the volume screen and apply prior-year support and error grades. Use reserved partial-year comparisons only after registration. Freeze a separate prospective archive procedure. The complete decisions and reasons are in bd3/PROTOCOL-v3.md. All thresholds are proposals awaiting author approval.
+
+Build a small synthetic adapter to reuse scoring, NB quantiles, the tree container, both SHAP paths and the ensemble without weakening former protocol guards. Exercise eight lead and weather combinations. Keep the older settings and published workflow untouched.
