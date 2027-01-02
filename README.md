@@ -6,10 +6,16 @@ We study weekly reported hospital admissions in 64 districts, one to four weeks 
 
 ## Current status
 
-The author approved protocol v3.4. The 2024 weather comparison and 2025 out-of-time analyses are development work. The reserved 2026 outcomes remain sealed. The study has not been registered on OSF or submitted for publication.
+Protocol v3.5 was registered on OSF on 30 December 2026 ([doi 10.17605/OSF.IO/P2CKH](https://doi.org/10.17605/OSF.IO/P2CKH)) as a retrospective registration. The 2024 and 2025 analyses were done before registration. The paper has not been submitted or peer reviewed.
 
-- [Current research branch and progress](https://github.com/abu-hossain-cs/denguecast-asia/tree/bangladesh-v3/bd34)
-- [Protocol v3.4 with dated clarification](https://github.com/abu-hossain-cs/denguecast-asia/blob/bangladesh-v3/bd34/PROTOCOL-v3.4.md)
-- [Original protocol tag](https://github.com/abu-hossain-cs/denguecast-asia/tree/protocol-v3.4/bd34)
+- **2025 development results.** The ensemble detected 1,338 of 1,477 busy-week decisions (91%) and persistence detected 926 (63%). The ensemble raised 1,029 false alarms in 2,367 alerts. Persistence raised 200 in 1,126. The ensemble did not improve forecast accuracy over persistence (log WIS difference +0.0025, 95% interval −0.0943 to +0.1087).
+- **2026 reserved evaluation.** Run once on 30 December 2026. The primary comparison was not estimable, because only 4 of 44 issue dates had complete report histories.
+- **Website.** A Bangla and English information site is awaiting review by a registered doctor. Its health text is not in this repository.
 
-The earlier Malaysia–Bangladesh design is [archived](https://github.com/abu-hossain-cs/denguecast-asia/tree/archive-two-country).
+Research record:
+
+- [Protocol v3.5, registered version](https://github.com/abu-hossain-cs/dengue-alert-bangladesh/blob/protocol-v3.5/bd35/PROTOCOL-v3.5.md)
+- [Research branch](https://github.com/abu-hossain-cs/dengue-alert-bangladesh/tree/bangladesh-v3/bd35)
+- Data: [doi 10.17632/xmkrm5mpjt.1](https://doi.org/10.17632/xmkrm5mpjt.1), CC BY 4.0
+
+The earlier Malaysia–Bangladesh design is [archived](https://github.com/abu-hossain-cs/dengue-alert-bangladesh/tree/archive-two-country).

@@ -1,7 +1,7 @@
 [project]
 name = "denguecast-asia"
 version = "0.0.1.dev0"
-description = "Research software for climate-informed dengue forecasting in Malaysia and Bangladesh"
+description = "Research code on the reliability of district-level dengue alerts in Bangladesh"
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.12,<3.13"
